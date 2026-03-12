@@ -1,0 +1,991 @@
+id,name,host_id,host_name,neighbourhood_group,neighbourhood,latitude,longitude,room_type,price,minimum_nights,number_of_reviews,last_review,reviews_per_month,calculated_host_listings_count,availability_365,number_of_reviews_ltm,license
+21853,Bright and airy room,83531,Abdel,Latina,Cármenes,40.40381,-3.7413,Private room,,4,33,2018-07-15,0.25,2,198,0,
+30320,Apartamentos Dana Sol,130907,Danuta Weronika,Centro,Sol,40.41476,-3.70418,Entire home/apt,157,5,173,2025-08-27,0.93,17,342,1,
+30959,Beautiful loft in Madrid Center,132883,Angela,Centro,Embajadores,40.41259,-3.70105,Entire home/apt,,3,8,2017-05-30,0.06,1,0,0,
+40916,Apartasol Apartamentos Dana,130907,Danuta Weronika,Centro,Universidad,40.42247,-3.70577,Entire home/apt,143,5,53,2025-09-11,0.29,17,341,4,
+62423,MAGIC ARTISTIC HOUSE IN THE CENTER OF MADRID,303845,Arturo,Centro,Justicia,40.41884,-3.69655,Private room,65,1,249,2025-09-05,2.78,3,299,41,
+70059,Tu hogar en centro de Madrid.,353616,Diana,Centro,Universidad,40.42381,-3.71038,Entire home/apt,,7,64,2025-06-23,0.36,1,0,3,VT-7440
+70073,Adorable Apartment Malasaña-Gran Via,353738,Raquel,Centro,Universidad,40.42252,-3.7025,Entire home/apt,116,30,36,2025-04-27,0.21,4,305,1,
+70310,"Heart of Malasaña Cozy, Quiet & Sunny Apartment",353738,Raquel,Centro,Universidad,40.42252,-3.7025,Entire home/apt,79,30,31,2025-05-02,0.18,4,317,2,
+72150,Sunny attic duplex flat with terrace next to Sol,364585,Vin,Centro,Embajadores,40.4115,-3.70449,Entire home/apt,300,3,133,2025-06-08,0.75,4,180,15,VT-6993
+82481,"Retiro Park, Stay at cosy studio",448981,Mercedes,Salamanca,Recoletos,40.42342,-3.68123,Entire home/apt,,3,105,2017-11-29,0.60,1,0,0,
+84719,Cool Apart. (10min Center + WIFI),259229,Felipe,Centro,Embajadores,40.40866,-3.70374,Entire home/apt,,7,182,2021-09-29,1.04,1,28,0,VT2922
+86042,Cozy attic with intimate rooftop terrace+ elevator,364585,Vin,Centro,Embajadores,40.40939,-3.69812,Entire home/apt,166,3,233,2025-07-11,1.34,4,150,21,VT-3974
+100411,Ático muy luminoso,527760,Diana,Fuencarral - El Pardo,Valverde,40.50044,-3.67032,Entire home/apt,,2,3,2016-06-24,0.03,1,0,0,
+102040,Nice Single Room with wifi.,533936,Carlos Alberto,Ciudad Lineal,Pueblo Nuevo,40.43422,-3.64196,Private room,,3,0,,,1,0,0,
+120293,ROOM IN THE CENTER -LA LATINA- WIFI,605612,Ulises,Centro,Palacio,40.41143,-3.70912,Private room,45,1,402,2025-08-24,2.35,1,116,33,
+136058,"Calm, affordable room in Madrid.",666482,Cinthia,Villaverde,Los Angeles,40.35761,-3.69723,Private room,24,1,97,2022-10-30,0.56,1,0,0,
+163429,Centrical loft in Madrid (Chamberi),780107,Sonia,Chamberí,Trafalgar,40.43765,-3.70408,Entire home/apt,,90,8,2019-03-17,0.05,1,87,0,
+167183,private house B & B. Arturo Soria (Metro),796746,Consuelo,Hortaleza,Piovera,40.45575,-3.64912,Private room,90,1,52,2025-06-21,0.32,2,336,9,
+199016,Habitación en ático muy céntrico con dos terrazas,967721,Santi,Centro,Universidad,40.4257,-3.70383,Private room,60,2,72,2025-09-01,0.58,1,257,26,
+199201,"Converted theatre, historic centre",749212,Henrietta,Centro,Embajadores,40.41319,-3.7024,Private room,120,3,223,2025-07-07,1.31,1,34,25,
+200828,"FRENTE MAR, ZONA CALAS. PISCINA.",75944,Maite,Salamanca,Castellana,40.43201,-3.68358,Entire home/apt,,14,0,,,1,0,0,33866
+204570,Lovely 110m2 home - Best location!,1004721,Alex,Centro,Cortes,40.4152,-3.69668,Entire home/apt,160,5,107,2025-07-08,0.63,1,43,4,
+205199,Tafari Gran Via - Alquiler Temporal,1008659,Nuria,Centro,Universidad,40.42116,-3.70384,Entire home/apt,98,15,374,2025-08-25,2.19,2,319,25,ESFCNT00002810800044867200000000000000000000000000009
+211444,Private Room in a Sunny and Luxuriously Appointed Apartment,1090760,Jon,Hortaleza,Canillas,40.45959,-3.64699,Private room,68,2,234,2025-09-08,1.39,1,308,31,ESHFNT00002811400061702400100000000000000000000000003
+221017,Apartament Center Atocha ll,1146227,Davinia,Centro,Embajadores,40.4131,-3.70086,Entire home/apt,117,5,79,2025-08-31,0.47,2,42,34,
+225489,Madrid City Center. Room for 1 or 2 people.,1172225,Eva,Chamberí,Arapiles,40.43595,-3.70706,Private room,,25,30,2020-03-07,0.19,3,0,0,
+229664,Beautiful cozy loft madrid center,1130651,Sergio,Centro,Embajadores,40.4078,-3.70085,Entire home/apt,58,10,563,2025-07-23,3.32,2,291,15,
+233011,Apartament Center Atocha l,1146227,Davinia,Centro,Embajadores,40.41175,-3.70021,Entire home/apt,70,2,97,2025-07-07,0.60,2,285,45,
+256004,Casa Balconies Arco Toledo - Cuchilleros St.,1732442,Anna,Centro,Sol,40.41428,-3.70767,Entire home/apt,138,3,224,2025-08-31,1.36,7,140,22,ESHFNT00002809100012225600300000000000000000000000003
+258713,"Apartamento céntrico, tranquilo y luminoso.",1359945,Azucena,Arganzuela,Chopera,40.39627,-3.69926,Entire home/apt,100,4,88,2025-09-13,0.58,1,125,28,
+260951,"Loft ""A"" Spectacular at IFEMA, Madrid Fair",1351865,Angela,Hortaleza,Valdefuentes,40.47189,-3.62966,Entire home/apt,288,3,150,2025-06-01,0.92,2,103,13,
+261878,Great Studio! Best Reviews!,1373873,Alvaro,Centro,Universidad,40.42377853393555,-3.7027809619903564,Entire home/apt,144,2,682,2025-07-13,4.05,1,208,39,ESHFTU00002810800017758900100000000000000000000000004
+263748,"LOFT ""C"" cerca de  IFEMA Madrid",1351865,Angela,Hortaleza,Valdefuentes,40.47142,-3.62881,Entire home/apt,114,2,163,2025-06-22,1.02,2,128,21,
+281224,The Royal Palace Opera Central Apartment,1466005,Pe,Centro,Palacio,40.41685,-3.70882,Entire home/apt,148,2,138,2025-06-01,1.26,1,328,2,ESFCTU00002809100019155900000000000000000000000000000
+287660,Beatiful downtown room with balcony,1496188,Juanpe,Centro,Universidad,40.42683,-3.71108,Private room,,1,11,2014-11-08,0.07,2,0,0,
+289555,B11-Priv bathroom.,901218,Myrko,Centro,Sol,40.41849,-3.70743,Private room,139,4,191,2024-11-07,1.30,21,301,4,
+310333,Temporary Apartment in the center,1596220,Paloma,Centro,Embajadores,40.40908377002321,-3.6951428069820658,Entire home/apt,64,186,181,2025-01-02,1.14,1,345,2,0
+336672,Great apartment ∞4 rooms∞ close to City Center,1716726,Jesús,Arganzuela,Delicias,40.39516,-3.69309,Entire home/apt,,2,198,2025-01-10,2.09,1,0,15,
+336834,2 bedroom apartament in Chueca-Fuen,1713427,Helena,Centro,Justicia,40.42242,-3.69562,Entire home/apt,84,5,71,2025-07-20,0.43,1,199,11,
+339144,COZY APARTMENT MADRID MALASAÑA,1721158,Pau&Patricia,Centro,Universidad,40.42838,-3.70345,Entire home/apt,90,25,151,2025-06-17,0.92,2,14,7,
+339171,PRADO MUSEUM AIR & OnSiteParking (*),1722284,Cesar,Centro,Cortes,40.41285,-3.69553,Entire home/apt,157,3,216,2025-09-06,1.32,1,85,14,ESFCTU000028089000196971000000000000000000000VT-65705
+342095,Lovely apartment CENTRAL MADRID !,1703448,Elena,Centro,Embajadores,40.41015,-3.69797,Entire home/apt,95,5,54,2025-09-14,0.33,2,158,9,
+345249,Paseo Castellana Deluxe Santiago Bernabeu,1751133,The Punset Family,Tetuán,Almenara,40.47148,-3.68946,Entire home/apt,160,90,32,2024-04-29,0.21,1,362,0,ESFCNT00002811500034944100000000000000000000000000001
+354838,Entire apartment Plaza de España!,1496188,Juanpe,Centro,Universidad,40.4249,-3.7097,Entire home/apt,,20,37,2018-07-03,0.23,2,0,0,
+361053,"Cozy, luminous  excellenty placed",1729503,Ana,Retiro,Niño Jesús,40.40988,-3.67503,Entire home/apt,115,2,319,2025-09-12,1.95,1,105,57,VUT 8713
+363476,PUERTA DEL SOL-QUIET DOWNTOWN,1836617,Bibiana,Centro,Sol,40.41676,-3.70682,Private room,70,2,658,2025-09-08,4.02,1,271,63,
+371532,"Fantastic Location. Great apartment, Opera",1871034,Olga,Centro,Palacio,40.41944,-3.70945,Entire home/apt,110,2,188,2025-09-06,1.16,1,30,29,
+376379,Great Studio for Rent in Madrid,1892467,Laura,Centro,Embajadores,40.41115,-3.69673,Entire home/apt,70,4,44,2025-08-04,0.31,3,209,6,
+402588,PUERTA DEL SOL l - MADRID CENTRE,1408525,Mad4Rent,Centro,Sol,40.4149,-3.70331,Entire home/apt,144,3,253,2025-08-16,1.66,75,135,23,ESFCNT00002808900027768700000000000000000000000000003
+404569,GRAN VIA  -  Vll -MADRID CENTRE,1408525,Mad4Rent,Centro,Universidad,40.42552,-3.70589,Entire home/apt,117,3,109,2025-08-26,0.85,75,110,14,ESFCNT000028108000465716000000000000000000000000000007
+406341,"Quiet downtown Madrid, nearby all",2024487,Fernando,Salamanca,Lista,40.42978,-3.67817,Private room,27,4,215,2025-08-30,1.32,1,188,18,ESHENT00002808800036050400100000000000000000000000001
+414763,LATINA - lV - STUDIO MADRID CENTRE,1408525,Mad4Rent,Centro,Embajadores,40.41281,-3.70749,Entire home/apt,94,3,126,2025-08-16,0.80,75,107,18,ESFCNT00002809100067326000000000000000000000000000003
+449218,"Central, fully equipped, best price",2230279,Marina,Centro,Justicia,40.42849,-3.70183,Entire home/apt,64,4,497,2025-09-11,3.06,1,154,50,
+456165,Nice room in Madrid,617086,Agata,Carabanchel,Comillas,40.39032,-3.71382,Private room,,2,18,2024-03-16,0.18,1,0,0,
+459362,PUERTA DEL SOL- ll - MADRID CENTRE,1408525,Mad4Rent,Centro,Sol,40.41592,-3.70177,Entire home/apt,129,3,149,2025-08-20,1.11,75,119,28,ESFCNT00002808900026682700000000000000000000000000007
+462072,Ático Celestial en Barrio La Latina,2296476,José Manuel,Centro,Palacio,40.40869,-3.71073,Entire home/apt,178,3,233,2025-09-05,1.44,1,259,42,VT-11049
+469231,ATICO PRECIADOS,1408525,Mad4Rent,Centro,Palacio,40.41941,-3.70823,Entire home/apt,139,3,82,2025-08-21,0.62,75,115,11,ESFCNT00002810800013018800000000000000000000000000009
+470132,❤Quiet & Comfortable apartment downtown,2332600,Rodrigo,Centro,Embajadores,40.41018,-3.70164,Private room,108,31,54,2025-04-19,0.33,1,133,2,ESHFNT00002811800019084600100000000000000000000000005
+471328,PUERTA DEL SOL - Vll -MADRID CENTRE,1408525,Mad4Rent,Centro,Sol,40.41628,-3.70364,Entire home/apt,126,3,213,2025-08-28,1.35,75,122,24,ESFCNT00002808900033189100000000000000000000000000001
+479718,"Estadio Metropolitano,  20 minutes to Sol by tube",2376402,Jesús,San Blas - Canillejas,Rosas,40.43202,-3.60353,Private room,91,1,33,2025-07-23,0.20,2,89,13,
+491070,newly renovated apt best views of Madrid A/A,2427722,Ignacio,Centro,Universidad,40.42885,-3.70479,Entire home/apt,68,120,26,2025-07-19,0.16,1,345,5,VT-8441
+502918,Habitación Alquiler Temporal Paisaje de la Luz,2480913,Elvira,Centro,Cortes,40.41155,-3.69492,Private room,50,3,185,2025-06-29,1.62,1,228,26,ESHFNT00002808900027329000100000000000000000000000007
+506956,Precioso  apartamento  céntrico,1932547,Nieves,Ciudad Lineal,Concepción,40.44117,-3.64841,Entire home/apt,119,1,742,2025-09-08,6.35,1,24,84,
+507614,Malasaña: Amazing&extremely central 2BD flat,2501740,Moises&Cristina + Little Sophie&Eli,Centro,Universidad,40.42323,-3.70434,Entire home/apt,114,15,54,2025-07-26,0.34,5,271,14,VT-8051
+510973,Habitación céntrica a 1 min de Plza Santa Ana,2517520,Ruben,Centro,Cortes,40.41412,-3.70057,Private room,101,1,21,2024-10-27,0.21,1,356,1,
+514917,"Nice room, nice flat",83531,Abdel,Latina,Puerta del Angel,40.40445,-3.7398,Private room,,4,26,2018-07-27,0.17,2,226,0,
+521367,Penthouse with terrace in SOL,2564339,Alfonso,Centro,Sol,40.4154,-3.70255,Entire home/apt,1100,3,146,2022-10-02,0.92,24,94,0,00000
+522563,Beautiful loft in downtown Madrid,1652272,Xuan,Centro,Palacio,40.41152,-3.70991,Entire home/apt,181,4,121,2025-05-05,0.90,1,71,7,ESFCNT00002809100053834700000000000000000000000000009
+524003,Habitación con baño privado a 3 minutos de P Mayor,2576044,Angel,Centro,Embajadores,40.41327,-3.70223,Private room,93,2,609,2025-09-13,3.86,1,255,54,ESHFNT00002811800018498200100000000000000000000000009
+526162,Single room in shared flat. Central,2249249,David,Retiro,Pacífico,40.4057,-3.67605,Private room,,2,1,2012-08-04,0.01,1,0,0,
+526513,Sol.  Your home in Madrid´s Heart,1134989,Rut Y Oscar,Centro,Sol,40.41604,-3.70834,Entire home/apt,127,2,913,2025-09-07,5.66,1,273,87,ESFCTU0000281700006987600000000000000000000000VT28037
+531677,Bright room in the Gran Via!!!!,2613319,David,Centro,Universidad,40.42286,-3.70236,Private room,,4,603,2025-06-23,3.82,1,2,8,
+544736,SUNNY & EASY ACCESIBLE BEDROOM,1284868,Rocio,Chamartín,Hispanoamérica,40.45841,-3.67598,Private room,38,7,100,2025-09-01,0.67,2,105,4,
+552183,Double cozy room in Madrid historic center,2713304,Belén,Centro,Cortes,40.41309,-3.69775,Private room,53,3,426,2025-09-10,2.65,1,279,39,
+560941,Elegant Salamanca apartment perfect for couples-SR,596469,Gabriel,Salamanca,Recoletos,40.42296831342578,-3.6909537272586075,Entire home/apt,117,1,46,2025-07-26,0.32,29,301,9,
+568190,"Rooms to rent to students,tourists",2795931,Pilar,Latina,Puerta del Angel,40.41016,-3.72863,Private room,19,2,195,2019-03-07,1.26,1,0,0,
+572048,Rooms to rent in a shared flat,1689652,Alfredo,Chamberí,Trafalgar,40.42993,-3.70339,Private room,,3,0,,,1,0,0,
+578731,"Centric, Quiet, Bright Apartment.",2847013,Santiago,Centro,Universidad,40.42551,-3.70812,Entire home/apt,,2,472,2025-06-29,2.95,3,0,32,VT680
+588382,Apartment in the center of Madrid,2902269,Ane,Centro,Embajadores,40.41151,-3.70257,Entire home/apt,,2,5,2014-05-19,0.03,1,0,0,
+588518,Penthouse with Stunning Balcony Near Plaza Mayor,2267893,Ana,Centro,Palacio,40.4158,-3.70962,Entire home/apt,243,3,85,2025-05-24,0.64,1,179,5,VT-12828
+590710,Single/Double private room,2913511,Amparo,Usera,San Fermín,40.36725,-3.68875,Private room,48,5,105,2025-07-16,0.66,1,238,18,
+594298,"Great Design, Views and Location",153391,Fernando,Centro,Sol,40.41906,-3.70627,Entire home/apt,173,1,621,2025-09-06,3.94,5,14,72,
+595055,ROOM DUPLEX-ATICO NEAR MADRID RIO,2940355,Teresa,Carabanchel,Comillas,40.39523,-3.7132,Private room,21,2,19,2019-06-26,0.12,1,74,0,
+598771,Atocha Attic - Unbeatable Location,2678039,Miguel,Arganzuela,Palos de Moguer,40.40661,-3.6952,Entire home/apt,99,3,116,2025-08-01,0.78,2,35,26,ESFCNT00002816700060586700000000000000000000000000005
+599134,Cosy Plaza Mayor apartment in central Madrid,1567773,Lara,Centro,Sol,40.41596,-3.70846,Entire home/apt,,30,7,2017-12-05,0.04,1,0,0,
+605339,NiceStay_HighValue_Orange RoomWIFI,2783896,Ivaylo,Latina,Lucero,40.40743,-3.74293,Private room,29,10,295,2025-08-27,1.86,3,117,35,ESHFNT00002810600004757400100000000000000000000000001
+610675,"Beautiful attic, best location.",2174652,María,Centro,Sol,40.41769,-3.69974,Entire home/apt,,3,7,2015-08-17,0.04,1,0,0,
+616027,"Quiet room well located, Av.America",3053021,Sonia,Chamartín,Prosperidad,40.43922,-3.67574,Private room,,1,74,2018-09-19,0.47,1,0,0,
+625566,DUPLEX AT MADRID CENTER WITH POOL,2773350,Ainhoa,Arganzuela,Acacias,40.40349,-3.70418,Entire home/apt,,2,25,2017-01-02,0.17,1,0,0,
+628394,"Spectacular Triplex in Canaleja, Sol",3121587,Pullover,Centro,Sol,40.417301177978516,-3.702075958251953,Entire home/apt,406,2,92,2025-07-22,0.58,3,48,11,VT-M-3436
+643471,CHEAP & NICE B&B IN MADRID CENTRE,3290138,Juan Jesus,Centro,Embajadores,40.41256,-3.70373,Shared room,,5,48,2022-03-25,0.33,2,0,0,
+644656,Room next to the Metro,3226403,Lili,Ciudad Lineal,Pueblo Nuevo,40.42432,-3.6399,Private room,35,7,4,2023-01-19,0.06,2,363,0,
+655514,Room for one or two people,3226403,Lili,Ciudad Lineal,Pueblo Nuevo,40.42432,-3.6399,Private room,30,20,5,2023-09-18,0.16,2,196,0,
+663761,Habitacion con litera para 2 o 3,3352121,Fran&Joni,Villa de Vallecas,Casco Histórico de Vallecas,40.37093,-3.62298,Private room,,1,4,2015-12-06,0.03,1,0,0,
+683969,I share my flat.Two bedroom.Women.,3487329,KMitocondria,Carabanchel,Puerta Bonita,40.37609,-3.74279,Entire home/apt,,1,0,,,1,0,0,
+684564,"ROYAL PALACE, OPERA, PLAZA MAYOR, LATINA, SOL",1941314,Xavier,Centro,Palacio,40.41747,-3.70979,Entire home/apt,243,3,175,2025-05-31,1.20,1,365,9,
+688795,Penthouse Plaza Mayor - Felipe III Balcony,1732442,Anna,Centro,Sol,40.41584,-3.70683,Entire home/apt,158,3,282,2025-09-02,1.81,7,123,40,ESHFNT00002809100010266100300000000000000000000000001
+689099,Lujo a tu alcance,3357259,Mercedes,Ciudad Lineal,Costillares,40.47444,-3.67135,Private room,,1,15,2017-12-22,0.10,1,0,0,
+696928,alquilo habitación,3569462,Claudia,Salamanca,Lista,40.43003,-3.67429,Private room,,2,109,2025-06-22,0.99,2,0,15,
+704155,Apartment  in the center of Madrid,3606346,José,Centro,Embajadores,40.41389,-3.70461,Entire home/apt,117,1,441,2025-09-01,2.81,6,37,50,ESFCNT00002811800040127000000000000000000000000000003
+709208,Apartment in the heart of Madrid,3648882,Luz,Centro,Sol,40.41697,-3.70732,Entire home/apt,97,2,862,2025-09-12,5.48,1,323,93,VT4761
+716292,Just in the centre: Malasaña-Chueca,3691303,Paloma,Centro,Universidad,40.42616,-3.70263,Entire home/apt,147,3,120,2025-09-02,0.85,1,292,13,ESFCNT00002810800034610700000000000000000000000000009
+726951,Big studio in Gran Vía,2172169,Eva,Centro,Universidad,40.42105,-3.70349,Entire home/apt,86,3,3,2025-08-10,0.02,1,233,2,
+727588,"CENTRIC NEAR TO M30, 2 BEDROOMS",498646,Irma,Puente de Vallecas,San Diego,40.39368,-3.66975,Entire home/apt,52,30,33,2025-06-12,0.27,1,222,3,ESFCNT00002805300000759900000000000000000000000000007
+730502,APARTMENT FOR 6 PEOPLE LOCATED IN THE CITYCENTRE,3797913,Rocio,Centro,Palacio,40.41826,-3.71244,Entire home/apt,150,5,110,2025-09-11,0.84,2,26,19,VT-51
+733365,Espacio acogedor para tu relax y descanso.,3821608,Charo,Chamberí,Trafalgar,40.43653,-3.70421,Private room,43,5,119,2025-07-01,0.86,1,10,13,ESHFNT00002810900012823600100000000000000000000000009
+747873,Stylish apartment in the city center,1625657,Matias,Centro,Universidad,40.42329,-3.70833,Entire home/apt,114,7,414,2025-08-30,2.64,3,50,37,VT-6783
+748627,"In the heart of Madrid, cosy and adorable flat",3802511,Angeles,Centro,Embajadores,40.40678,-3.69915,Entire home/apt,133,31,54,2025-06-28,0.35,1,191,21,
+748854,Host family in the center of Madrid,1888816,Margarita,Arganzuela,Acacias,40.40333,-3.7025,Private room,46,5,212,2025-09-14,1.38,3,160,13,ESHFNT00002803700026698900200000000000000000000000006
+750251,Apartasol Apartamentos Dana,130907,Danuta Weronika,Centro,Universidad,40.42063868265047,-3.705671159481837,Entire home/apt,156,5,1,2025-07-12,0.45,17,285,1,
+750257,Apartamentos Dana Madrid,130907,Danuta Weronika,Centro,Universidad,40.42057,-3.70486,Entire home/apt,147,5,24,2025-08-27,0.16,17,314,1,
+751527,Gran apartamento Plaza de España (Estan.Temporada),3951702,Juan Antonio,Centro,Universidad,40.42482,-3.71084,Entire home/apt,274,32,103,2024-11-29,0.68,1,271,5,ESFCNT00002810800007499400000000000000000000000000001
+751530,Downtown Apartment.PLAZA MAYOR.Wifi.Cozy.Cleansed.,3898452,Consuelo,Centro,Sol,40.41429,-3.70649,Entire home/apt,63,2,622,2025-06-26,3.97,2,0,49,VT-12957
+752424,2br Apartment La Latina / Rastro,216570,Miguel,Centro,Embajadores,40.40687,-3.70917,Entire home/apt,,2,116,2022-07-10,0.74,1,83,0,
+754678,APARTMENT IN THE CENTRE OF MADRID.,3961468,Domingo,Centro,Cortes,40.41382,-3.69514,Entire home/apt,157,3,438,2025-08-30,2.84,1,95,43,
+755587,Centro/Apartm/Plaza Mayor/Wifi/cozy,3898452,Consuelo,Centro,Palacio,40.41497,-3.70853,Entire home/apt,63,3,579,2025-06-27,3.73,2,0,44,VT-12958
+758670,Cozy bedroom wi-fi /Airport/ Ifema/ Metropolitano.,2536524,Danna Elizabeth,San Blas - Canillejas,Arcos,40.4267,-3.61631,Private room,42,20,31,2025-07-01,0.24,6,155,4,ESHFNT00002814800012515900400000000000000000000000000
+760482,Dúplex-Penthouse Cuzco-Castellana Smart,4008643,Smart Apartments Madrid,Tetuán,Castillejos,40.45989,-3.69472,Entire home/apt,,3,109,2025-05-29,0.70,2,0,5,ESFCNT00002809400012949200000000000000000000000000009
+761159,DOWNTOWN-APARTMENT-PLAZA MAYOR-COZY-WIFI-PARKING.,4012290,Alberto,Centro,Sol,40.41399,-3.70776,Entire home/apt,90,2,662,2025-07-26,4.23,2,6,73,VT-12959
+763214,Madrid - CASCO ANTIGUO - Palacio Real,4032439,Maria,Centro,Palacio,40.40883973425041,-3.71506993463148,Entire home/apt,100,3,255,2025-08-30,1.79,1,6,49,
+772646,Hermoso loft  Puerta del Sol centro  SWIMMING POOL,3606346,José,Centro,Sol,40.41403,-3.70453,Entire home/apt,93,1,327,2025-08-31,2.15,6,51,42,ESFCNT00002811800032742600000000000000000000000000003
+780397,Nice flat in Madrid city centre,4068975,Alvaro,Arganzuela,Palos de Moguer,40.40115,-3.69657,Entire home/apt,142,3,22,2017-06-12,0.14,1,13,0,
+780743,habitacion en Malasaña plena centro de Madrid,2057313,Abdul,Centro,Universidad,40.42398,-3.70451,Private room,42,3,33,2025-06-09,0.75,1,365,7,
+793618,Heima Plaza Mayor - Latina 32,23603298,Heima,Centro,Palacio,40.41027,-3.7122,Entire home/apt,365,3,508,2025-09-02,3.33,18,306,33,ESFCNT00002810900038270600000000000000000000000000005
+797030,Cosy flat with terrace near subway,4198169,Willem,San Blas - Canillejas,Simancas,40.43602,-3.63506,Entire home/apt,58,4,355,2025-08-23,2.28,1,76,38,ESFCTU000028099000813679000000000000000000000VT-15160
+804681,Habitacion cerca del aeropuerto Barajas,4235741,Carlos,Barajas,Timón,40.47281,-3.58827,Private room,,60,1,2017-07-14,0.01,2,365,0,
+814647,"Alojamiento en familia, Madrid",4159117,Raquel,San Blas - Canillejas,Salvador,40.4403,-3.63464,Private room,,90,0,,,1,0,0,
+814870,Cozy  room in Madrid - Atocha (3),4281126,Carmen,Retiro,Jerónimos,40.4077,-3.68473,Private room,38,1,240,2025-09-11,1.57,3,153,51,
+817184,wonderful apartment in the center.,4292037,Miguel,Centro,Cortes,40.4112,-3.69567,Entire home/apt,54,2,370,2025-08-25,2.42,5,319,22,
+817848,Cozy apartment downtown Madrid,4295642,Luisa,Centro,Justicia,40.42171,-3.69823,Entire home/apt,100,7,282,2025-09-08,1.82,1,191,21,VT - 8035
+819738,Tranquilo cerca del Palacio Real,723539,Eloísa,Centro,Palacio,40.42033,-3.70862,Entire home/apt,150,1,92,2025-08-12,0.60,10,1,7,ESFCNT00002809100018012600000000000000000000000000007
+821860,Madirid Historical Center.Bathroom,4280501,Mariano,Centro,Embajadores,40.41013,-3.70453,Private room,65,3,475,2023-09-26,3.28,1,60,0,
+833871,Beautiful apartment in the center,4292037,Miguel,Centro,Universidad,40.42556,-3.70175,Entire home/apt,68,2,314,2025-08-24,2.03,5,255,28,
+834562,Nice family place close to Féria de Madrid 120SQ.,4365768,Vicente,Barajas,Timón,40.46913,-3.58258,Entire home/apt,148,2,310,2025-08-16,2.06,1,51,39,343
+834675,El gusto por los nuevos encuentros.,4190662,Victoria,Puente de Vallecas,Numancia,40.39826,-3.66722,Private room,42,2,198,2025-07-07,1.38,1,84,15,ESHFNT00002814500044998800100000000000000000000000009
+835333,"Best Design, Comfort and Location",153391,Fernando,Centro,Sol,40.41901,-3.70631,Entire home/apt,106,1,457,2025-09-10,2.97,5,18,69,
+838698,Big cozy room in Atocha (2),4281126,Carmen,Retiro,Pacífico,40.40646,-3.68289,Private room,38,1,932,2025-09-13,6.14,3,141,142,
+838712,Cozy room - Atocha (1),4281126,Carmen,Retiro,Pacífico,40.40625,-3.68479,Private room,25,1,216,2020-09-01,1.40,3,0,0,
+840561,Cute and cozy apartment,4279976,María,Moncloa - Aravaca,Ciudad Universitaria,40.44919,-3.71006,Entire home/apt,,2,5,2017-07-31,0.03,1,0,0,
+842078,"Central Gran Via Apt | A/C, WIFI & Weekly Cleaning",4396676,Vale,Centro,Sol,40.41726,-3.70269,Entire home/apt,97,90,40,2025-07-30,0.26,1,267,1,ESFCNT00002810900045674200000000000000000000000000007
+846558,Clean room in the heart of Madrid,2489796,Ernesto,Centro,Sol,40.41858,-3.70077,Private room,,7,605,2025-09-01,3.94,1,0,11,
+847273,Apartamento en Madrid ideal grupos,4424222,Francisco,Moratalaz,Marroquina,40.40721,-3.64994,Entire home/apt,249,3,229,2025-07-26,1.51,5,40,33,
+848480,"Amplio, luminoso y bonito, en el centro de Madrid",153391,Fernando,Centro,Sol,40.41888,-3.70645,Entire home/apt,295,2,119,2025-07-15,0.79,5,5,25,
+862752,Room in central apartment. Breakfast included,4522970,José,Arganzuela,Palos de Moguer,40.40196,-3.6974,Private room,46,2,125,2019-01-03,0.89,1,331,0,
+864488,Your little shelter,3631892,Juan Carlos,Centro,Embajadores,40.40956,-3.7009,Entire home/apt,93,2,592,2025-09-12,3.82,1,252,66,
+874029,"B&B in a bright room, Madrid!+wiffi",4603165,Prado,San Blas - Canillejas,Salvador,40.4449,-3.63508,Private room,90,2,95,2025-06-01,0.68,1,364,6,
+874273,Sol-lux confort Madrid Fantastid,4575984,Francisco,Centro,Sol,40.41596,-3.70431,Entire home/apt,193,2,188,2025-07-06,1.25,1,27,23,
+874842,Cosy little apartment in Goya,4618098,M Victoria,Salamanca,Goya,40.4256315,-3.6714298,Entire home/apt,83,5,4,2025-01-02,0.19,1,129,1,
+886019,3 BR sunny apartment Madrid Center,4697070,Hortensia,Chamberí,Gaztambide,40.43808364868164,-3.7124500274658203,Entire home/apt,110,30,52,2020-03-15,0.34,1,254,0,Exempt
+888289,Right in Madrid's City Center with Video Projector,4710774,María,Centro,Universidad,40.42656,-3.7036,Entire home/apt,268,4,543,2025-09-07,3.58,2,67,58,VT1003
+892453,NICEStay_High Value(WhiteRoom)_WIFI,2783896,Ivaylo,Latina,Lucero,40.40726,-3.74174,Private room,,3,10,2020-02-02,0.07,3,0,0,
+903707,Center of Madrid,4831338,Angel,Centro,Embajadores,40.40766,-3.69952,Entire home/apt,85,10,86,2025-07-04,0.56,2,25,8,
+904741,Apartamento 2 céntrico Sol Madrid.,4839888,Alicia,Centro,Sol,40.41845,-3.70544,Entire home/apt,218,2,572,2025-08-31,3.77,12,218,71,VT-4003
+904769,Apartamento 1 céntrico Sol Madrid.,4839888,Alicia,Centro,Sol,40.41866,-3.70547,Entire home/apt,103,2,577,2025-08-28,3.84,12,249,66,VT-3533
+904775,Apartamento 3 céntrico Sol Madrid.,4839888,Alicia,Centro,Palacio,40.42062,-3.70766,Entire home/apt,200,2,512,2025-08-30,3.41,12,242,50,VT-3532
+912617,Habitacion Reservada Madrid,4897332,Juan,Ciudad Lineal,Concepción,40.4334,-3.65682,Private room,360,7,1,2019-11-03,0.01,1,364,0,
+913536,Bedroom with bathroom in Malasaña,4903694,Henar,Centro,Universidad,40.42157,-3.70539,Private room,,1,13,2015-09-11,0.10,3,0,0,
+914057,Hoy Puede Ser Un Gran Día!!,4905854,Josefa,Puente de Vallecas,Palomeras Sureste,40.38901,-3.64185,Private room,26,1,282,2025-08-26,2.24,1,265,107,
+923140,Penhouse with Lovely Terrace,1574604,Jorge & Angelina,Centro,Universidad,40.42194,-3.70194,Entire home/apt,225,5,206,2025-09-08,1.41,1,129,20,
+925250,Chic & Sunny Apt. Historic District-Sol,4975799,Kristian,Centro,Sol,40.41538,-3.70351,Private room,68,1,764,2025-09-14,5.06,14,91,98,
+925339,Centre just walk and enjoy,4977367,Maria Jose,Centro,Universidad,40.422540963200944,-3.701240072319667,Entire home/apt,94,1,234,2025-07-24,1.54,5,57,6,VT8575
+926653,Cozy upscale apt museum mile AC,2864064,Nuba Gestion De,Centro,Cortes,40.41245,-3.69688,Entire home/apt,122,1,634,2025-09-04,4.14,20,309,51,VT 185
+938410,Elegant apartment  in the best area,9228673,Antonio Jose,Salamanca,Recoletos,40.42722,-3.68388,Entire home/apt,278,5,36,2025-06-17,0.25,4,333,6,
+948141,Penthouse with terrace heart of the  city,4722486,Marga,Centro,Universidad,40.42681,-3.7025,Entire home/apt,201,1,289,2025-08-29,1.95,1,134,14,ESFCTU00002810800001977300000000000000000000000002727
+948963,Sun+Balcon+Light+Relax+Green24hWIFI,2783896,Ivaylo,Latina,Puerta del Angel,40.40777,-3.74013,Private room,,2,211,2020-03-10,1.39,3,0,0,
+958020,SPRING SALES  AT Madrid Malasaña,5211661,Isabel,Centro,Universidad,40.42744,-3.70658,Entire home/apt,73,7,284,2020-09-01,1.87,1,261,0,
+961181,"Apartment for 3, Embajadores-La Latina-Lavapies.",5234573,Eva,Centro,Embajadores,40.40875,-3.70439,Entire home/apt,97,4,25,2025-07-19,0.25,8,166,2,ESFCNT00002803700039847500000000000000000000000000005
+983019,Room in pretty home Santa Rosa Street Madrid,5386601,Óscar,Puente de Vallecas,Numancia,40.40215,-3.66263,Private room,32,6,95,2025-07-08,0.63,1,203,20,
+989063,Preciosa casa equipada,3585435,Nuria,Ciudad Lineal,San Juan Bautista,40.44796,-3.66138,Entire home/apt,,300,0,,,1,0,0,
+1037715,Apartamento de lujo en pleno centro,5712665,Myriam,Centro,Palacio,40.41095,-3.71199,Entire home/apt,,100,43,2016-05-19,0.32,1,90,0,
+1044902,Masía el Ferrajón,5751753,Masia,Moncloa - Aravaca,Ciudad Universitaria,40.46549,-3.75115,Private room,,2,0,,,1,0,0,
+1053180,Cozy flat in the heart of Madrid,5798033,Federico,Centro,Embajadores,40.41045,-3.7057,Entire home/apt,136,2,389,2025-07-24,2.61,1,290,45,
+1053662,Private room in Madrid,5801580,Cono,Chamberí,Rios Rosas,40.44338,-3.69662,Private room,53,1,21,2024-07-21,0.14,1,85,0,
+1055724,Habitación en piso  con encanto barrio  Chambéry,5814460,Antonia,Chamberí,Arapiles,40.43542,-3.70755,Private room,47,2,36,2025-05-17,0.39,1,3,1,
+1065918,Downtown Bright Apartment Gran Vía | A002,5542111,Apartamentos Day Madrid,Centro,Universidad,40.421505,-3.704962,Entire home/apt,198,1,558,2024-12-23,3.73,31,142,3,ESFCNT00002810800047790000000000000000000000000000005
+1067941,Flat Nuevo.Metro 90 seconds.  Bedroom.Private bath,5876034,Jose,Tetuán,Almenara,40.46544,-3.69534,Entire home/apt,120,1,74,2024-10-27,0.52,2,72,4,
+1069174,Top Location :Thyssen & Prado !,5896428,Helena,Centro,Cortes,40.41328,-3.69498,Entire home/apt,130,2,357,2025-09-04,2.38,1,258,43,
+1082942,"Architect's Room, Green Patio, vegan&gayfriendly",2228918,Martin,Centro,Embajadores,40.40912,-3.70074,Private room,80,30,122,2025-09-04,1.01,1,139,20,VT-297
+1085217,Relaxing double room in Chueca,3612732,Eugenia,Centro,Justicia,40.42463,-3.69692,Private room,44,60,31,2021-11-09,0.21,1,363,0,
+1085898,3flats ideally located! Flat X:4people,2044655,Sylvia,Centro,Palacio,40.41301,-3.70848,Entire home/apt,134,20,43,2025-09-05,0.32,5,99,8,ESHFNT00002811800031435800200000000000000000000000000
+1086060,Beautiful Attic - Historic Building,5969817,Rosario,Centro,Palacio,40.41354,-3.7079,Entire home/apt,104,2,93,2025-08-31,0.74,1,15,26,ESFCNT00002809100037891200000000000000000000000000009
+1086124,3flats ideally located! Flat Y:3people,2044655,Sylvia,Centro,Embajadores,40.41368,-3.70544,Entire home/apt,101,20,44,2025-06-24,0.31,5,49,11,ESHFNT00002811800031435800100000000000000000000000001
+1087049,3flats idealy located! FlatsX + Y:8people,2044655,Sylvia,Centro,Embajadores,40.41353,-3.70715,Entire home/apt,225,5,82,2023-10-23,0.56,5,17,0,ESHFNT00002811800314358004000000000000000000000000008
+1092467,Autumn Special for the Blue House,153391,Fernando,Centro,Sol,40.41936,-3.70752,Entire home/apt,94,2,207,2025-09-06,1.38,5,18,54,
+1121429,STUDIO CENTER 2,6152491,Silmara,Centro,Palacio,40.4175,-3.7093,Entire home/apt,,4,364,2025-07-15,2.42,1,3,38,
+1133140,2 bedroom attic in Madrid center,641820,Felipe,Centro,Embajadores,40.41163,-3.69811,Entire home/apt,459,2,1,2019-06-02,0.01,1,83,0,
+1146228,Apartamento en corrala,6284655,Beatriz,Centro,Embajadores,40.4085,-3.69743,Entire home/apt,93,3,42,2023-09-04,0.31,1,14,0,
+1162707,NICE & BIG DOUBLE ROOM AT DOWNTOWN,1706029,David,Chamberí,Gaztambide,40.43715,-3.71356,Private room,86,1,151,2025-05-04,1.01,2,359,8,
+1168731,Nice Penthouse 10´ Madrid Center,1703448,Elena,Villaverde,San Andrés,40.34993,-3.70594,Entire home/apt,87,5,55,2025-08-26,0.41,2,241,12,VT-1571
+1176241,LUXURY FLAT  IN FRONT OF THE PRADO,6436336,Luis,Centro,Cortes,40.41031,-3.69438,Entire home/apt,49,30,12,2025-03-25,0.09,1,297,3,
+1177790,Madrid Centro. Zona Sol-Gran Vía. Cerca de todo!,6443996,Carmen,Centro,Justicia,40.42087,-3.70118,Entire home/apt,93,90,8,2024-12-31,0.06,1,281,1,
+1184735,LUXURY APARTMENT/Privileged location,4112877,Susana,Centro,Sol,40.4183,-3.70731,Entire home/apt,236,4,155,2025-07-22,1.07,13,31,11,ESFCNT00002809100062026400000000000000000000000000009
+1220946,Best Deal BRIGHT PICASSO SUITE SOL,6566447,Marga Casanova,Centro,Sol,40.41682,-3.70233,Entire home/apt,147,2,352,2025-08-17,2.36,3,223,46,VT- 8771
+1230677,Design apartment in Sol area,6712111,Sergio,Centro,Embajadores,40.41332,-3.70492,Entire home/apt,80,32,2,2017-08-17,0.01,1,79,0,ESFCNT00002808900001235600000000000000000000000000003
+1248292,Best Deal GOYA SUITE Historic SOL,6566447,Marga Casanova,Centro,Sol,40.41884,-3.702,Entire home/apt,128,2,297,2025-07-16,2.01,3,226,15,VT- 8770
+1251520,Room in excellent location - centre,6818751,Conrado,Centro,Palacio,40.41697,-3.70949,Private room,,3,70,2018-08-30,0.56,3,0,0,
+1254955,Madrid Central flat - Reina Sofía,6730063,Sara,Arganzuela,Palos de Moguer,40.40441,-3.69717,Entire home/apt,130,3,48,2020-03-08,0.33,1,77,0,VT-4159
+1263062,Central Double Room near Subway,4304796,Aaron,Arganzuela,Delicias,40.39963,-3.69485,Private room,50,3,498,2025-07-22,3.68,3,203,42,ESHFNT00002809000021255400100000000000000000000000005
+1263329,Central Garden Themed Room near Metro & Museums,4304796,Aaron,Arganzuela,Delicias,40.39848,-3.69692,Private room,52,3,492,2025-08-22,3.30,3,211,48,ESHFNT00002809000021255400200000000000000000000000004
+1266548,ApartJ GranVia-PalacioReal. Equipped with AC!,4839888,Alicia,Centro,Palacio,40.42239,-3.70986,Entire home/apt,93,2,500,2025-08-28,3.37,12,223,62,ESHFNT00002809100021625200100000000000000000000000005
+1267730,Best Deal Chic VELAZQUEZ SUITE SOL,6566447,Marga Casanova,Centro,Sol,40.41688,-3.70384,Entire home/apt,159,2,340,2025-09-12,2.29,3,202,46,VT- 8772
+1272747,"Apart A Gran Via-Palacio Real, Equipped with AC!",4839888,Alicia,Centro,Palacio,40.42055,-3.71043,Entire home/apt,82,2,447,2025-08-27,3.06,12,189,70,ESHFNT00002809100021625200200000000000000000000000004
+1274889,"Quiet flat in historical Chamberí (IE, CEF area)",2833018,Angel G,Chamberí,Almagro,40.43831228745207,-3.698593652243729,Entire home/apt,102,2,78,2025-05-03,0.53,2,6,8,
+1281843,Lovely flat in the centre of Madrid,6871745,Mar,Centro,Cortes,40.41784,-3.69943,Entire home/apt,,180,1,2018-05-05,0.01,2,0,0,
+1296584,Flat with two  bedrooms in the center of Madrid,7049661,Marina,Centro,Cortes,40.41312,-3.69776,Entire home/apt,,2,6,2018-04-29,0.06,1,0,0,
+1297217,"Plaza de Santa Ana bright 4 pax, 1 BR, 40 m2",4190343,Ramon,Centro,Cortes,40.41495,-3.70061,Entire home/apt,121,4,531,2025-08-26,3.57,28,274,47,ESFCNT00002808900008407000000000000000000000000000005
+1309325,"Fantastic room + private bathroom, WiFi + Smart TV",7117225,Jorge,Hortaleza,Valdefuentes,40.4926,-3.65542,Private room,,2,150,2024-06-07,1.49,1,0,0,
+1316794,"in Downtown ,cava baja, Madrid,Wifi",7153063,David,Centro,Embajadores,40.41263,-3.70751,Entire home/apt,103,3,157,2025-08-31,1.85,1,240,37,ESFCNT00002809100032505300000000000000000000000000007
+1320674,City center! Opera-Sol-Plaza Mayor,7170175,Andres,Centro,Palacio,40.417042,-3.709589,Entire home/apt,111,1,614,2025-09-09,4.31,2,29,53,
+1326972,Studio Chueca Madrid Center,7201628,Fidel,Centro,Universidad,40.42186,-3.70158,Entire home/apt,,3,15,2017-01-22,0.14,1,0,0,
+1330726,"Aparment in the famous ""rastro""",7218465,Jesus Y Amaia,Centro,Embajadores,40.40872,-3.70761,Entire home/apt,98,5,339,2025-09-01,2.35,3,19,27,vtxxxx
+1336818,Jardín Manaure Apartamento céntrico,7249376,Rosanna,Chamartín,Nueva España,40.46396,-3.68005,Entire home/apt,94,1,66,2025-07-10,0.49,1,311,28,VT9822
+1343630,"Quiet small room in central Chamberí (IE,CEF area)",2833018,Angel G,Chamberí,Almagro,40.43817,-3.69863,Private room,55,1,74,2024-10-11,0.51,2,50,2,
+1346747,Loft Duplex Historical center,7306349,Mauricio,Centro,Embajadores,40.40773,-3.70647,Entire home/apt,88,2,100,2025-05-11,0.68,1,159,18,
+1362476,MADRID CENTER- AIR CONDITIONING. NEXT TO GRAN VIA,7375454,Nuria,Centro,Universidad,40.42176,-3.7024,Entire home/apt,208,2,388,2025-04-22,2.64,1,89,5,VT-244
+1395084,Private Room for two w/private bathroom/ Bernabéu,7539510,Rafael,Chamartín,El Viso,40.44282,-3.68077,Private room,43,31,30,2025-04-07,0.24,2,299,2,ESHFNT00002803800057141700100000000000000000000000003
+1398273,Habitación privada en el centro y el mejor barrio,7552386,Eduardo,Centro,Cortes,40.41797,-3.69855,Private room,,1,0,,,1,0,0,
+1408400,A bonbon in the heart of Madrid,7595958,Sol,Centro,Palacio,40.41639,-3.71313,Entire home/apt,97,28,243,2025-04-15,1.66,1,270,4,ESFCNT00002809100028881500000000000000000000000000001
+1426027,"Precioso Apartamento  ""ALQUILER DE TEMPORADA""",5633658,Sergio,Centro,Palacio,40.41009,-3.71201,Entire home/apt,,4,240,2025-07-13,1.65,1,0,29,ESFCNT00002809100037378800000000000000000000000000005
+1427336,"CENTER, just walking with balcony¡¡¡",4977367,Maria Jose,Centro,Universidad,40.42157,-3.70276,Entire home/apt,,1,195,2025-07-30,1.34,5,40,34,vt8576
+1430003,Spacious and close to Gran Vía,2564339,Alfonso,Centro,Palacio,40.42183,-3.71091,Entire home/apt,114,6,188,2025-09-12,1.29,24,31,34,ESFCNT00002809100048356200000000000000000000000000007
+1431541,"Temporary rental. Spacious, well connected apartm.",7448200,David,Chamberí,Rios Rosas,40.44234,-3.69849,Entire home/apt,224,4,143,2025-07-21,0.98,1,122,17,ESFCNT00002809300006106100000000000000000000000000005
+1434789,Duplex-terrace Plaza de España,2564339,Alfonso,Centro,Palacio,40.42219,-3.71191,Entire home/apt,180,3,178,2025-09-09,1.22,24,31,41,ESFCNT00002809100048361600000000000000000000000000007
+1443639,Penthouse in centre with terrace,7751680,Maria,Arganzuela,Palos de Moguer,40.4058,-3.69604,Entire home/apt,100,30,59,2025-06-22,0.43,1,348,2,EXENTO ALQUILER DE TEMPORADA SEGÚN LA LAU
+1463482,Well connected Guesthouse in Madrid's green belt,7828783,Elizabeth,Fuencarral - El Pardo,Valverde,40.50377,-3.68884,Entire home/apt,88,4,312,2025-08-30,2.12,1,325,19,
+1473278,Penthouse Salamanca District 3BR - 2BTH - Wi-Fi,7652350,Gerardo,Salamanca,Goya,40.42303,-3.67129,Entire home/apt,152,31,49,2025-08-10,0.34,1,314,5,ESFCNT00002810400030766700000000000000000000000000003
+1485339,Apartamento Cerca del estadio WANDA METROPOLITANO,7943769,Javier,San Blas - Canillejas,Arcos,40.41909,-3.61418,Entire home/apt,,3,16,2019-09-29,0.16,1,0,0,
+1491263,7mtr2 central studyroom with wide window,6191568,Maria,Salamanca,Goya,40.4244,-3.67485,Private room,15,30,21,2025-06-30,0.15,1,7,1,
+1500875,Madrid Sol downtown duplexwith AC,4839888,Alicia,Centro,Palacio,40.41256,-3.70938,Entire home/apt,94,2,473,2025-09-13,3.30,12,249,58,ESHFNT00002809100033209900100000000000000000000000003
+1507595,Flat 3Rooms Ventas up to 6 easy to park,5574921,Jorge,Ciudad Lineal,Ventas,40.42662,-3.65387,Entire home/apt,69,300,48,2018-09-30,0.38,1,365,0,
+1522608,Acogedor Apartamento.CENTRO. EN CHUECA/JUSTICIA/,8125749,Maria,Centro,Justicia,40.426031,-3.698134,Entire home/apt,113,3,22,2023-10-19,0.15,2,341,0,
+1529540,Habitación doble sin ruidos,8158807,Olga,Villa de Vallecas,Casco Histórico de Vallecas,40.36148,-3.59824,Private room,45,2,99,2025-05-24,0.74,1,354,13,
+1532354,Aparment in latina in the center,7218465,Jesus Y Amaia,Centro,Embajadores,40.41055,-3.70656,Entire home/apt,64,5,247,2025-09-01,1.71,3,27,21,vtxxxx
+1547100,Comfy room for 2 non smokers in cosy shared flat,8231348,Krishna,Latina,Cármenes,40.40296,-3.74469,Private room,,2,82,2025-04-27,0.57,1,90,2,
+1569343,LOFT de diseño  Ortega y Gasset,8345477,Fernando,Salamanca,Lista,40.42929,-3.67663,Entire home/apt,108,5,109,2025-02-02,0.75,1,168,10,
+1579108,Apart Luna Palace,6816328,Omar,Centro,Universidad,40.42171,-3.70564,Entire home/apt,87,2,220,2025-05-13,1.75,1,11,21,
+1593044,BEAUTIFUL APARTMENT IN THE CENTER,1706029,David,Chamberí,Gaztambide,40.43778,-3.71294,Entire home/apt,183,1,35,2024-07-14,0.28,2,365,0,
+1595592,Aeropuerto-IFEMA-Wanda Metropolitano-CC.Plenilunio,8508444,Ana,San Blas - Canillejas,Rejas,40.44544,-3.5861,Entire home/apt,,5,2,2022-01-07,0.04,1,0,0,
+1607436,quiet/luminous flat Madrid center,5790036,Gabrielle,Centro,Universidad,40.42595,-3.7053,Private room,,3,50,2018-12-31,0.35,1,0,0,
+1609815,Nice apartament near down town,3514685,Miguel Angel,Retiro,Ibiza,40.41697,-3.67319,Private room,60,2,257,2025-08-27,1.80,1,220,38,
+1621371,Between Gran Vía & Palacio Real,2564339,Alfonso,Centro,Palacio,40.42063,-3.71193,Entire home/apt,114,3,187,2025-08-29,1.33,24,32,26,ESFCNT00002809100048357900000000000000000000000000005
+1622564,Duplex-terrace close to Gran Vía,2564339,Alfonso,Centro,Palacio,40.42152633589287,-3.7119881544706796,Entire home/apt,268,4,205,2025-09-07,1.44,24,55,21,ESFCNT00002809100048360900000000000000000000000000009
+1623202,PROARQUINSA apartamentos en madrid,8631882,Proarquinsa,Arganzuela,Acacias,40.40366,-3.7059,Entire home/apt,,3,103,2025-05-31,1.13,5,2,10,VT-3337
+1628485,C22-Low cost room.,901218,Myrko,Centro,Palacio,40.41856630367691,-3.7091076431836085,Private room,152,1,213,2024-10-20,1.46,21,365,2,
+1636170,"WOW! PRINCIPE SANTA ANA Wifi!!! 2br, LIFT",8647044,Carmen,Centro,Cortes,40.4163,-3.70046,Entire home/apt,236,7,87,2025-08-24,0.62,7,336,11,
+1644183,Alquiler habitación individual,1766434,Guiomar,Chamartín,Prosperidad,40.442649841308594,-3.6739718914031982,Private room,46,15,64,2025-08-12,0.54,1,138,9,ESHFNT00002810200016770000100000000000000000000000001
+1644403,Beautiful studio in the heart of Ma,3606346,José,Centro,Embajadores,40.41396,-3.70446,Entire home/apt,102,1,444,2025-08-31,3.05,6,46,51,ESFCNT00002811800032725900000000000000000000000000007
+1665067,Habitación muy bien comunicada,8814428,Amadeo,Usera,Moscardó,40.38533,-3.71209,Private room,26,28,21,2024-05-05,0.16,2,0,0,
+1680271,Imperial Deluxe Plaza Mayor,2864064,Nuba Gestion De,Centro,Sol,40.41474,-3.70744,Entire home/apt,125,1,536,2025-08-31,3.67,20,324,38,VT 7132
+1683393,SPECTACULAR LOFT OF THREE FLOORS,8901422,Valentina,San Blas - Canillejas,Simancas,40.44033,-3.61872,Entire home/apt,185,2,311,2021-06-27,2.17,2,0,0,
+1691073,"Sol, big and quiet.300MB WIFI. check the opinions!",8933508,Pablo,Centro,Sol,40.41666,-3.70222,Entire home/apt,120,3,341,2025-09-06,2.35,2,198,40,ESFCNT00002808900030759900000000000000000000000000009
+1695083,Downtown Comfortable Apartment Gran Vía | A006,5542111,Apartamentos Day Madrid,Centro,Universidad,40.4217,-3.704667,Entire home/apt,199,1,327,2025-08-28,2.27,31,149,6,ESFCNT00002810800047791700000000000000000000000000003
+1698916,"URBAN SANTA ANA,Central! Best Tapas area Wifi! 1BR",8647044,Carmen,Centro,Cortes,40.41555,-3.69955,Entire home/apt,119,7,50,2025-05-10,0.36,7,346,4,
+1716687,B12-Casa Opera.,901218,Myrko,Centro,Palacio,40.41919,-3.70915,Private room,78,4,196,2024-10-22,1.35,21,273,3,
+1737408,Great refurbish apartment for vacations,4424222,Francisco,Moratalaz,Fontarrón,40.40564,-3.65427,Entire home/apt,167,3,196,2025-08-04,1.53,5,51,27,
+1737767,CONFORT IN THE HEART OF MADRID,9137401,Rafael,Centro,Cortes,40.41466,-3.70115,Entire home/apt,196,2,307,2025-01-02,2.14,1,23,11,VT-4879
+1742289,Estudio: Downtown Historic District Royal Palace,9172209,Alberto,Centro,Palacio,40.41535,-3.7101,Entire home/apt,60,3,319,2025-08-29,2.21,2,300,48,
+1750838,Triángulo del Arte temporary rental not touristy,9210324,Álvaro,Centro,Embajadores,40.41014,-3.70096,Entire home/apt,115,3,204,2025-07-07,1.47,1,218,12,ESFCNT00002811800036676000000000000000000000000000007
+1755242,Cozy Urban Apt. Historic District-Sol,4975799,Kristian,Centro,Sol,40.4152,-3.70429,Entire home/apt,144,1,690,2025-09-12,4.75,14,119,73,
+1763683,Luxury apartment in the center wifi,4292037,Miguel,Centro,Universidad,40.42318,-3.70166,Entire home/apt,68,2,410,2025-04-09,3.32,5,269,11,
+1765529,NICE APARTMENT IN MADRID CENTER,9277975,Raul,Centro,Palacio,40.40955,-3.71055,Entire home/apt,86,50,72,2025-01-20,0.52,1,97,2,
+1774049,Central House,4200231,Leticia,Arganzuela,Palos de Moguer,40.40498,-3.7006,Entire home/apt,155,2,76,2025-05-25,1.48,1,238,17,VT-12704
+1779465,View to Plaza Mayor,1713524,Oliver,Centro,Sol,40.41508865356445,-3.707134962081909,Entire home/apt,270,2,125,2025-07-09,0.98,1,25,16,
+1788102,Private Bathroom.,901218,Myrko,Centro,Palacio,40.4142968542387,-3.7096855812720637,Private room,133,3,229,2025-09-06,1.58,21,344,33,
+1790515,Room bathroom almost private. Parking. Ideal girl,8622607,Rocio,Moncloa - Aravaca,Casa de Campo,40.42397,-3.7303,Private room,,1,6,2017-09-20,0.04,1,251,0,
+1790920,Lovelly studio for 2 in the heart of Madrid,6915283,Joao,Centro,Universidad,40.42896,-3.70693,Entire home/apt,,2,0,,,1,0,0,
+1797544,"Charming Salamanca apartment, 1BR. - VI",596469,Gabriel,Salamanca,Recoletos,40.42129424736724,-3.683965195613257,Entire home/apt,127,1,32,2025-07-04,0.24,29,275,2,
+1846297,Beautiful attic near center.,2519411,Paulina,Retiro,Pacífico,40.40155,-3.67772,Entire home/apt,,4,21,2017-05-28,0.15,1,0,0,
+1854759,Madrid Rio-Palacio Real Room Own WC,1364024,Pedro,Latina,Cármenes,40.40847,-3.72231,Private room,38,10,73,2025-09-05,0.55,1,80,14,
+1858255,Malasaña-Justicia-Chueca with jacuzzy,9696587,Gisela,Centro,Universidad,40.42363,-3.70076,Entire home/apt,209,32,270,2025-09-03,1.93,2,51,14,ESFCNT00002810800002172100000000000000000000000000001
+1863038,Modern and bright Duplex in La Latina/Plaza Mayor,1769179,Ian & Alberto,Centro,Palacio,40.41012,-3.71149,Entire home/apt,225,1,179,2025-06-09,1.24,1,245,11,
+1865189,Madrid City Center. Double Room,1172225,Eva,Chamberí,Arapiles,40.43597,-3.70842,Private room,,3,9,2014-06-06,0.06,3,0,0,
+1901306,Cute apartment in Madrid center,9872400,Marta,Centro,Embajadores,40.409671783447266,-3.70320200920105,Entire home/apt,77,2,66,2023-04-21,0.46,1,22,0,Exempt
+1910871,"3 Bdr PH, Best Views, Madrid Center",1985408,Cristina,Centro,Palacio,40.41142,-3.71047,Entire home/apt,166,1,149,2025-07-13,1.09,1,342,17,
+1926546,Penthouse citycenter - 20m2 terrace,9278712,Leticia,Centro,Embajadores,40.41209,-3.70278,Entire home/apt,,4,16,2017-05-21,0.12,1,0,0,
+1927108,Habitaciones Madrid centro,9982624,Gaelle,Chamberí,Trafalgar,40.43089,-3.70486,Private room,34,3,2,2023-07-10,0.05,1,105,0,
+1928731,ROMANTIC in downtown Madrid. Bathtub.,5149901,Oihane,Centro,Embajadores,40.41154,-3.70803,Entire home/apt,500,5,223,2025-06-17,1.56,1,26,13,0000060466
+1956372,"Bonita, acogedora y en pleno centro",4068912,Jorge,Centro,Justicia,40.42094,-3.70045,Private room,1286,1,220,2020-06-05,1.54,1,365,0,
+1958786,Hi-Fi Apartament Centro Chueca AC,8607804,Pierre & Ely,Centro,Justicia,40.42515,-3.69927,Entire home/apt,,3,27,2024-03-31,0.19,2,0,0,
+1973442,Room to Rent. City Center,10189139,Benito,Centro,Embajadores,40.41128,-3.70224,Private room,76,6,207,2025-07-08,1.55,1,185,10,49/811672.9/25
+1990801,"Madrid Classy flat I, 6 peop, 80 sqm, 2 BR, 2 BTHR",4190343,Ramon,Centro,Cortes,40.41497,-3.7014,Entire home/apt,230,4,632,2025-08-27,4.42,28,217,51,ESFCNT00002808900032045100000000000000000000000000001
+2001012,Monthly Rental Charming Apartment Glorieta Bilbao,353738,Raquel,Centro,Universidad,40.42883,-3.70233,Entire home/apt,73,28,23,2025-05-19,0.17,4,176,3,
+2010660,Precioso Apartamento reformado,10346363,Claudia,Tetuán,Cuatro Caminos,40.44733,-3.70123,Entire home/apt,,30,0,,,1,0,0,
+2052383,FLAT  MADRID  CENTER SPAIN,6979632,Lara,Ciudad Lineal,Ventas,40.4313,-3.65535,Entire home/apt,,7,1,2014-04-22,0.01,1,0,0,
+2054398,Rooftop in Tetuan with big terrace,2750053,Alberto,Tetuán,Berruguete,40.46107,-3.70196,Entire home/apt,67,60,19,2025-07-01,0.14,1,304,1,
+2062465,Gran Via Deluxe Madrid Center Studio,762655,Jesus,Centro,Sol,40.41811,-3.70353,Entire home/apt,88,32,91,2025-05-15,0.65,2,89,5,ESFCNT00002810800032906300000000000000000000000000001
+2064355,Acogedor apartamento a pasos de Puerta del Sol,10561681,Almat,Centro,Sol,40.41927889999999,-3.7020884,Entire home/apt,165,2,66,2025-06-30,0.57,22,267,27,ESFCTU0000281080004639890000000000000000000VUT/108533
+2068722,Increíble ático c/terraza privada en pleno Madrid!,10561681,Almat,Centro,Sol,40.41927889999999,-3.7020884,Entire home/apt,206,2,51,2025-08-14,0.41,22,297,22,ESFCTU0000281080004641770000000000000000000VUT/108663
+2068792,Hermoso apartamento en pleno centro de Madrid,10561681,Almat,Centro,Sol,40.41927889999999,-3.7020884,Entire home/apt,198,2,71,2025-08-07,0.51,22,338,28,ESFCTU0000281080004639960000000000000000000VUT/108548
+2068796,Impresionante ático c/terraza a metros de Gran Vía,10561681,Almat,Centro,Sol,40.41927889999999,-3.7020884,Entire home/apt,246,2,48,2025-08-11,0.38,22,301,20,ESFCTU0000281080004642070000000000000000000VUT/108698
+2069026,4F Fantástico apartamento en el corazón de Madrid,10561681,Almat,Centro,Sol,40.41927889999999,-3.7020884,Entire home/apt,225,2,50,2025-07-01,0.35,22,326,18,ESFCTU0000281080004641600000000000000000000VUT-108658
+2079509,118 / 211,3048290,Antonio,Centro,Universidad,40.42324,-3.70649,Entire home/apt,171,4,0,,,9,316,0,
+2084773,Espectacular piso con inmensa terraza en Gran Vía!,10561681,Almat,Centro,Sol,40.41928,-3.70209,Entire home/apt,524,3,76,2025-08-26,0.54,22,332,23,ESFCTU0000281080004642210000000000000000000VUT-108700
+2087574,Madrid Center Rastro Lavapiés,10654623,Javier,Centro,Embajadores,40.40756,-3.70568,Private room,,4,385,2025-06-19,2.73,4,1,13,
+2091654,Entire Flat & THE coolest rooftop of Malasaña,7138482,Maxime,Centro,Universidad,40.4237,-3.70258,Entire home/apt,,4,6,2022-09-01,0.13,1,0,0,
+2096590,Spacious&comfortable Apartment 2-8p,3048290,Antonio,Centro,Universidad,40.42328,-3.70655,Entire home/apt,325,4,19,2019-12-26,0.14,9,297,0,
+2100370,Apartment  in gran via - malasaña,3048290,Antonio,Centro,Universidad,40.4243,-3.70442,Entire home/apt,179,4,7,2022-05-02,0.06,9,316,0,
+2101315,Fabuloso apartamento entre Gran Vía y Pta del Sol,10561681,Almat,Centro,Sol,40.41927889999999,-3.7020884,Entire home/apt,264,2,67,2025-06-22,0.47,22,268,24,ESFCTU00002810800046394100000000000000000000000000006
+2117068,Warming Apartment Superbly located Bilbao metro st,353738,Raquel,Chamberí,Trafalgar,40.42936,-3.7021,Entire home/apt,70,30,13,2025-01-28,0.09,4,308,1,
+2186049,Fantástico y espacioso apartamento en Arturo Soria,11146984,Virginia,Hortaleza,Canillas,40.46526,-3.65829,Entire home/apt,134,365,30,2025-06-19,0.22,1,365,1,
+2188662,PLAZA MAYOR DELUXE,2662680,Mario,Centro,Sol,40.41584,-3.70683,Entire home/apt,213,3,443,2025-08-21,3.14,2,288,39,VT-1439
+2192321,Your house in Madrid. Near the center. Two bedroom,11179787,Mónica,Carabanchel,Comillas,40.38953,-3.71413,Entire home/apt,40,21,53,2023-08-31,0.38,1,277,0,
+2224238,Room Chamartín Plaza Castilla,11340614,Pedro,Chamartín,Castilla,40.47054,-3.68104,Private room,55,1,427,2025-08-31,3.05,4,19,40,ESHFNT00002811000008648800100000000000000000000000003
+2247751,PLAZA MAYOR -SOL,11479457,Rosario,Centro,Palacio,40.41535949707031,-3.708812952041626,Entire home/apt,195,4,162,2025-09-06,1.22,3,16,23,
+2281129,Apartment Center,11650026,Apavonia,Centro,Palacio,40.40974,-3.7102,Entire home/apt,129,7,26,2022-05-08,0.22,4,242,0,ESFCNT00002803700008867300000000000000000000000000001
+2289744,"Reina Sofía, a lovely apartment",5500409,Marta Paloma,Centro,Embajadores,40.40986,-3.69752,Entire home/apt,110,1,376,2025-09-10,2.66,2,316,42,ESFCNT00002811800003191000000000000000000000000000003
+2294171,Buhardilla en el Madrid de los Austrias,11719928,Mariano,Centro,Sol,40.41737747192383,-3.706744909286499,Entire home/apt,9515,4,8,2024-12-29,0.31,3,0,1,
+2299045,Peaceful 1bd apt. in Conde Duque,1843216,Guillermo,Centro,Universidad,40.42506,-3.70752,Entire home/apt,102,7,324,2025-08-29,2.36,2,123,30,ESFCNT00002810800008891500000000000000000000000000009
+2302853,Callao Deluxe Madrid Center Studio,762655,Jesus,Centro,Sol,40.42018,-3.70465,Entire home/apt,88,32,90,2025-07-29,0.65,2,37,8,ESFCNT00002810800032905600000000000000000000000000003
+2319136,"Cosy design apartment in  Madrid, next to Retiro",8515277,Jesus,Retiro,Niño Jesús,40.40926,-3.67569,Entire home/apt,624,3,73,2024-11-03,0.52,3,177,3,VT-6143
+2342966,Habitación acogedora en Madrid,11964814,Yolanda,Ciudad Lineal,Pueblo Nuevo,40.42617,-3.64297,Private room,44,2,32,2025-05-09,0.24,1,251,3,
+2343687,World Pride Madrid 2017 attic in Chueca,9805902,Brenda,Centro,Justicia,40.42312,-3.69761,Entire home/apt,,3,0,,,1,0,0,
+2355344,Acogedor estudio en el Centro WIFI (4izq),12027564,Begoña Del Carmen,Centro,Cortes,40.41187,-3.69662,Entire home/apt,188,2,779,2025-09-06,5.83,28,82,58,ESFCNT00002808900039606700000000000000000000000000007
+2358924,Apartamento centrico con encanto,3317185,Victor,Chamberí,Trafalgar,40.43131,-3.69918,Entire home/apt,200,3,13,2023-05-22,0.09,1,52,0,
+2362731,Cozy bedroom wi-fi /Airport/ Ifema/ Metropolitano.,2536524,Danna Elizabeth,San Blas - Canillejas,Arcos,40.42654,-3.615916,Private room,34,20,40,2025-04-22,0.30,6,117,5,ESHFNT00002814800012515900200000000000000000000000002
+2364463,Exclusivo Apartamento en Lavapies,12077356,Juan Ramón,Centro,Embajadores,40.40672,-3.69915,Entire home/apt,77,1,591,2025-09-07,4.22,2,265,86,
+2388144,Single room with good vibes!,5149908,Carlos,Centro,Palacio,40.4091847,-3.7112316,Private room,60,2,90,2025-08-10,2.38,1,88,30,Exempt
+2416770,"Santa Ana Classy II, 6 pax, 65 sq.m, 2BR, 1BTHR",4190343,Ramon,Centro,Cortes,40.41464,-3.70134,Entire home/apt,199,4,567,2025-08-27,4.04,28,243,62,ESFCNT00002808900032045100000000000000000000000000001
+2452815,Sunny Apt. Historic District-Sol,4975799,Kristian,Centro,Sol,40.41677,-3.70241,Entire home/apt,155,1,863,2025-09-09,6.14,14,119,66,
+2471370,Downtown Comfortable Apartment Gran Vía | A007,5542111,Apartamentos Day Madrid,Centro,Universidad,40.4217,-3.704668,Entire home/apt,186,1,480,2025-09-02,3.44,31,141,6,ESFCNT00002810800047791700000000000000000000000000003
+2482267,Lujo apartamento en el centro,12698367,Nader,Moncloa - Aravaca,Argüelles,40.4269,-3.71367,Entire home/apt,142,1,373,2025-09-06,2.67,4,159,29,ESFCTU00C628106000130023000000000000000000000VT-32061
+2488934,FuencarraL flat,11824804,Raquel,Centro,Justicia,40.42545,-3.70078,Entire home/apt,,330,203,2023-12-02,1.46,1,88,0,VT-77
+2503991,Nice Penthouse in city center,12791313,Isabel,Centro,Palacio,40.4124,-3.71344,Entire home/apt,,2,43,2017-12-10,0.31,1,0,0,
+2530433,Loft-design Apartment with patio. Lavapies. 2-3 p,5234573,Eva,Centro,Embajadores,40.40981,-3.70444,Entire home/apt,70,4,16,2025-08-30,0.28,8,235,3,ESFCTU00002811800021254800000000000000000000000000002
+2549655,Estudio luminoso en Malasaña,13054728,Gregoire,Centro,Universidad,40.42809,-3.70396,Private room,38,12,15,2025-07-06,0.12,2,146,2,
+2558321,Centro Madrid/Atocha con wifi,13097473,Nelson,Centro,Embajadores,40.41076,-3.69967,Entire home/apt,107,2,326,2025-09-04,2.35,1,134,8,VT-10156
+2587493,El Viso Smart,4008643,Smart Apartments Madrid,Chamartín,El Viso,40.43981,-3.68089,Entire home/apt,,3,40,2021-07-10,0.29,2,0,0,ESFCNT00002810200003313500000000000000000000000000007
+2588548,Retiro Apartment (Staymadrid),13253937,Yoima,Retiro,Ibiza,40.42069,-3.6777,Entire home/apt,237,2,200,2025-08-30,1.43,3,31,78,VUT-
+2604097,3/4people WORLD PRIDE BEST OPTION 5min to CHUECA,13336994,Victoria,Centro,Universidad,40.425,-3.70581,Entire home/apt,,3,7,2015-10-20,0.05,1,0,0,
+2622839,Cosy and warm at Chueca's heart.A real treasure.,9757922,Maria,Centro,Justicia,40.4204,-3.69744,Entire home/apt,212,2,407,2025-09-05,2.96,7,303,51,VT
+2630840,Beautiful apt Old Town and Royal Palace La Latina,2864064,Nuba Gestion De,Centro,Palacio,40.413128,-3.713299,Entire home/apt,113,1,412,2025-09-08,2.96,20,327,41,VT-184
+2632012,Habitación tranquila con luz en Malasaña,13054728,Gregoire,Centro,Universidad,40.4282,-3.704,Private room,32,12,44,2025-06-23,0.33,2,107,4,
+2650925,Plaza Mayor View | Stylish Apt in City Center,13569734,Soraya,Centro,Sol,40.415714263916016,-3.7058510780334473,Entire home/apt,168,2,710,2025-09-01,5.21,5,208,47,ESFCNT00002809100075022000000000000000000000000000005
+2652829,Stylish Plaza Mayor View | Prime City Location,13569734,Soraya,Centro,Sol,40.415714263916016,-3.7058510780334473,Entire home/apt,174,2,689,2025-09-08,5.01,5,205,47,ESFCNT00002809100075021300000000000000000000000000007
+2673648,COZY APARTMENT EXCELLENT LOCATION,13689103,Eva,Chamberí,Rios Rosas,40.43951,-3.6993,Entire home/apt,105,2,148,2025-09-05,1.07,1,37,20,ESFCNT000028093000396125000000000000000000000000000007
+2686592,Quiet and Conmfortable Room in Malasaña,13751801,Lourdes,Centro,Universidad,40.42755,-3.70255,Private room,31,13,62,2025-08-23,0.45,1,32,16,
+2706194,Bohemian 2bedroom attic in Lavapies,1843216,Guillermo,Centro,Embajadores,40.4080534400944,-3.7011307594151117,Entire home/apt,98,7,251,2025-05-25,1.81,2,274,6,ESFCNT00002811800026252900000000000000000000000000005
+2707743,Beautiful & Comfortable Apartment Gran Vía | A061,5542111,Apartamentos Day Madrid,Centro,Universidad,40.424095,-3.709137,Entire home/apt,196,1,391,2025-08-31,2.82,31,147,4,ESFCNT00002810800049648200000000000000000000000000001
+2736479,City Center-Rastro-Latina,14001302,Santiago,Centro,Embajadores,40.40775,-3.7059,Entire home/apt,,3,27,2021-08-16,0.20,1,0,0,
+2740930,Stunning 1 bedroom flat in Chueca,14011262,Juan,Centro,Justicia,40.42009,-3.69636,Entire home/apt,,7,21,2025-08-09,0.22,1,0,2,
+2744523,Apartment 2 bedrooms next Atocha,14040626,Bárbara,Arganzuela,Palos de Moguer,40.40331,-3.69261,Entire home/apt,134,28,74,2024-02-18,0.56,2,106,0,ESFCNT00002809000008665000000000000000000000000000003
+2761815,"Natty apartment in ""Zona Palacio""",13612054,Maribel,Centro,Palacio,40.42198,-3.70901,Entire home/apt,,14,15,2020-03-26,0.11,2,0,0,VT-9846
+2820486,Single room with bathroom in the center of Madrid,7880786,Juan Pablo,Arganzuela,Palos de Moguer,40.40441,-3.70095,Private room,33,2,125,2025-08-29,0.94,1,73,20,0000144575 (Habitación)
+2847041,Only for women - Barrio de Las Letras,132052,Mónica,Centro,Cortes,40.411968,-3.695372,Private room,103,3,107,2025-07-04,0.77,1,140,17,
+2862015,"Habitación exterior, baño privado, Gran Via",14629836,Edu,Centro,Universidad,40.42333,-3.7066,Private room,36,1,880,2025-08-31,6.37,19,236,85,
+2895896,"Cozy flat at El Rastro, La Latina",14800337,Laura,Centro,Embajadores,40.41047,-3.7089,Entire home/apt,108,3,84,2025-07-15,0.61,1,5,30,
+2926676,Cosy and quiet room with a real home feeling.,9757922,Maria,Moncloa - Aravaca,Valdezarza,40.46919,-3.7249,Private room,50,7,59,2025-07-17,0.49,7,339,9,
+2943509,1119,3048290,Antonio,Centro,Universidad,40.42484,-3.70708,Entire home/apt,212,4,24,2022-09-07,0.19,9,287,0,
+2943575,302 Gran Via - Malasaña,3048290,Antonio,Centro,Universidad,40.42321,-3.70572,Entire home/apt,340,4,14,2022-07-10,0.15,9,303,0,
+2965741,Cozy Room/Balcony with nice views in Atocha*Retiro,15132401,Mercedes,Retiro,Pacífico,40.40549,-3.68245,Private room,57,2,194,2025-09-10,1.43,3,8,52,
+3012570,502 Gran Vía - Malasaña,3048290,Antonio,Centro,Universidad,40.42314,-3.70683,Entire home/apt,103,5,5,2025-03-03,0.04,9,302,2,
+3012762,501,3048290,Antonio,Centro,Universidad,40.42325,-3.7057,Entire home/apt,122,3,3,2020-02-16,0.03,9,286,0,
+3028371,Habitación  en el centro de Madrid,15425240,Ignacio,Centro,Embajadores,40.41116,-3.69885,Private room,28,3,64,2024-06-18,0.52,1,5,0,
+3042518,DOWNTOWN Pl.-Mayor-ATTIC-Buhardilla-Wifi-Parking,4012290,Alberto,Centro,Sol,40.41387,-3.70783,Entire home/apt,67,2,600,2025-07-19,4.36,2,0,62,VT-12960
+3045724,Gran Vía Moon - 2-bedroom apartment in the center,15556828,Gediser,Centro,Universidad,40.42239,-3.70626,Entire home/apt,200,1,148,2025-08-28,1.11,3,273,21,ESHFNT00002810800037951800100000000000000000000000009
+3046856,Gran Vía Cosmos - 3 dormitorios en el Centro,15556828,Gediser,Centro,Universidad,40.42239,-3.70626,Entire home/apt,226,1,70,2025-08-02,0.51,3,236,7,ESHFNT00002810800037951800200000000000000000000000008
+3046879,Casa de la Luna - 5 dormitorios en el Centro,15556828,Gediser,Centro,Universidad,40.42239,-3.70626,Entire home/apt,397,1,307,2025-07-20,2.24,3,229,9,ESFCNT00002810800037951800000000000000000000000000001
+3047780,402 Gran Via - Malasaña,3048290,Antonio,Centro,Universidad,40.42306,-3.7052,Entire home/apt,282,3,20,2023-12-18,0.15,9,306,0,
+3093756,Apartamento - Zona centro,15731417,Nuria,Centro,Embajadores,40.40765,-3.70174,Entire home/apt,,7,0,,,1,0,0,
+3107033,"""De Madrid al cielo"" Wifi",15796375,Jacqueline,Chamartín,Castilla,40.48025,-3.68282,Entire home/apt,,2,2,2015-01-17,0.02,2,0,0,
+3113226,Quiet attic in La Latina,15819629,Pablo,Centro,Palacio,40.40921,-3.71146,Entire home/apt,81,10,85,2021-10-11,0.62,1,59,0,
+3143400,Great room in the center of Madrid,15328893,Alessandra,Centro,Justicia,40.42042,-3.70094,Private room,600,1,527,2022-10-01,4.20,3,179,0,
+3143872,Habitación en Plaza de España,15960490,María José,Moncloa - Aravaca,Argüelles,40.42729,-3.7148,Private room,45,3,328,2025-07-12,2.46,1,328,18,
+3146468,Cozy room in the center of Madrid,15328893,Alessandra,Centro,Justicia,40.42074,-3.7007,Private room,627,1,603,2023-08-17,4.40,3,270,0,
+3150635,Piso Gran vía/Apartment in Gran vía,15992732,María Carmen Y Manuel,Centro,Universidad,40.422,-3.70498,Entire home/apt,103,3,267,2025-08-30,1.95,1,234,35,
+3166047,"LA LATINA, LIVE AND EXPERIENCE, AC ALL FLAT",168241843,Enrique,Centro,Embajadores,40.41026,-3.70907,Entire home/apt,195,1,402,2025-09-06,2.93,13,305,55,ESFCNT00002803700004758800000000000000000000000000001
+3196382,"Habitación con baño, internet y TV",16196357,M.Carmen,Tetuán,Bellas Vistas,40.457,-3.71174,Private room,,3,6,2019-10-26,0.05,2,0,0,
+3203777,Rustic attic flat in Madrid center,15559851,Kat,Centro,Universidad,40.42924,-3.70837,Entire home/apt,,1,6,2016-04-17,0.05,1,0,0,
+3205708,Habitación acogedora en Madrid !,16242855,Katty Khyrima,Latina,Lucero,40.40718,-3.75199,Private room,,1,0,,,1,89,0,
+3211626,amplio-luminoso piso centro madrid.,15267292,Alfonso,Centro,Embajadores,40.40957,-3.69389,Entire home/apt,,7,0,,,1,0,0,
+3212027,Ático con terraza Reina Sofia,16272328,Adolfo,Centro,Embajadores,40.41097,-3.69872,Entire home/apt,,90,184,2022-03-01,1.35,2,72,0,
+3222550,"Excellent location - Huertas, Prado",15520459,Luis Carlos,Centro,Cortes,40.41163,-3.69629,Entire home/apt,,2,64,2019-04-22,0.47,2,0,0,
+3224985,Private room in centre of Madrid,15520459,Luis Carlos,Centro,Cortes,40.41163,-3.69629,Entire home/apt,,2,39,2019-06-03,0.29,2,0,0,
+3255468,Classy and Historic *2Bed/1Bath*,16463761,Gemma,Centro,Cortes,40.41196,-3.69778,Private room,218,3,86,2025-06-03,0.63,1,155,4,VT-1578
+3264794,(2) Avda. America/Cartagena,16509221,Carlos,Salamanca,Guindalera,40.43805,-3.67307,Entire home/apt,115,1,88,2025-04-06,0.67,3,175,2,VT-3971
+3284565,Alquiler Estudio Nuevo Madrid,1892467,Laura,Centro,Embajadores,40.41144,-3.69844,Entire home/apt,80,7,26,2023-07-29,0.19,3,323,0,
+3285554,Estudio NUEVO Madrid,1892467,Laura,Centro,Embajadores,40.41015,-3.69681,Entire home/apt,73,5,55,2025-08-31,0.50,3,184,11,
+3294964,Apartamento 43 Sol y plaza Mayor,2444553,Apartamentos Mayor Centro S.L.,Centro,Sol,40.41673,-3.70458,Entire home/apt,126,3,6,2019-12-29,0.05,1,257,0,
+3297333,Habitación acogedora y céntrica para mujeres,15459232,Pilar,Moncloa - Aravaca,Argüelles,40.43076,-3.72025,Private room,32,7,80,2024-12-08,0.59,1,0,6,
+3306584,City Center with Terrace. Gran Vía.,16698769,Miguel Angel,Centro,Justicia,40.41995,-3.7005,Entire home/apt,140,2,621,2025-09-09,4.58,1,83,81,ESFCNT00002810800040803400000000000000000000000000007 -- VT6563
+3312444,Hab. de Matrimonio -Palacio Real,2136244,Fermin,Centro,Palacio,40.41675,-3.71023,Private room,,2,11,2016-11-13,0.08,1,0,0,
+3318664,PUERTA DEL SOL-DISEÑO-LUJO-NUEVO,16424237,Angel,Centro,Sol,40.41721,-3.70597,Entire home/apt,178,3,214,2025-09-06,1.60,2,140,32,ESFCTU000028091000029302000000000000000000000VT-47943
+3322399,BOOK IN MADRID-PUERTA DEL SOL-TIRSO DE MOLINA,2242135,Emilio,Centro,Embajadores,40.41274,-3.70519,Entire home/apt,180,3,112,2025-07-11,1.22,5,66,9,ESHFTU000028118000045528001000000000000000000VUT-6543
+3338631,Habitación  DOBLE/INDIVIDUAL tranquila y céntrica,16579334,Felipe,Arganzuela,Chopera,40.39904,-3.69987,Private room,88,1,72,2024-09-23,0.53,4,364,2,
+3351904,Apartamento en Plaza de España,3945807,Javier,Moncloa - Aravaca,Argüelles,40.42464,-3.71255,Entire home/apt,77,20,180,2025-07-06,1.34,3,223,6,ESHFNT00002810800007531100200000000000000000000000002
+3356511,Habitación privada en el barrio de Delicias,16696852,Irene,Arganzuela,Delicias,40.3983,-3.69457,Private room,,3,5,2023-10-01,0.05,1,0,0,
+3368882,Sunny Bedroom in the center of Lavapiés,2546805,Agatha,Centro,Embajadores,40.40733,-3.70071,Private room,,2,1,2015-01-25,0.01,1,0,0,
+3385580,Apartamento en La Latina,6976114,Ana,Centro,Palacio,40.41313,-3.71523,Entire home/apt,,14,7,2018-08-15,0.06,1,0,0,
+3389625,Arty Flat in La Latina - Seasonal rental,4794809,David,Centro,Embajadores,40.40945,-3.70965,Entire home/apt,72,2,386,2025-08-07,2.85,1,145,49,ESFCNT00002803700039469900000000000000000000000000009
+3392806,Cozy & Romantic Apartment,16958375,Sylvia,Chamberí,Trafalgar,40.43172,-3.70315,Entire home/apt,,5,86,2024-10-14,0.64,1,0,2,
+3397465,Apartamento junto Gran Vía,8130428,Carmelo,Centro,Universidad,40.42162,-3.70186,Entire home/apt,147,2,1036,2025-08-28,7.58,1,93,90,
+3409752,Cervantes 12,17193171,Alex,Centro,Cortes,40.41437,-3.69759,Entire home/apt,,2,133,2024-07-12,1.29,1,0,0,VT3912
+3419248,Apartamento cerca del Palacio Real,17237438,Manuel,Centro,Palacio,40.41098,-3.71225,Entire home/apt,124,3,90,2025-06-22,1.07,1,325,18,
+3421523,Rooms for Tourists or Students,16100870,Agnes,Latina,Puerta del Angel,40.40945110491558,-3.7275822088122372,Private room,,5,1,2024-07-21,0.07,3,0,0,
+3423709,GRAN VIA - PLAZA ESPAÑA / ELEVATOR,17214333,Celma,Centro,Universidad,40.42423,-3.70664,Entire home/apt,88,4,275,2025-08-03,2.06,1,153,31,ESFCNT00002810800049776200000000000000000000000000003
+3425435,Private room with air conditioning downtown Madrid,15604118,Johnny Alberto,Centro,Embajadores,40.41199,-3.70387,Private room,80,2,77,2024-10-11,0.58,1,198,2,
+3428310,Modern flat in Madrid center city,17279710,Blanca,Centro,Embajadores,40.40846,-3.69586,Entire home/apt,117,3,99,2025-08-22,0.74,1,307,18,VT-3249
+3428746,Bienvenidos en Malasaña!,17282045,Martina,Centro,Universidad,40.42729,-3.70222,Entire home/apt,182,2,141,2025-07-13,1.22,1,222,7,
+3446903,Room available for Summer. Madrid,17371009,Miguel Angel,Carabanchel,Vista Alegre,40.38922,-3.74073,Private room,,10,12,2023-11-23,0.10,1,270,0,
+3451661,Suite con balcon,17395577,Graziella,Chamberí,Trafalgar,40.43552,-3.70348,Private room,90,1,29,2025-05-17,0.38,3,365,8,
+3456354,"Habitacion en Av. de la Paz, Madrid",17418454,Celeste,Ciudad Lineal,San Juan Bautista,40.45245,-3.66019,Private room,,1,0,,,1,0,0,
+3457207,HUERTAS/PASEODELPRADO/ATOCHA-CENTRO/AA,4083688,Teresa,Centro,Cortes,40.41449,-3.69607,Entire home/apt,100,4,361,2025-07-06,2.65,4,212,35,ESFCNT00002808900017595200000000000000000000000000005
+3477490,"Apartamento Súper cómodo, Barrio Salamanca.-",17515542,Emilio-Abel,Salamanca,Goya,40.42865,-3.67613,Entire home/apt,80,3,8,2023-02-27,0.06,4,0,0,
+3501674,Habitación tranquila y luminosa,15299751,Tina,Ciudad Lineal,Pueblo Nuevo,40.42773,-3.64498,Private room,33,3,159,2025-09-07,1.17,2,269,35,Exempt
+3514869,Beautiful room+private bath in village House km 0!,16287439,Maria,Centro,Embajadores,40.41212,-3.69915,Private room,82,25,120,2025-08-24,0.89,3,132,8,ESHFNT00002811800040878100200000000000000000000000004
+3515468,LOFT EN CHUECA : V,17701468,Vega,Centro,Justicia,40.42389,-3.69951,Private room,43,2,158,2025-09-08,1.28,2,324,49,ESHFTU00002810900010259500200000000000000000000000009
+3517921,"GRANVIA,BEAUTIFUL LUXURY PENTHOUSE WITH TERRACE",14077633,David,Centro,Universidad,40.4219,-3.70332,Entire home/apt,208,2,430,2025-09-07,3.19,2,297,75,
+3527783,"Suite: Private bathroom, Salon & patio, km 0",16287439,Maria,Centro,Embajadores,40.41275,-3.70039,Private room,72,25,95,2025-07-12,0.70,3,132,12,ESHFNT00002811800040878100300000000000000000000000003
+3531042,Exterior Room in Gran Vía,17776276,Jorge,Centro,Sol,40.41934,-3.70398,Private room,,3,134,2019-01-01,0.99,1,0,0,
+3549046,Private room near Madrid center,17866170,Danny,Arganzuela,Palos de Moguer,40.40092,-3.69525,Private room,,1,0,,,1,0,0,
+3584830,Exclusive Rooftop Stay Overlooking Plaza Mayor,13569734,Soraya,Centro,Sol,40.41579055786133,-3.7060329914093018,Entire home/apt,166,2,683,2025-09-11,5.07,5,223,47,ESFCNT00002809100075024400000000000000000000000000001
+3586833,Habitación tranquila y amplia.,15299751,Tina,Ciudad Lineal,Pueblo Nuevo,40.42813,-3.64537,Private room,34,3,69,2025-09-04,0.62,2,236,11,Exempt
+3588117,Habitación privada doble Atocha.,12381498,Cristina,Centro,Embajadores,40.40738,-3.69719,Private room,29,1,501,2025-08-20,3.89,4,31,54,VT-4040
+3589141,Estudio en Madrid Parque del Retiro,18081659,Teresa,Retiro,Niño Jesús,40.40755,-3.67771,Entire home/apt,76,30,79,2025-07-27,0.63,1,126,18,ESFCNT00002810400036341000000000000000000000000000001
+3591352,Habitación privada en Embajadores,18091849,Susana,Arganzuela,Acacias,40.40254,-3.70196,Private room,,4,24,2020-08-30,0.19,1,0,0,
+3604139,Malasaña centre,8286954,Gilad,Centro,Universidad,40.4254,-3.70403,Entire home/apt,77,31,115,2025-07-29,0.85,1,0,5,
+3606978,habitación grande en piso céntrico.,18177812,Asier,Chamberí,Trafalgar,40.43522,-3.70179,Private room,,1,0,,,1,0,0,
+3610905,Appartment in Malasaña,13498357,Marta,Centro,Universidad,40.42845,-3.7037,Entire home/apt,121,4,63,2025-08-31,0.47,1,99,11,
+3613370,Excelente y luminoso estudio,18206447,Salva,Salamanca,Recoletos,40.4241,-3.68986,Entire home/apt,,30,0,,,2,0,0,
+3632796,Casa Parliament-Private room.,901218,Myrko,Centro,Cortes,40.41629,-3.69605,Private room,77,1,70,2024-10-27,0.54,21,365,3,
+3641547,En el corazón de Lavapíes. LOVE,18382341,Jose Carlos,Centro,Embajadores,40.40863,-3.70078,Entire home/apt,575,3,1,2014-09-29,0.01,1,365,0,
+3654455,Elegante y confortable Apto inmejorable zona,18487884,Carmen,Salamanca,Guindalera,40.43727,-3.67535,Entire home/apt,129,7,73,2025-06-28,0.59,2,311,26,ESFCTU000028103000382490000000000000000000000VT-84911
+3654742,Apartment complex in Plaza Mayor,13569734,Soraya,Centro,Sol,40.41507,-3.70511,Entire home/apt,850,2,20,2023-06-13,0.15,5,98,0,
+3677219,Very nice&cozy room in Principe Pio,10843382,Marta,Moncloa - Aravaca,Casa de Campo,40.42788,-3.73394,Private room,,1,0,,,1,0,0,
+3680191,Cozy room near Madrid Rio,6205683,Mercedes&Chris,Carabanchel,Comillas,40.38897,-3.71511,Private room,,11,454,2025-08-28,4.24,2,25,48,ESHFNT00002811200048250500100000000000000000000000005
+3681753,Spacious & cozy - 3BD - Centro-Sol,18717127,Jose Pablo,Centro,Sol,40.41681,-3.70665,Entire home/apt,224,1,217,2025-09-02,1.62,8,233,25,ESFCNT00002809100014773000000000000000000000000000001
+3681786,Central & renovated - 2BD - Centro-Sol,18717127,Jose Pablo,Centro,Sol,40.4149,-3.70699,Entire home/apt,202,1,199,2025-08-31,1.50,8,295,22,ESFCNT00002809100014773000000000000000000000000000001
+3712285,Hipster style & perfect location ;),18396400,Daniel,Centro,Embajadores,40.411,-3.70328,Entire home/apt,,300,10,2018-06-10,0.08,1,83,0,
+3722238,"Loft fullconfort with Swimingpool, wi-fi 100 MB",3039427,Antonio,Chamartín,Castilla,40.4716,-3.67378,Entire home/apt,100,30,153,2025-07-29,1.14,1,224,10,"ESFCNT00002811000057381000000000000000000000000000005, Finca Urbana Completa para uso no turístico de corta duración"
+3727205,Brand new Apartment in City Center,5883981,Mar,Centro,Universidad,40.42126,-3.70305,Entire home/apt,98,32,879,2025-09-08,6.52,1,17,84,VT-3452
+3727225,Cozzy apartment in La Latina!,2582956,Garbiñe,Centro,Embajadores,40.4112,-3.70597,Entire home/apt,,30,43,2025-06-02,0.37,2,13,6,ESFCNT00002811800024954400000000000000000000000000007
+3731234,Habitación en pleno centro Madrid.,19067404,Vanesa,Retiro,Pacífico,40.40219,-3.68098,Private room,,1,120,2021-12-12,0.90,3,0,0,
+3738662,MARVELLOUS ATTIC in CHUECA. Pelayo St.,927713,Elizabeth,Centro,Justicia,40.42135,-3.6999,Entire home/apt,,7,32,2019-07-12,0.24,1,0,0,
+3742728,Lovely Apartment Center of the City,3233170,Blanca,Centro,Embajadores,40.41246,-3.70757,Entire home/apt,179,3,339,2025-09-09,2.53,3,3,40,
+3753438,"120m2 ""Home sweet home"" Bright and Quite",5607434,Violeta,Arganzuela,Palos de Moguer,40.4046295,-3.6931793,Entire home/apt,72,84,4,2025-05-10,0.38,1,162,4,
+3756051,Acogedora habitación en el centro (WiZink Center),19222865,Monica,Salamanca,Goya,40.42231,-3.67136,Private room,,2,3,2017-05-14,0.02,1,0,0,
+3762974,"Bright, spacious, central flat",9261352,Mitch,Chamberí,Almagro,40.42981,-3.6934,Entire home/apt,,1,3,2015-09-21,0.02,1,0,0,
+3763652,"Center, perfect location. WIFI A/C",4977367,Maria Jose,Centro,Universidad,40.42459395118232,-3.7021716231204054,Entire home/apt,89,1,62,2025-07-13,0.46,5,171,9,VT11354
+3764496,"Magnífico apartamento nuevo, .Equipado, wify.",17515542,Emilio-Abel,Salamanca,Castellana,40.42902,-3.68073,Entire home/apt,,7,18,2022-06-01,0.13,4,0,0,
+3772268,Apartamento céntrico en Malasaña,19325449,Toni,Centro,Universidad,40.42315,-3.70104,Entire home/apt,,2,3,2016-10-31,0.02,1,0,0,
+3782713,The coziest attic on Madrid's heart,7198967,Lara,Centro,Universidad,40.42349,-3.70634,Private room,,1,5,2015-06-19,0.04,1,0,0,
+3798844,Mejor en el centro de Madrid,19505711,Jesus,Arganzuela,Palos de Moguer,40.40280834031722,-3.6968820166654233,Private room,,2,33,2025-05-05,1.41,1,163,16,
+3819043,"Comfy flat La Latina (AC, Wifi)",7267067,Martin,Centro,Palacio,40.40959,-3.71687,Entire home/apt,89,4,225,2025-09-14,1.69,1,289,22,
+3819941,Inviting Flat @ Madrid's Heart,5012713,Janette,Centro,Embajadores,40.41255,-3.70337,Entire home/apt,123,28,28,2025-08-31,0.23,10,255,4,ESFCNT00002811800038986800000000000000000000000000001
+3824546,"Apartamento,Genial, Barrio Salamanca,señorial,wifi",17515542,Emilio-Abel,Salamanca,Goya,40.42865,-3.67613,Entire home/apt,83,10,4,2019-10-26,0.04,4,0,0,
+3825317,Agradable Apto en Barrio Salamanca,19668718,Luz H,Salamanca,Lista,40.43218,-3.67414,Entire home/apt,,1,14,2017-07-03,0.10,1,0,0,
+3826572,Apartamento en  barrio Chamberí,19687824,Maria Dolores,Chamberí,Trafalgar,40.43493,-3.70369,Entire home/apt,,30,115,2025-09-12,0.91,2,38,4,
+3832234,Private room 2+ TV,70273,Rafa,Retiro,Adelfas,40.39967,-3.67144,Private room,480,1,8,2019-06-02,0.06,1,364,0,
+3849729,Tafari Sol - Alquiler Temporal,1008659,Nuria,Centro,Cortes,40.4158,-3.70119,Entire home/apt,105,15,207,2025-09-06,1.55,2,282,35,ESFCNT0000280890001952400000000000000000000000000007
+3850756,Casa Balconies Arco Gerona - Plaza Mayor,1732442,Anna,Centro,Sol,40.41505,-3.70674,Entire home/apt,158,3,270,2025-08-30,2.02,7,117,37,ESHFNT00002809100007265000300000000000000000000000005
+3853827,"Santa Ana Provence, 6 peop, 100 sq.m, 2 BR & 2 BT",4190343,Ramon,Centro,Cortes,40.41497,-3.7014,Entire home/apt,224,3,637,2025-08-27,4.75,28,183,83,ESFCNT00002808900032045100000000000000000000000000001
+3855338,Cozy room in Chamberi neighborhood (City Center).,19887379,Beatriz,Chamberí,Arapiles,40.43382,-3.70519,Private room,,365,6,2020-03-02,0.09,1,0,0,
+3857504,Beautiful & Comfortable Apartment Gran Vía | A060,5542111,Apartamentos Day Madrid,Centro,Universidad,40.423737,-3.71006,Entire home/apt,196,1,357,2025-04-10,2.67,31,154,4,ESFCNT00002810800049647500000000000000000000000000003
+3858506,Central private room,16859206,Ursula,Centro,Palacio,40.42284,-3.7106,Private room,90,2,44,2025-06-09,0.33,7,364,4,
+3885520,"Estudio en el centro de Madrid- Sol,  A/A",20076123,Francisca,Centro,Sol,40.4149,-3.70267,Entire home/apt,65,4,303,2025-07-29,2.26,2,165,31,ESHFNT00002808900012265900200000000000000000000000008
+3901968,Bedroom in Retiro Park,17902428,Julio,Retiro,Ibiza,40.4162,-3.67379,Private room,,4,188,2024-10-18,1.41,2,0,3,ESHFNT00002810400003525600100000000000000000000000003
+3944509,Peaceful and charming private room,2116117,Valérie,San Blas - Canillejas,Salvador,40.44597,-3.63157,Private room,69,1,124,2025-09-13,0.93,2,138,34,ESHFNT00002809900031739900100000000000000000000000007
+3973113,Beautiful place in Las Vistillas,20195703,Malena,Centro,Palacio,40.41109895790407,-3.713395731388319,Entire home/apt,164,3,141,2025-08-31,1.06,1,305,18,49/770582.9.19
+3975171,Madrid City Centre.,11257176,Oscar Y Ricardo,Centro,Embajadores,40.40955,-3.70207,Entire home/apt,,3,220,2023-10-28,1.65,1,0,0,
+3985609,Apartamento centro Gran Via,14324611,Juan,Centro,Sol,40.41991,-3.70155,Entire home/apt,83,3,636,2025-09-08,5.09,2,61,72,VT-3168
+4001706,Very central apartment w/terrace,9629764,Antonio,Salamanca,Recoletos,40.42198,-3.68995,Entire home/apt,,2,1,2015-09-16,0.01,1,0,0,
+4036586,Warm and spacious room in Plaza de España,16859206,Ursula,Centro,Palacio,40.42184,-3.71134,Private room,83,2,134,2025-05-31,1.00,7,353,7,
+4055217,Piso de 100m2 en corazón de Madrid,21014080,María L,Centro,Universidad,40.42455,-3.70224,Entire home/apt,107,3,52,2020-01-02,0.43,1,1,0,
+4067702,PUERTA DEL SOL-TIRSO DE MOLINA-3 BR-8 PAX-100 M2,2242135,Emilio,Centro,Embajadores,40.41137,-3.70465,Entire home/apt,198,3,48,2025-08-08,0.56,5,44,21,ESHFTU000028118000045528003000000000000000000VUT-6565
+4075286,Beautiful and cosy Room//Madrid Centre//WIFI,8986611,Ana,Centro,Embajadores,40.40875,-3.71018,Private room,56,1,175,2025-08-24,1.31,1,234,28,
+4082994,CÉNTRICA y amplia habitación DOBLE/INDIVIDUAL,16579334,Felipe,Arganzuela,Chopera,40.39896,-3.69973,Private room,79,1,55,2025-03-30,0.43,4,364,1,
+4083002,AMPLIO Y CÉNTRICO ESPACIO MUY CONFORTABLE.,16579334,Felipe,Arganzuela,Chopera,40.39894,-3.69999,Private room,44,1,69,2025-04-27,0.52,4,80,2,
+4109879,PLZMAYOR/2BDROOM/SAME BUT DIFFERENT,20907323,Ruben,Centro,Sol,40.41572,-3.70741,Entire home/apt,145,5,407,2025-06-30,3.05,3,18,9,
+4110229,Beautiful Apartment in the Historic Area of Madrid,21324816,Rosa,Centro,Embajadores,40.41232,-3.70005,Entire home/apt,93,3,321,2025-09-14,2.42,2,292,21,
+4132363,Cosy stylish studio,21318566,Pablo,Chamberí,Rios Rosas,40.44308,-3.69777,Entire home/apt,116,2,711,2025-08-22,5.32,4,131,68,
+4138973,Nice & quiet room just near Metro,11564229,Jesus,Latina,Lucero,40.40382,-3.75754,Private room,38,1,8,2022-09-26,0.06,1,177,0,
+4155781,Acogedor apartamento en Madrid,9792381,Mario,Puente de Vallecas,San Diego,40.38867,-3.6661,Entire home/apt,,2,6,2019-12-03,0.05,1,0,0,
+4158564,Buardilla muy amplia en Chalet,2537508,Elena,Fuencarral - El Pardo,Mirasierra,40.48766,-3.72365,Private room,78,7,1,2018-04-23,0.01,1,365,0,
+4160649,Apartamento luminoso cerca Gran Via,7041630,Isabel,Centro,Universidad,40.42267,-3.70809,Entire home/apt,82,3,418,2025-09-11,3.14,1,289,55,
+4161286,Fabuloso apto 70m2 junto al Retiro,12199712,Miguel,Retiro,Ibiza,40.41614,-3.67528,Private room,,30,0,,,1,0,0,
+4162483,Airport-C.Estadium-Good city center conection,15784616,Norma,San Blas - Canillejas,Canillejas,40.44805,-3.60888,Private room,38,1,229,2025-06-01,1.72,2,0,25,
+4176704,"Quiet and cozy, just 8 minutes from Sol",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,111,3,331,2025-08-08,2.52,20,332,37,AM-336
+4176994,"Bright and cozy, just 8 minutes from Sol",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,104,3,352,2025-08-22,2.68,20,332,46,AM-336
+4182457,COZY APARTMENT IN CITY CENTER,2036230,Miriam,Moncloa - Aravaca,Casa de Campo,40.42736,-3.72925,Entire home/apt,,7,0,,,1,0,0,
+4189810,Attractive big-room in Madrid :D,16990153,Nuria,Moncloa - Aravaca,Valdezarza,40.46718,-3.7208,Private room,,1,63,2022-02-19,0.48,2,0,0,
+4193005,HAPPY & LOVING TERRACE · CENTER,4672394,Emma,Centro,Embajadores,40.41088,-3.705,Entire home/apt,,2,4,2015-07-26,0.03,1,0,0,
+4202733,(8)Avda America/Cartagena,16509221,Carlos,Salamanca,Guindalera,40.43805,-3.67307,Entire home/apt,329,2,59,2025-07-14,0.45,3,71,8,VT-3973
+4216775,"charming & cozy, large BR for 2/3 Historic Center",21792828,Juli,Centro,Palacio,40.41078,-3.71478,Private room,64,3,75,2025-06-22,0.56,3,352,17,
+4230273,Nice & Big Flat well located/Palace/Historic City,21792828,Juli,Centro,Palacio,40.41254,-3.71305,Entire home/apt,305,7,32,2022-04-18,0.24,3,364,0,
+4230554,JUANA-Céntrico,723539,Eloísa,Centro,Embajadores,40.41036,-3.69937,Entire home/apt,122,1,171,2025-09-01,1.29,10,13,15,ESFCNT00002811800036017100000000000000000000000000007
+4241100,Terrace&Bed outside&inside  Madrid CityCenterChic,991623,Maria,Centro,Universidad,40.420904,-3.703359,Entire home/apt,203,3,56,2024-12-10,0.42,1,364,2,
+4241259,great loc. 100m2 centric sunny apt.,15296672,Carlos,Centro,Embajadores,40.41026,-3.70517,Entire home/apt,,2,7,2016-01-03,0.05,1,0,0,
+4263173,Habitación con office en Moncloa,20310728,Pilar,Moncloa - Aravaca,Argüelles,40.42846199243451,-3.7193980840402965,Private room,41,14,42,2025-01-28,0.32,2,136,3,
+4266974,Apart Milla de Oro Barrio Salamanca,9392971,David,Salamanca,Castellana,40.43097,-3.68671,Entire home/apt,134,31,81,2025-08-31,0.72,1,257,8,ESFCNT00002808800000435400000000000000000000000000001
+4290579,Justicia Centro Gran Vía Home.,11811902,José Miguel,Centro,Justicia,40.42597,-3.69905,Entire home/apt,175,4,55,2023-10-16,0.44,1,164,0,
+4295344,Estudio Ideal en el Corazón del Arte (2do D),12027564,Begoña Del Carmen,Centro,Cortes,40.41295,-3.69828,Entire home/apt,214,2,756,2025-09-06,5.68,28,71,84,ESFCNT00002808900039603600000000000000000000000000003
+4308225,"Centrally located, quiet and with terrace",291253690,Francisco Andres,Retiro,Jerónimos,40.40692,-3.68303,Entire home/apt,103,2,347,2025-09-07,2.64,292,286,32,En proceso
+4316495,Apartamento en centro histórico de Madrid,2991925,Diego,Centro,Palacio,40.41347,-3.70888,Entire home/apt,75,1,127,2025-07-10,1.59,1,53,19,
+4337324,Lovely doble room (bathroom and air conditioner),8405202,Diana,Chamberí,Trafalgar,40.43033,-3.70065,Private room,39,32,18,2025-07-13,0.18,2,46,9,
+4342918,habitacion Madrid Centro.Retiro,22097186,Carmen,Retiro,Pacífico,40.40585,-3.68115,Private room,350,1,4,2015-10-03,0.03,1,364,0,
+4344855,The heart of the Rastro & Latina,16228295,Brian,Centro,Embajadores,40.4100882,-3.707478,Entire home/apt,,2,78,2025-06-01,2.76,1,0,35,
+4367064,Bed and breakfast,22670177,Pilar,Ciudad Lineal,Quintana,40.43536,-3.65044,Private room,35,3,90,2025-06-22,0.68,1,288,7,
+4376685,Nicely Renovated Apartment in Madrid (2023),22722667,Maryam,Ciudad Lineal,San Juan Bautista,40.45131,-3.6548,Entire home/apt,123,5,87,2025-07-08,0.66,1,105,12,
+4383859,Central Location Newly Renovated Apt Next to Metro,37425518,Alejandro,Centro,Embajadores,40.4105,-3.69701,Entire home/apt,60,31,388,2025-08-30,2.94,1,266,44,ESFCNT00002811800032331200000000000000000000000000003
+4394265,Madrid Apartamento centro - piscina,22810805,Emma,Centro,Embajadores,40.40776,-3.71018,Entire home/apt,,2,3,2015-04-06,0.02,1,0,0,
+4411068,MADRID WITH NO NOISE,3219367,Luis,Centro,Palacio,40.41094,-3.71623,Entire home/apt,,7,67,2017-10-29,0.51,1,0,0,
+4421901,Tu Casa en el Corazon de Madrid (1er D),12027564,Begoña Del Carmen,Centro,Cortes,40.41332,-3.69636,Entire home/apt,157,2,591,2025-09-04,4.46,28,74,59,ESFCNT00002808900039601200000000000000000000000000007
+4447697,Alquilo Habitación,23081948,Laura,Ciudad Lineal,Quintana,40.43431,-3.64718,Private room,,1,0,,,1,0,0,
+4491361,La Latina apartment Centre Madrid,23298612,Johan,Centro,Palacio,40.41323,-3.71215,Entire home/apt,,60,315,2025-06-17,2.42,1,13,19,
+4496392,"Apart T Gran Via-Palacio Real, fully equipped!",4839888,Alicia,Centro,Palacio,40.42181,-3.7098,Entire home/apt,98,2,441,2025-08-27,3.36,12,277,56,ESHFNT00002809100021625200300000000000000000000000003
+4523822,Apartment Loft. Milla Oro,23452445,Carlos,Salamanca,Castellana,40.42932,-3.68441,Entire home/apt,146,2,334,2025-07-11,2.70,2,294,21,
+4544440,Bonito ático muy luminoso Aravaca.,23563401,Juana Mari,Moncloa - Aravaca,Aravaca,40.44437,-3.78552,Entire home/apt,112,4,195,2024-12-29,1.48,1,11,4,
+4575181,Vivienda 2 dormitorios y 6 plazas en Centro Madrid,23715618,Elvira,Centro,Embajadores,40.40913772583008,-3.698885917663574,Entire home/apt,86,4,449,2025-09-01,3.47,5,0,40,00004
+4595967,"Cozy with a patio, in the heart of Madrid",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,105,3,343,2025-08-11,2.61,20,343,39,AM-336
+4596183,"Bright and comfortable, in the heart of Madrid",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,104,3,403,2025-08-30,3.07,20,333,41,AM-336
+4596225,"Sun bathed and cozy,  just 8 minutes from Sol",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,104,3,393,2025-08-29,3.00,20,337,58,AM-336
+4596254,"Spacious and confortable, in the heart of Madrid",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,89,3,301,2025-08-30,2.31,20,339,46,AM-336
+4596316,"Modern and quiet, just 8 minutes from Sol",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,101,3,355,2025-08-30,2.71,20,307,52,AM-336
+4600543,"Beautiful, bohemian large apartment in La Latina!",23844357,Cynthia,Centro,Palacio,40.41286,-3.70968,Entire home/apt,,2,7,2017-03-08,0.06,1,0,0,
+4604059,APARTAMENTO ZONA CENTRO,23858258,Paco,Centro,Embajadores,40.41181,-3.70095,Entire home/apt,,2,28,2019-09-22,0.21,1,0,0,
+4604168,Room in Madrid,23858815,Kristina,Arganzuela,Acacias,40.4024,-3.70083,Private room,,1,0,,,1,0,0,
+4649686,Private doble bed room in Chamberí,10574763,César,Chamberí,Trafalgar,40.43581,-3.70328,Private room,,4,33,2020-03-03,0.25,2,0,0,
+4652573,Habitación individual en Chamberí,10574763,César,Chamberí,Trafalgar,40.43637,-3.70376,Private room,,4,70,2020-02-16,0.53,2,0,0,
+4655244,"Spacious apartment at ""SOL""",5012713,Janette,Centro,Cortes,40.41515,-3.70069,Entire home/apt,300,28,59,2025-07-21,0.45,10,365,4,ESFCNT00002808900002060300000000000000000000000000007
+4659571,Single room in La Latina.,23649429,Moises,Centro,Embajadores,40.40889,-3.70847,Private room,,1,175,2023-11-03,1.36,1,0,0,
+4664979,Lovely bedroom 15 min to city center.,13827688,Sara,Latina,Lucero,40.40715,-3.74993,Private room,,3,3,2019-11-10,0.04,3,0,0,
+4683787,En el corazón de Madrid,24219783,Marcelo,Centro,Embajadores,40.41167,-3.70427,Entire home/apt,,2,99,2019-06-02,0.77,1,0,0,
+4684786,Habitación  / Room,24204736,Gonzalo,Hortaleza,Canillas,40.46652,-3.63299,Private room,,1,1,2014-12-08,0.01,1,0,0,
+4687759,Top location | Plaza Mayor Views,13569734,Soraya,Centro,Sol,40.415794372558594,-3.7060229778289795,Entire home/apt,156,2,511,2025-09-05,3.90,5,85,30,ESFCNT00002809100075023700000000000000000000000000003
+4693155,Modern and bright 55m2 studio ideal for 2,9228673,Antonio Jose,Tetuán,Cuatro Caminos,40.45564,-3.69403,Entire home/apt,132,5,31,2024-04-22,0.24,4,345,0,ESFCNT00I22803800040105900000000000000000000000000004
+4703720,Great Home and  Views in Tirso de Molina,24314174,Juan Gabriel,Centro,Embajadores,40.41354,-3.70338,Entire home/apt,,4,0,,,1,0,0,
+4711892,camera centro Madrid,24350871,Veronica,Centro,Palacio,40.41881,-3.71028,Private room,,2,0,,,1,0,0,
+4714001,House with patio in Madrid / Retiro,20760546,Juan,Retiro,Ibiza,40.41877,-3.67519,Entire home/apt,,3,17,2018-01-07,0.15,1,0,0,
+4718091,Studio in central Madrid,24373623,Oscar,Chamberí,Arapiles,40.43275,-3.70848,Entire home/apt,,30,46,2025-07-27,0.37,1,36,6,
+4723540,Habitación corazón de Malasaña,24396830,Angeles,Centro,Universidad,40.4264,-3.70395,Private room,650,30,156,2019-02-23,1.19,1,364,0,
+4728228,Ático céntrico con gran terraza,24416580,Nadir,Tetuán,Bellas Vistas,40.45278,-3.70575,Entire home/apt,,2,1,2017-07-09,0.01,1,0,0,
+4728260,SPECTACULAR LOFT OF THREE FLOORS,8901422,Valentina,San Blas - Canillejas,Simancas,40.43997,-3.61707,Entire home/apt,185,2,176,2021-03-25,1.36,2,0,0,
+4754971,"Great, big room near Retiro for 2!",24247550,Nick,Retiro,Pacífico,40.40662,-3.67777,Private room,,2,0,,,1,0,0,
+4755562,Loft studio in the center,24540348,Ines,Centro,Embajadores,40.40813,-3.70161,Entire home/apt,,2,71,2018-07-02,0.55,1,0,0,
+4767419,Central apartment for 2 people,24595812,Rosa,Chamartín,Ciudad Jardín,40.44615,-3.67459,Entire home/apt,57,30,34,2025-08-19,0.26,6,319,5,
+4772019,Apto Sol Peaceful Hideout ESP,291253690,Francisco Andres,Centro,Sol,40.41719,-3.70148,Entire home/apt,108,1,357,2025-09-11,2.74,292,309,53,ESFCNT00002808900020471300000000000000000000000000003
+4780178,Share Madrid with MadrileÑos,24649353,Lourdes,Latina,Aluche,40.39675,-3.7654,Private room,18,30,8,2025-06-14,0.06,1,42,2,
+4789460,"Estudio centro, Sol, piscina. Mínimo un mes",24687655,María Adoración,Centro,Embajadores,40.41332,-3.70503,Entire home/apt,,30,111,2024-09-17,0.93,7,19,1,VT 410
+4798571,"Salamanca apartment, perfect for couples - VII",596469,Gabriel,Salamanca,Recoletos,40.4211,-3.68414,Entire home/apt,,1,39,2025-06-04,0.30,29,14,11,
+4799714,Sorzano/Torrelaguna,16509221,Carlos,Ciudad Lineal,San Juan Bautista,40.45103,-3.65866,Entire home/apt,172,1,43,2025-05-25,0.35,3,6,3,VT-3972
+4812872,"Bright, Cozy and downtown",24787953,Iria,Centro,Universidad,40.42852,-3.71445,Entire home/apt,108,31,41,2024-12-11,0.32,1,61,1,
+4818802,Habitación 2. Temporada . +31 días.,24816299,Ana,Tetuán,Almenara,40.47384,-3.70159,Private room,40,31,55,2025-08-08,0.45,2,211,12,
+4819958,"ATOCHA-Light, comfort and calmness",4615520,Mahdrid Apartments,Arganzuela,Palos de Moguer,40.40253,-3.69666,Entire home/apt,72,3,146,2025-08-25,1.12,23,21,9,VT-2330
+4879291,Lovely flat In Madrid,5704937,Bea,Carabanchel,Abrantes,40.37538,-3.73353,Entire home/apt,,7,30,2019-06-09,0.23,1,58,0,
+4890957,Room in shared apartment,25164639,Guillermo,Chamartín,Prosperidad,40.44109,-3.67603,Private room,42,2,100,2025-07-20,0.78,1,216,26,ESHFNT00002810200005173300100000000000000000000000009
+4891262,Deluxe Loft By The Prado Museum,2864064,Nuba Gestion De,Centro,Cortes,40.41102,-3.69438,Entire home/apt,122,1,502,2025-08-25,3.85,20,325,34,VT-625
+4905237,Modern Room near Atocha station*Retiro*Center,15132401,Mercedes,Retiro,Pacífico,40.40621,-3.6822,Private room,59,2,220,2025-09-12,1.72,3,128,50,
+4906204,APARTAMENTO EN DISTRITO SALAMANCA,14968320,Ana,Salamanca,Guindalera,40.43309,-3.66701,Entire home/apt,,20,6,2024-07-18,0.08,2,0,0,
+4916105,Cozy Design Apartment in La Latina,15784257,Natalia,Centro,Palacio,40.4126,-3.71268,Entire home/apt,76,30,1,2025-09-06,1,2,198,1,
+4936409,Alojamiento económico Retiro-Centro,25434664,Rosa María,Retiro,Niño Jesús,40.41574,-3.67072,Entire home/apt,156,4,57,2025-06-24,0.44,1,268,10,
+4947004,Luxury apartment Gran Vía reformado feb 2023,12698367,Nader,Centro,Sol,40.4191,-3.7079,Entire home/apt,127,1,442,2025-09-08,3.43,4,107,60,ESFCTU00D32810800001673400000000000000000000000000007
+4949149,Design penthouse with huge terrace,2620608,Marion,Centro,Justicia,40.42164,-3.69722,Entire home/apt,,4,30,2018-07-30,0.23,1,0,0,
+4952788,Habitación cama doble con balcón,25395270,Alicia,Centro,Palacio,40.4127,-3.7128,Private room,,1,0,,,1,0,0,
+4963162,STUDIO cosy IFEMA aeropuerto LICEO metro 5 mn,24548032,Laetitia,Hortaleza,Piovera,40.4572,-3.64525,Entire home/apt,,1,92,2020-01-24,0.90,4,0,0,
+4969560,Penthouse with terrace in Chamberi,25620553,Charlie,Chamberí,Gaztambide,40.43171,-3.71482,Entire home/apt,,2,0,,,1,0,0,
+4994724,Nice air-conditioned room with private Bathroom,17688059,Olga,Tetuán,Cuatro Caminos,40.45034,-3.69474,Private room,76,3,64,2025-06-23,0.50,2,277,11,ESHFNT00002809300010292400100000000000000000000000007
+5009543,2 bedroom apartment in Malasaña,3960473,Jeremy,Centro,Universidad,40.42166,-3.70321,Entire home/apt,,3,7,2017-02-19,0.06,2,0,0,
+5012393,Bonito apto. junto al Reina Sofía,16272328,Adolfo,Centro,Embajadores,40.41041,-3.69778,Entire home/apt,60,90,200,2025-05-07,1.55,2,259,3,
+5049512,Green Home: Chalet with Pool in Madrid,26069432,Beatrice,Moncloa - Aravaca,El Plantío,40.47327,-3.83206,Private room,53,1,0,,,2,108,0,
+5062060,Nice studio La Latina,1130651,Sergio,Centro,Embajadores,40.40855,-3.70946,Entire home/apt,57,10,159,2025-08-24,1.23,2,287,14,ESFCNT00002803700035164700000000000000000000000000005
+5097623,Bright loft near Atocha and Reina Sofía with A/C,5031865,Iris,Arganzuela,Palos de Moguer,40.40225,-3.69099,Entire home/apt,,30,263,2025-09-01,2.05,1,34,58,VT-0000
+5109767,Centro. Atocha,26402947,Teresa,Centro,Embajadores,40.40937423706055,-3.693152904510498,Private room,57,5,100,2025-05-27,0.78,1,328,11,ESHFNT00002811800023060300200000000000000000000000000
+5159286,"Bright, Charming, Private apt-4pax!",17378912,Juan,Centro,Justicia,40.422,-3.69686,Entire home/apt,,2,262,2019-05-10,2.03,1,0,0,VT-1434
+5177584,"Hab  Madrid centro al lado Plaza Mayor, Sol,Opera,",26780049,Maria Yolanda,Centro,Sol,40.4155,-3.70749,Private room,59,2,77,2025-08-31,0.64,2,77,35,
+5197442,Á,3193467,Manuel,Centro,Justicia,40.42198,-3.70057,Entire home/apt,,2,72,2018-12-22,0.56,1,0,0,
+5264948,"APARTMENT IN MADRID CENTER, low cost, wifi (A27I)",17443242,Rodrigo,Centro,Embajadores,40.41109,-3.70265,Entire home/apt,,1,530,2025-01-02,4.14,3,0,21,Registro Direccion General de Turismo VT-2043
+5264999,"(A27D) ESTUDIO EN MADRID CENTRO, low cost, wifi",17443242,Rodrigo,Centro,Embajadores,40.40927,-3.70461,Entire home/apt,,1,501,2025-01-02,3.90,3,0,21,Registro Direccion General de Turismo VT-2043
+5278933,Apartamento para grupos,4424222,Francisco,Moratalaz,Fontarrón,40.40254,-3.64521,Entire home/apt,152,3,240,2025-08-31,1.88,5,47,30,
+5292745,Cozy flat in the centre of Madird!,24567489,Jeffrey Allen,Centro,Justicia,40.42426,-3.69953,Entire home/apt,,1,1,2015-02-10,0.01,1,0,0,
+5310107,Newly Renovated Penthouse with Private Terrace,27508261,Susana,Centro,Cortes,40.41602,-3.69945,Entire home/apt,161,2,323,2025-08-31,2.52,1,49,38,VT-7073
+5312932,"Bright and modern, in the heart of Madrid",5239042,Maribel & Jose,Centro,Embajadores,40.41076,-3.70223,Entire home/apt,104,3,362,2025-08-30,2.85,20,337,58,AM-336
+5313039,"Bright and warm, in the heart of Madrid",5239042,Maribel & Jose,Centro,Embajadores,40.41073,-3.70223,Entire home/apt,104,3,304,2025-08-30,2.38,20,330,52,AM-336
+5313142,"Bright and cozy, in the heart of Madrid",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,108,3,336,2025-08-23,2.64,20,315,50,AM-336
+5313221,"Cozy and confortable, in the heart of Madrid",5239042,Maribel & Jose,Centro,Embajadores,40.41079,-3.70225,Entire home/apt,107,3,367,2025-08-22,2.88,20,326,51,AM-336
+5313252,"Quiet and cozy, in the heart of Madrid",5239042,Maribel & Jose,Centro,Embajadores,40.41077,-3.70221,Entire home/apt,111,3,313,2025-07-25,2.46,20,336,40,AM-336
+5327846,Diego de León Salamanca Alquiler de Temporada,27607042,Alfonso,Salamanca,Guindalera,40.43721,-3.67314,Entire home/apt,85,30,24,2025-02-28,0.20,3,253,3,ESFCNT00002810300024489700000000000000000000000000007
+5343327,Piso en Madrid,11751342,Beatriz,Moncloa - Aravaca,Valdezarza,40.46519,-3.71382,Entire home/apt,,2,11,2016-05-02,0.09,1,0,0,
+5344630,Piso de temporada en Chueca,53526,Felipe & Pilar,Centro,Justicia,40.42453,-3.70058,Entire home/apt,,10,378,2025-07-23,2.96,8,7,19,VT-xxxx
+5353419,Lovely room in the heart of Madrid,18991468,Patricia,Centro,Embajadores,40.40818,-3.70471,Private room,,1,43,2024-04-28,0.34,1,37,0,
+5361601,♡Comfort 2 Bedrooms/2 Bathrooms apt. WiFi & AC,3983613,Raul,Centro,Sol,40.41846,-3.70724,Entire home/apt,25654,3,149,2025-09-09,1.19,2,28,13,ESFCNT00002809100063300400000000000000000000000000005
+5372333,Céntrico alquiler bajo costo en Madrid,27849067,José Pablo,Tetuán,Cuatro Caminos,40.45204,-3.70033,Private room,,5,2,2016-11-20,0.02,1,0,0,
+5373240,Alquilo habitación en Madrid,7474803,Fernando,Tetuán,Berruguete,40.46226,-3.70575,Private room,35,10,8,2024-06-16,0.07,3,259,0,ESHFNT00002810000064689800200000000000000000000000008
+5379424,Hipster Attic great terrace in sol,18096917,Beatriz,Centro,Palacio,40.41771,-3.70909,Entire home/apt,,5,1,2015-04-07,0.01,1,0,0,
+5383331,Apto ideal para negocios y turistas,18008880,Nuria,Moratalaz,Marroquina,40.41229,-3.63613,Entire home/apt,,1,0,,,1,0,0,
+5398163,HABITACION INDIVIDUAL CON WIFI,27984641,Eva,Carabanchel,San Isidro,40.39358,-3.73905,Private room,,1,8,2019-11-03,0.06,1,0,0,
+5429605,Acogedor  Estudio exterior/ascensor. Amparito,723539,Eloísa,Centro,Embajadores,40.40721,-3.69942,Entire home/apt,108,1,148,2025-08-21,1.16,10,80,3,VT-
+5431622,Private room in Chamartin with en-suite,12186814,Alexandra,Chamartín,Nueva España,40.46611,-3.68246,Private room,120,3,23,2024-09-18,0.58,2,343,1,ESHFNT00002811000074100400200000000000000000000000004
+5437526,Buena Comunicación - Habitacion doble,28207769,Mily,Ciudad Lineal,San Pascual,40.44266,-3.65135,Private room,37,10,44,2025-07-11,0.37,2,334,7,
+5448860,well-connected two-bedroom apartment,26856191,Elena Y Nereo,Puente de Vallecas,San Diego,40.39366,-3.66752,Entire home/apt,83,50,103,2025-08-05,0.81,1,352,4,ESFCNT00002809700026087500000000000000000000000000003
+5458016,Cozy private room in the center,16859206,Ursula,Centro,Palacio,40.42284,-3.7106,Private room,125,2,107,2024-10-09,0.83,7,180,3,
+5466021,Apartamento Centro. 3 habitaciones,17521594,Clara,Moncloa - Aravaca,Argüelles,40.42691,-3.71961,Entire home/apt,189,4,360,2025-09-09,2.82,1,151,50,
+5484923,Habitación en el centro,28443616,Paula,Arganzuela,Palos de Moguer,40.40391,-3.70081,Private room,,1,1,2016-05-15,0.01,1,0,0,
+5486086,DOWNTOWN APT.  REINA SOFIA MUSEUM,14040626,Bárbara,Centro,Embajadores,40.40746,-3.69988,Entire home/apt,134,28,48,2023-05-01,0.38,2,272,0,ESFCNT00002811800016992700000000000000000000000000003
+5519763,Apartamento  3 habitaciones,11650026,Apavonia,Latina,Cármenes,40.40262,-3.7399,Entire home/apt,148,7,41,2025-07-07,0.34,4,315,7,ESFCNT00002810600013366600000000000000000000000000001
+5529302,ATTIC IN LA LATINA. WONDERFUL VIEWS,17155315,Eduardo,Centro,Embajadores,40.41074,-3.70616,Entire home/apt,,3,101,2017-10-29,0.79,1,0,0,
+5541728,Preciosa habitación en Embajadores,3884805,Manuel,Arganzuela,Acacias,40.40066,-3.70183,Private room,,1,0,,,1,0,0,
+5544738,Downtown Cozy Exterior Duplex Studio | A018,5542111,Apartamentos Day Madrid,Centro,Universidad,40.422382,-3.705461,Entire home/apt,185,1,324,2025-06-29,2.56,31,29,8,ESFCNT00002810800020285400000000000000000000000000009
+5552409,Home away from home,28789095,Cristina,Centro,Universidad,40.43014,-3.71144,Entire home/apt,83,1,318,2025-09-11,2.52,1,196,50,ESFCNT00002809200009883100000000000000000000000000009
+5554860,PISO 4 HABITACIONES MADRID,28800342,Helene,Hortaleza,Canillas,40.46425,-3.64682,Entire home/apt,,1,0,,,1,0,0,
+5563493,Maravillosa Casa en Barrio Moncloa,28845746,Diana,Moncloa - Aravaca,Valdezarza,40.47153,-3.72746,Entire home/apt,120,35,32,2023-10-15,0.26,1,363,0,
+5564929,Acogedor apartamento Deluxe,26428861,Gianni,Centro,Embajadores,40.41027,-3.70129,Entire home/apt,117,5,125,2025-08-09,0.98,1,274,19,
+5584630,Madrid Centre Cozy Chic with Views,28956477,Ana,Tetuán,Cuatro Caminos,40.45281,-3.69337,Entire home/apt,,2,0,,,1,9,0,
+5602310,Center Chamberi Gorgeous studio suite with WiFi/AC,22361249,Mara,Chamberí,Arapiles,40.43877,-3.70722,Entire home/apt,45,360,111,2024-09-29,0.87,3,105,1,ESFCNT00002809200008369100000000000000000000000000007
+5611639,Charming apartment. Central / modern. Amparo,723539,Eloísa,Centro,Embajadores,40.40703,-3.6992,Entire home/apt,150,1,95,2025-08-29,0.78,10,147,12,ESFCNT00002811800016381900000000000000000000000000007
+5630901,Estudio en la zona Malasaña,29182612,Miguel,Centro,Universidad,40.42294,-3.70421,Entire home/apt,,1,3,2015-05-05,0.02,1,0,0,
+5654095,STUNNING  FLAT IN PUERTA DEL SOL,17523018,Laurel & Raul,Centro,Cortes,40.41483,-3.70102,Entire home/apt,,3,250,2019-03-18,2.05,2,0,0,VT-4920
+5654704,"Estudio-Huertas,Paseo del Prado/AA",4083688,Teresa,Centro,Cortes,40.41317,-3.696,Entire home/apt,65,4,358,2025-07-21,2.80,4,302,43,ESHFNT00002808900017595200400000000000000000000000000
+5659065,Room for Two in Friendly Chueca,29331987,Pedro,Centro,Justicia,40.42145,-3.70035,Private room,70,180,76,2018-07-30,0.60,1,358,0,
+5691640,apartamento 3 habitaciones,28953035,Luis,Chamartín,Hispanoamérica,40.45413,-3.67434,Entire home/apt,120,7,27,2025-06-28,0.21,1,345,5,
+5699523,Madrid Center Sunny Room wifi,29552300,Selvaggia,Centro,Embajadores,40.40828,-3.70031,Private room,,1,43,2016-09-28,0.35,2,0,0,
+5715713,Pop Girl - Central apartament - WIFI FREE& AC,16177101,Simone,Centro,Sol,40.41906,-3.70455,Entire home/apt,144,3,111,2025-04-28,0.87,5,226,8,ESFCNT00002810800005690700000000000000000000000000005
+5722694,Habitacion en el Centro Lavapies,29672205,Muhammad Riaz,Centro,Embajadores,40.41083,-3.70201,Private room,,2,109,2022-07-10,0.86,1,0,0,
+5735879,Apartamento luminoso + Parking,29744543,Víctor,Puente de Vallecas,San Diego,40.3964,-3.66711,Entire home/apt,,5,218,2025-07-04,1.75,1,5,17,ESFCTU00002809700005883000000000000000000000000130554
+5748034,Habitación con baño propio en el corazón de Madrid,27307182,Lucía,Centro,Justicia,40.42231,-3.70017,Private room,,5,63,2024-10-08,0.50,1,0,2,
+5748366,Vegan Bike Bed & Breakfast,15711503,Andres,Carabanchel,San Isidro,40.39523,-3.73025,Private room,,2,1,2016-11-22,0.01,1,0,0,
+5748546,Stylish private room in artistic penthouse duplex,3400990,Alejandro,Tetuán,Almenara,40.46573,-3.69449,Private room,,2,230,2023-11-11,1.81,1,0,0,
+5749070,"Salamanca, 2BR, parking, perfect for families AY",596469,Gabriel,Salamanca,Goya,40.4281036480983,-3.6723563744660654,Entire home/apt,250,30,84,2025-08-20,0.66,29,261,6,
+5784304,Room on Fuencarral,30008656,Nicholas,Centro,Universidad,40.4267,-3.70271,Private room,,2,0,,,1,0,0,
+5811071,Downtown Comfortable Apartment Gran Vía | A059,5542111,Apartamentos Day Madrid,Centro,Universidad,40.424095,-3.709137,Entire home/apt,184,1,267,2024-12-08,2.11,31,148,3,ESFCNTO0002810800019440100000000000000000000000000007
+5817222,Penthouse in Gran Vía with Terrace,30039646,Alfonso,Centro,Palacio,40.42145,-3.70981,Entire home/apt,271,3,451,2025-09-04,3.61,1,190,46,ESFCTU0000281080001800220000000000000000000VT-10591
+5821340,ROOF TOP 2 ROOM APT. WITH VIEWS,22471045,Carlos,Arganzuela,Imperial,40.4041,-3.71624,Entire home/apt,121,5,180,2025-07-16,1.42,1,21,13,0000184073
+5836616,"Justicia, the best Center",30297314,Virginia,Centro,Justicia,40.42198,-3.69613,Entire home/apt,228,3,56,2025-06-08,0.44,1,341,5,
+5846936,Apartamento cerca de Arturo Soria,16489351,Nuria,Ciudad Lineal,Colina,40.45494,-3.66321,Entire home/apt,,10,116,2024-10-13,0.93,1,0,1,
+5847367,Luxury penthouse in Madrid´s sky.,30358377,Enrique,Chamartín,Nueva España,40.46303,-3.68912,Entire home/apt,337,3,144,2025-06-13,1.14,2,319,13,
+5860795,Airy room close to Madrid center,15152516,Ivan,Centro,Palacio,40.40846,-3.7158,Private room,,1000,160,2020-10-29,1.27,1,270,0,VT-3681
+5876946,room next to Gran Via,16859206,Ursula,Centro,Palacio,40.42284,-3.7106,Private room,160,2,63,2024-10-13,0.50,7,365,2,
+5908353,2 bed apartment in heart Salamanca,30686730,Sasha,Salamanca,Recoletos,40.42422,-3.68188,Entire home/apt,,10,0,,,1,0,0,
+5917909,Habitación extragrande con baño privado Madrid,14968320,Ana,Salamanca,Guindalera,40.43125,-3.66744,Private room,,18,4,2025-01-04,0.06,2,0,1,
+5935568,Habitación luminosa en Malasaña,9414656,Ricardo,Centro,Universidad,40.42487,-3.70441,Private room,,1,0,,,1,0,0,
+5962564,Cozy & Quiet Duplex Apartment Gran Vía | A062,5542111,Apartamentos Day Madrid,Centro,Universidad,40.424095,-3.709137,Entire home/apt,174,1,263,2025-06-04,2.13,31,139,3,ESFCNT00002810800049648200000000000000000000000000001
+5966006,Double room swimming pool luxuary,30969215,Evgenia,Fuencarral - El Pardo,Valverde,40.50249,-3.67649,Private room,,1,0,,,1,0,0,
+5987757,Luminous and quiet flat near Historic Center,6025388,Azucena,Carabanchel,San Isidro,40.397982676614475,-3.7168126106262123,Entire home/apt,,3,152,2025-06-17,1.20,1,0,10,ESFCNT00002809100048097300000000000000000000000000002
+5994871,CENTRO LATINA. EXCELENTE UBICACIÓN,5161406,Marta,Centro,Embajadores,40.4085,-3.70733,Entire home/apt,,3,0,,,1,0,0,
+6021986,Balcony Cozy Callao Sqb2bdr/lift AC,2864064,Nuba Gestion De,Centro,Sol,40.41909,-3.70719,Entire home/apt,143,1,438,2025-09-01,3.45,20,303,43,VT - 759
+6037342,Habitación y baño privado en centro Madrid Huertas,11025286,Tania,Centro,Embajadores,40.40995,-3.70329,Private room,,2,39,2025-06-01,1.07,1,0,7,
+6041881,Cozy bright room,31353361,Fabiana Y Loli,Barajas,Alameda de Osuna,40.45678,-3.5847,Private room,,1,449,2018-09-26,3.55,2,0,0,
+6042990,Luxury Apartment in Museum Mile 2,20577458,Eliana NOAAN,Centro,Cortes,40.41276,-3.69682,Entire home/apt,90,1,230,2024-11-04,1.82,15,304,1,ESFCNT00002808900029389200000000000000000000000000009
+6043569,Acojedora habitación cerca del centro de Madrid,19830019,Fernanda,Moncloa - Aravaca,Casa de Campo,40.42577,-3.73206,Private room,,1,0,,,1,0,0,
+6067662,HABITACIÓN/ ROOM PLAZA ESPAÑA I,29612002,Vanesa,Moncloa - Aravaca,Argüelles,40.42693,-3.7167,Private room,,4,92,2025-03-01,0.73,4,0,17,
+6067959,HABITACIÓN/ ROOM PLAZA ESPAÑA II,29612002,Vanesa,Moncloa - Aravaca,Argüelles,40.42693,-3.7167,Private room,,2,112,2025-03-22,0.89,4,0,34,
+6070267,"At Home in Madrid V, Centro, Prado, Barrio Letras",31509536,Gorete,Centro,Cortes,40.41459,-3.7026,Entire home/apt,136,3,351,2025-08-24,2.79,10,181,45,ESFCNT00002808900038226800000000000000000000000000005
+6083007,Luxury Apartment in Museum Mile 1,20577458,Eliana NOAAN,Centro,Cortes,40.41338,-3.69727,Entire home/apt,90,1,204,2025-07-31,1.61,15,247,4,ESFCNT00002808900029389200000000000000000000000000009
+6094591,Wonder Room - 16 m2 with work area,31629152,Velilla,Centro,Embajadores,40.41197,-3.69943,Private room,96,2,120,2025-07-24,0.95,2,98,5,ESHFNT00002811800020412300200000000000000000000000008
+6097605,C/ Mazarredo,21556243,Txema,Arganzuela,Imperial,40.41214,-3.71963,Entire home/apt,,1,0,,,1,0,0,
+6114620,Habitación Celeste,31353361,Fabiana Y Loli,Barajas,Alameda de Osuna,40.45658,-3.58685,Private room,,1,272,2018-09-26,2.16,2,0,0,
+6123814,Lagasca,31774454,Juan José,Salamanca,Recoletos,40.42319,-3.68463,Entire home/apt,121,4,108,2025-06-28,0.86,4,329,12,
+6125903,Attic with charm in Lavapiés,4644971,Elisabete,Centro,Embajadores,40.40947,-3.69781,Entire home/apt,60,2,166,2019-02-10,1.32,1,116,0,
+6131459,Minimalist loft in Residential Area,21144062,Rupert,Vicálvaro,Casco Histórico de Vicálvaro,40.39602,-3.62669,Entire home/apt,67,180,23,2016-04-10,0.19,1,364,0,
+6159391,Habitación acogedora en La Latina,25433096,Elisa,Centro,Embajadores,40.41019,-3.70825,Private room,,1,5,2015-07-30,0.04,1,0,0,
+6159615,Nice and Quiet apartment in Madrid,7071874,Monica,Chamberí,Trafalgar,40.43564,-3.70245,Entire home/apt,,1,12,2019-11-03,0.10,1,0,0,
+6159802,B12-Plaza Balcony room.,901218,Myrko,Centro,Sol,40.41991,-3.70097,Private room,102,4,17,2016-03-15,0.13,21,365,0,
+6161577,Apartment in down-town Madrid - SOL (>32 days),24861646,Javier,Centro,Sol,40.41698,-3.7034,Entire home/apt,101,3,252,2025-08-21,2.00,1,221,38,
+6168837,Habitación 1 privada con salón & 3 balcones.Centro,24654581,Caridad Miriam,Centro,Universidad,40.42227,-3.70176,Private room,74,1,208,2025-08-27,2.22,4,301,73,ESHFNT00002810800037212000100000000000000000000000001
+6182538,Habitacion para VEGETARIANOS.,32068100,Yara,Hortaleza,Canillas,40.46211,-3.64967,Private room,33,2,144,2025-06-21,1.14,5,14,12,
+6183158,Superb Apartment Center of the City,3233170,Blanca,Centro,Embajadores,40.41229,-3.7075,Entire home/apt,255,3,320,2025-09-06,2.54,3,14,33,
+6188369,Dúplex a 5 minutos del metro,32099032,Arantxa,Villa de Vallecas,Casco Histórico de Vallecas,40.36143,-3.58901,Entire home/apt,,3,3,2015-08-01,0.02,1,0,0,
+6194911,Genial apartamento en la Latina,6386247,Lola,Centro,Palacio,40.40865,-3.7106,Entire home/apt,96,2,110,2024-05-31,0.87,1,169,0,VT-3583
+6199834,"Studio next to Retiro Park, BEST location.",5298015,Diego,Retiro,Jerónimos,40.41983,-3.68797,Entire home/apt,137,2,463,2025-09-13,3.67,12,203,77,VT8918
+6200039,BEAUTIFUL APARTMENT IN MADRID,3147269,Francesca,Moncloa - Aravaca,Valdemarín,40.46611,-3.79578,Entire home/apt,,3,0,,,1,0,0,
+6206946,Habitación acogedora Ciudad Lineal.,32186382,Martín,Ciudad Lineal,Quintana,40.43912,-3.64288,Private room,,1,2,2015-06-28,0.02,1,0,0,
+6215979,HABITACION GRANDE 17 MTS CUADRADO CAMA KING,9430153,Emilio,Arganzuela,Atocha,40.40152,-3.68443,Private room,,3,7,2024-03-17,0.06,1,0,0,
+6230119,Beautiful room on Ortega y Gasset,31932701,Annabelle Charlotte Tattersall,Salamanca,Lista,40.4289,-3.67495,Private room,,21,16,2025-06-29,0.15,1,16,2,
+6263965,Madrid chic !!!,32552981,Cayetano & Concha,Salamanca,Goya,40.42213,-3.67878,Entire home/apt,297,2,364,2025-09-07,2.94,1,42,52,ESFCTU0000281040004743380000000000000000000000VT43757
+6279864,Apartment with terrace and views at Madrid,22392452,Eva,Moncloa - Aravaca,Casa de Campo,40.42252,-3.72086,Entire home/apt,97,3,58,2025-07-14,0.57,1,198,22,
+6283743,"Habitación con balcón,baño privado, Gran Via",14629836,Edu,Centro,Universidad,40.422210693359375,-3.7070939540863037,Private room,47,1,789,2025-08-29,6.31,19,299,80,
+6287069,"Habitación Céntrica,exterior baño privado.Gran Via",14629836,Edu,Centro,Universidad,40.422401428222656,-3.706758975982666,Private room,36,1,841,2025-08-30,6.78,19,271,86,
+6287397,"Habitación con balcón, baño compartido en Malasaña",14629836,Edu,Centro,Universidad,40.42226028442383,-3.7065720558166504,Private room,32,1,824,2025-08-29,6.54,19,285,75,
+6287501,habitación doble en el centro de madrid,32685730,Alessia,Centro,Universidad,40.42746,-3.70816,Private room,,1,0,,,1,0,0,
+6312107,"Gran Vía Mágico, corazón de Madrid",32836516,Laura,Centro,Palacio,40.42062,-3.70723,Entire home/apt,110,28,208,2025-06-10,1.67,1,253,7,
+6332843,Vacations in Madrid -Amazing room!,31985091,Natalia Andrea,Chamberí,Vallehermoso,40.4426,-3.70615,Private room,,10,0,,,1,0,0,
+6332990,Z45-Loft con Wifi en el Madrid Centro,17556638,Maria Jesús & Jorge,Centro,Embajadores,40.40872,-3.70008,Entire home/apt,62,2,225,2025-09-14,1.80,4,38,9,VT-1416
+6333703,Loft with two terrace - 15 min to down town,32971833,Sara,Ciudad Lineal,Quintana,40.433601,-3.653563,Entire home/apt,140,1,89,2024-10-13,0.71,1,163,1,
+6343738,"Piso de lujo, centro de Madrid",23473292,Jessica,Centro,Justicia,40.42215,-3.69201,Private room,142,3,64,2023-05-02,0.52,3,13,0,
+6358574,Habitación muy acogedora en Madrid,7474803,Fernando,Tetuán,Valdeacederas,40.46388,-3.70747,Private room,25,30,3,2019-06-10,0.02,3,76,0,ESHFNT00002810000064689800200000000000000000000000008
+6382107,Loft neighborhood Barrio de la Concepción,13116647,Nuria,Ciudad Lineal,Concepción,40.43852,-3.6504,Entire home/apt,,4,49,2020-01-08,0.44,1,0,0,
+6387909,Hermoso Estudio Centro de Madrid - Zoe,3606346,José,Centro,Sol,40.41409,-3.70458,Entire home/apt,99,1,377,2025-08-27,3.00,6,44,54,ESFCNT00002811800032730300000000000000000000000000007
+6393155,Habitación tranquila en Delicias,33335043,Mercedes,Arganzuela,Delicias,40.3959632,-3.6936646,Private room,43,3,48,2025-04-26,1.46,1,257,21,1221802VK4712A0051BO
+6410739,Palacete en el centro de Madrid,33435971,Dolores,Centro,Embajadores,40.41266,-3.70058,Entire home/apt,,1,2,2016-02-29,0.02,1,0,0,
+6412588,Se alquila  hab individual,33446067,Isa,Moncloa - Aravaca,Ciudad Universitaria,40.45354,-3.71588,Private room,,2,0,,,4,0,0,
+6413068,Apartamento junto a Plaza España,33446067,Isa,Moncloa - Aravaca,Argüelles,40.42548,-3.716,Entire home/apt,,1,0,,,4,0,0,
+6420159,Bonita habitación Plaza Mayor,33494165,Maria Del Mar,Centro,Palacio,40.41545,-3.71127,Private room,,1,98,2022-12-17,0.78,2,0,0,
+6435818,DESIGN APARTMENT IN LA LATINA,15183471,Luis,Centro,Palacio,40.41306,-3.71003,Entire home/apt,,3,395,2025-08-27,3.21,3,17,36,
+6440948,Precioso Apartamento con encanto,33626657,Jose Maria,Arganzuela,Delicias,40.39256,-3.69134,Entire home/apt,,2,0,,,1,0,0,
+6444366,Private Room in Eclectic Malasaña,30278385,Brittany,Centro,Justicia,40.42569,-3.701,Private room,,1,1,2015-08-31,0.01,1,0,0,
+6454937,HERMOSA HABITACION  INDIVIDUAL,1284868,Rocio,Chamartín,Hispanoamérica,40.45841,-3.67598,Private room,,5,60,2024-02-15,0.56,2,0,0,
+6469256,Se alquila 1 hab individual,33446067,Isa,Moncloa - Aravaca,Ciudad Universitaria,40.45284,-3.71547,Private room,,1,0,,,4,0,0,
+6469268,Se alquila hab individual,33446067,Isa,Moncloa - Aravaca,Ciudad Universitaria,40.45293,-3.71743,Private room,,1,0,,,4,0,0,
+6470318,Habitación interior luminosa y tranquila,29138895,Juan Carlos,Centro,Justicia,40.42163,-3.69654,Private room,,2,563,2025-09-14,5.07,2,12,86,ESHFNT00002810900044997300200000000000000000000000002
+6477859,Family&Art&Friends in the city center of Madrid,33844767,Elena Y Pachi,Centro,Palacio,40.41063,-3.71173,Entire home/apt,187,5,53,2025-05-05,0.43,1,78,2,VT-3835
+6485621,Very nice appartment in the city center -La Latina,18122634,Miguel,Centro,Embajadores,40.4086,-3.71039,Entire home/apt,,2,4,2022-06-01,0.10,1,0,0,
+6507502,Opera / Royal Palace apartment,33850021,Angel Luis,Centro,Palacio,40.41539,-3.70999,Entire home/apt,165,3,417,2025-09-05,3.35,1,83,58,ESFCTU00002809100002513700000000000000000000000000008
+6524154,Habitación muy luminosa y silenciosa Madrid Centro,34120401,Marina,Centro,Justicia,40.42073,-3.69706,Private room,,7,0,,,1,0,0,
+6532332,"Sunny Terrace, Parking - Location!",2847013,Santiago,Centro,Embajadores,40.40902,-3.69839,Entire home/apt,,10,412,2025-05-01,3.29,3,0,17,VT-672
+6533176,Amazing flat with large terrace next to the Palace,153391,Fernando,Centro,Palacio,40.4154,-3.71172,Entire home/apt,,4,0,,,5,0,0,
+6541133,Habitación individual para una persona.,34209057,Verónica,Fuencarral - El Pardo,Peñagrande,40.48042,-3.72047,Private room,20,14,43,2025-08-30,0.35,1,242,6,
+6542642,The Best Location-2 Steps From Gran Vía! (v10),34217435,Luis,Centro,Justicia,40.42025,-3.70117,Entire home/apt,312,2,546,2025-08-22,4.35,11,310,45,VT-1543
+6548167,NIce apartment in City center,33179537,Maximo,Centro,Justicia,40.42048,-3.69907,Entire home/apt,,1,45,2019-03-19,0.36,1,0,0,
+6549680,Amplia habitación junto al Retiro,33577357,Juan,Retiro,Ibiza,40.41797,-3.67516,Private room,60,30,105,2019-07-07,0.86,1,363,0,
+6554344,Bella Habitación al Lado de Estación del Metro.,34274924,Ciro Alfonso,Puente de Vallecas,Numancia,40.397327,-3.66698,Private room,320,1,105,2025-01-01,0.88,2,2,12,
+6563064,Beautiful private apt. by ReinaSofia,34331457,Jay,Centro,Embajadores,40.40961,-3.69711,Entire home/apt,77,3,452,2025-07-29,3.63,1,129,50,
+6563427,"Double room.
+Terrace.Near the river",30393932,Raquel,Carabanchel,Opañel,40.39654,-3.71771,Private room,,600,17,2023-01-31,0.14,2,27,0,
+6564043,Habitación doble en ático con terraza.Madrid Rio,30393932,Raquel,Carabanchel,San Isidro,40.39861,-3.71992,Private room,40,2,59,2025-07-01,1.65,2,65,16,
+6568756,PENTHOUSE WITH NICE VIEWS OF MADRID,30696902,Pilar,Carabanchel,Opañel,40.39652,-3.71677,Entire home/apt,,2,222,2020-03-16,1.77,3,0,0,VT 3581
+6571886,ALQUILO APARTAMENTO CENTRICO AGOSTO,34372914,Gonzalo,Chamberí,Arapiles,40.43038,-3.70833,Private room,,1,0,,,1,0,0,
+6574016,Studio with Roof Top Terrace,2288706,Monica,Centro,Palacio,40.41527,-3.70968,Entire home/apt,,4,1,2015-08-11,0.01,1,0,0,
+6575326,Spacious room in Attic,30696902,Pilar,Carabanchel,Opañel,40.39652,-3.71685,Private room,,2,0,,,3,0,0,
+6592291,Atractiva habitación en Ático,30696902,Pilar,Carabanchel,Opañel,40.3965,-3.71674,Private room,,2,0,,,3,0,0,
+6599454,"Cozy, Sunny & Charming 1BR Center of Madrid",33755523,Kim,Centro,Universidad,40.42074,-3.70642,Entire home/apt,103,7,94,2025-07-31,0.98,1,248,5,VT-1931
+6607202,Habitación privada en Madrid Centro,32339668,Pedro J,Centro,Universidad,40.42497,-3.70862,Private room,32,1,33,2025-03-30,0.26,1,340,1,
+6615853,Casa Moratín Dúplex 240m Centro.,34623998,Javier,Centro,Cortes,40.41374,-3.69746,Entire home/apt,354,3,261,2025-07-06,2.09,2,46,46,VT-1587
+6621738,"Charmy apartment in Lavapies, heart of Madrid",3961893,Demetrio,Centro,Embajadores,40.40907,-3.70038,Entire home/apt,135,2,287,2025-09-01,2.31,1,86,51,
+6633231,Sunny and bright apartment,34719337,Maria Del Carmen,Latina,Lucero,40.40641,-3.74216,Entire home/apt,120,30,40,2024-12-21,0.32,1,102,1,
+6637689,Habitación pequeña en pleno centro de Madrid,14629836,Edu,Centro,Universidad,40.422245025634766,-3.7067720890045166,Private room,33,1,789,2025-08-29,6.30,19,258,83,
+6650003,WONDERFUL FLAT IN HEART OF MADRID,34808128,Jorge,Centro,Palacio,40.41508,-3.70853,Entire home/apt,,2,65,2016-10-16,0.52,1,0,0,
+6661646,Estudio en Ático en calle BARCO,34866834,Antonio,Centro,Universidad,40.42143,-3.70321,Entire home/apt,99,30,363,2025-08-28,2.90,1,11,41,ESFCNT00002810800020567100000000000000000000000000009
+6663211,"Habitación individual, zona Goya, piso muy bonito",32947142,Miguel Ángel,Salamanca,Goya,40.42477,-3.66933,Private room,50,3,50,2025-07-14,0.41,1,315,14,ESHFNT00002810400010265100100000000000000000000000007
+6669701,Luminosa habitación en el centro,29561497,Paulina,Centro,Embajadores,40.40662,-3.71028,Private room,,2,0,,,1,0,0,
+6670853,Habitación de verano en Madrid,34914709,Aurelia,Chamberí,Gaztambide,40.43197,-3.71207,Private room,,14,2,2015-07-31,0.02,1,0,0,
+6702533,Habitación grande cerca Madrid rio,35084340,Marta,Latina,Puerta del Angel,40.40852,-3.73258,Private room,,3,0,,,1,0,0,
+6707949,Ático y vistas junto Museo R. Sofía y Atocha. 2AA,5950981,Raúl,Centro,Embajadores,40.40698,-3.69801,Entire home/apt,,28,209,2025-07-19,1.68,4,0,4,VT0000
+6715953,ABSOLUTELY AMAZING!!!! (CITY CENTER),8244614,Mad About You,Centro,Palacio,40.41737,-3.71394,Entire home/apt,260,3,163,2025-08-31,1.31,2,45,19,ESFCNT00002809100019829900000000000000000000000000007
+6719521,Cosy Apartment in Central Madrid,2900675,Laura,Salamanca,Castellana,40.43676,-3.68286,Entire home/apt,,1,10,2015-12-23,0.08,1,0,0,
+6720967,"Private room, 2min Retiro",35192943,Océane,Retiro,Niño Jesús,40.41478,-3.67528,Private room,,1,0,,,1,0,0,
+6721589,Encantadora Buhardilla Madrid,35196559,Susan,Centro,Embajadores,40.41041,-3.70445,Entire home/apt,,1,0,,,1,0,0,
+6721667,Suite en Madrid,23205943,Vladimir,Centro,Palacio,40.41694,-3.71216,Private room,,1,0,,,1,0,0,
+6730039,Habitación Ópera,18032526,D&L,Centro,Palacio,40.41536,-3.70994,Private room,,1,0,,,1,0,0,
+6765383,Ventas Relax Alcalá,35268271,Ana,Ciudad Lineal,Quintana,40.43416,-3.65163,Entire home/apt,,3,9,2021-01-19,0.10,1,0,0,
+6769374,"Plaza Mayor central, 4 people, 45 m2, 1 BR,  1BTHR",4190343,Ramon,Centro,Sol,40.416,-3.70809,Entire home/apt,188,30,437,2025-08-31,3.50,28,253,41,ESFCNT00002809100032014000000000000000000000000000009
+6771751,HABITACIÓN AGOSTO,35453137,Rebeca,Centro,Embajadores,40.40946,-3.70958,Private room,,1,0,,,1,0,0,
+6771783,"Habit. privada, muy cosy&céntrica!",25129863,Claudia,Centro,Embajadores,40.4104,-3.69656,Private room,,2,32,2016-12-22,0.26,2,0,0,
+6804292,Bright apartment with patio,11200333,Laura,Latina,Puerta del Angel,40.40864,-3.73098,Entire home/apt,,20,0,,,1,0,0,
+6827442,Habitación doble con baño privado en Madrid,35762223,Julia,Carabanchel,San Isidro,40.39627,-3.71999,Private room,66,2,602,2025-09-09,4.86,1,77,80,ESHFNT00002810600011880900100000000000000000000000001
+6832931,Apto.centro Madrid (Latina) 4 pax.,35796928,Luis,Centro,Palacio,40.40865,-3.71071,Entire home/apt,,14,0,,,1,0,0,
+6833266,Singleroom ground floor patio house,3908623,Javier,Puente de Vallecas,San Diego,40.38992,-3.66989,Private room,,2,88,2021-01-25,0.71,5,0,0,
+6835848,Paseo del Prado with swimming pool,30352504,Luca,Centro,Cortes,40.41521,-3.6948,Entire home/apt,,1,0,,,1,0,0,
+6840314,Room in the center for Champions Final!,35844923,Hector,Chamberí,Arapiles,40.43459,-3.70781,Private room,,1,43,2019-04-05,0.50,1,0,0,
+6851621,Genial Buhardilla La Latina Madrid,35901873,Desiree,Centro,Embajadores,40.40832,-3.70663,Entire home/apt,,5,0,,,1,0,0,
+6867439,Apartment in very centre of Madrid,17444591,Joshua,Centro,Palacio,40.41932,-3.71102,Entire home/apt,,14,1,2015-07-29,0.01,1,0,0,
+6875270,"Lovely room in Lavapies, Madrid.",2921035,Diego,Centro,Embajadores,40.41009,-3.70285,Private room,,1,0,,,1,0,0,
+6885070,Acogedor piso para dos,36074091,Rosario,Arganzuela,Acacias,40.39867,-3.70149,Entire home/apt,,1,9,2015-08-24,0.07,1,0,0,
+6888338,Ático en Avenida de América,36098384,Imaru,Chamartín,Prosperidad,40.44372,-3.66968,Entire home/apt,,1,0,,,1,0,0,
+6890860,Loft en el Madrid de los Austrias,29149021,Pia,Centro,Palacio,40.4107,-3.71287,Entire home/apt,,2,0,,,1,0,0,
+6899113,Habitación en Vallehermoso,36068881,,Chamberí,Vallehermoso,40.43882,-3.70619,Private room,,1,0,,,1,0,0,
+6906361,ATOCHA/JERÓNIMOS/Pº del PRADO,7042137,Santiago,Retiro,Pacífico,40.40562,-3.68419,Entire home/apt,,1,0,,,1,0,0,
+6906836,"Habitación luminosa, en piso céntrico y tranquilo",2959335,Marta,Chamberí,Arapiles,40.43697,-3.70729,Private room,56,9,41,2025-07-19,0.34,1,225,3,
+6908609,Independencia,29355718,Jose,Centro,Palacio,40.41805,-3.70876,Entire home/apt,120,3,489,2025-09-10,3.94,2,300,53,ESFCNT00002809100019863300000000000000000000000000009
+6919034,Bonita casa en Lavapies,28054431,Sagrario,Centro,Embajadores,40.40757,-3.69903,Entire home/apt,,1,0,,,1,0,0,
+6922694,Beautiful Room w Private Terrace,35941439,Anyely,Arganzuela,Imperial,40.41287,-3.72168,Private room,,3,0,,,1,0,0,
+6933109,Acogedor estudio en MADRID-wifi,11133659,Yolanda,Arganzuela,Palos de Moguer,40.40109,-3.69046,Entire home/apt,,2,225,2021-01-06,1.83,1,0,0,
+6934536,CENTRE DoubleRm +ENSUITE Large apt!,2163664,Peter,Centro,Justicia,40.42331,-3.69206,Private room,,1,0,,,1,0,0,
+6949457,"Coqueto, céntrico estudio",34299824,Daniella,Centro,Embajadores,40.4094016904833,-3.694743841631196,Entire home/apt,65,7,14,2025-09-10,0.54,1,40,7,ESFCNT00002811800018544600000000000000000000000000007
+6961269,AIR OF THE RASTRO -LA LATINA DUPLEX,26732121,Javier,Centro,Embajadores,40.410632722108424,-3.7050032663179464,Private room,,2,695,2025-08-29,5.59,1,0,68,
+6985914,Habitación con baño propio y Aire Acondicionado,12252321,Belen,Salamanca,Goya,40.42765,-3.67321,Private room,40,3,232,2025-09-11,1.90,3,226,71,ESHFNT00002810300048718800200000000000000000000000006
+6991988,Suite Delicious&spacy room+bath Village house km 0,16287439,Maria,Centro,Embajadores,40.41091,-3.69887,Private room,54,25,32,2025-08-13,0.26,3,112,10,ESHFNT00002811800040878100100000000000000000000000005
+7000595,Apartamento Centro de Madrid,36702293,Ana,Centro,Embajadores,40.41097,-3.69825,Private room,,7,0,,,1,0,0,
+7013090,Apto. Hotel Eurobilding 2/Castellana Bernabeu,36718869,Marisol,Tetuán,Castillejos,40.45915,-3.69322,Entire home/apt,160,4,46,2025-06-21,1.19,2,357,14,
+7014889,"Studio in Center, Sol - Check in 24h.",36767873,Helios,Centro,Cortes,40.4155,-3.70133,Entire home/apt,127,3,295,2025-08-22,2.37,6,100,36,Licencia VT-8798
+7014906,Double use room w private bathroom,3908623,Javier,Puente de Vallecas,San Diego,40.3911,-3.67012,Private room,,3,37,2021-01-11,0.30,5,0,0,
+7015422,Two rooms at Patio House,3908623,Javier,Puente de Vallecas,San Diego,40.38998,-3.6687,Private room,56,1,1,2016-05-02,0.01,5,0,0,
+7015650,Piano room at Patio house,3908623,Javier,Puente de Vallecas,San Diego,40.39223,-3.66978,Private room,42,2,3,2020-12-25,0.03,5,0,0,
+7020500,BOUTIQUE QUALITY. HOME WARMTH,27300492,Elena,Moncloa - Aravaca,Ciudad Universitaria,40.43566,-3.7183,Private room,,1,76,2018-11-18,0.62,1,0,0,
+7031649,"Accommodation Madrid, nice apartment",36863735,Jose Orestes,Carabanchel,Abrantes,40.38422,-3.72129,Private room,20,5,89,2025-07-09,0.73,1,22,3,
+7035211,Apartment Madrid,36883916,David,Arganzuela,Legazpi,40.38786,-3.6913,Entire home/apt,,10,0,,,1,0,0,
+7041758,Big room + office (internet 100mb),36924831,Juan,Arganzuela,Chopera,40.39627,-3.69965,Private room,,3,1,2015-08-15,0.01,1,0,0,
+7047428,HABITACIÓN CON CUARTO DE BAÑO,36956773,Valeria,Chamberí,Arapiles,40.43649,-3.70445,Private room,,1,0,,,1,0,0,
+7050862,apartamento para 1 o pareja :-),36976163,Juli,Chamartín,Prosperidad,40.44871,-3.66471,Entire home/apt,,1,0,,,1,0,0,
+7057317,Habitación privada y amplia,15284847,Manuela,Chamartín,El Viso,40.44135,-3.68208,Private room,,7,0,,,1,0,0,
+7061159,Habitación luminosa (solo mujeres/women only),37026886,Birgit,Latina,Lucero,40.40717,-3.74373,Private room,22,1,57,2024-10-30,0.47,1,11,6,
+7069975,Madrid best location   CasaMinimalista RetiroPrado,6821236,Mar E,Retiro,Jerónimos,40.412289303919096,-3.690070435669735,Private room,146,2,35,2025-05-31,0.29,3,362,7,
+7070725,Christmas room at Madrid bar street,37072666,Tatiana,Centro,Embajadores,40.40721,-3.69754,Private room,,3,6,2016-01-25,0.05,1,0,0,
+7072197,"Charming central apartment, 2BR, for families - SM",596469,Gabriel,Centro,Palacio,40.413127624884496,-3.709558022703706,Entire home/apt,182,1,60,2025-07-06,0.49,29,318,11,VT-2391
+7108690,Home sweet home,37222676,Teresa,Chamberí,Arapiles,40.43645,-3.71088,Entire home/apt,,3,20,2016-12-31,0.16,1,0,0,
+7110133,Acogedor Ático Rústico con Vistas a Plaza Mayor,15600875,Raul,Centro,Sol,40.41587,-3.70702,Entire home/apt,239,2,654,2025-09-08,5.41,1,82,69,ESFCNT00002809100033903600000000000000000000000000003
+7111834,"Comfortable room near IE, EAE, Bernaneu, etc",37253804,Miguel,Chamartín,El Viso,40.44091,-3.6816,Private room,59,3,210,2025-07-06,1.69,1,288,19,
+7120227,"Hip, bright & comfy flat in vibrant central Madrid",9514089,Fausto,Centro,Embajadores,40.41089,-3.69915,Entire home/apt,95,3,202,2025-09-06,1.65,1,33,15,
+7127848,Nice appt in Madrid city center,37334057,Manuel,Centro,Embajadores,40.40987,-3.70855,Entire home/apt,,1,0,,,1,0,0,
+7139381,Habitacion en el centro de Madrid,19886194,Will,Chamberí,Arapiles,40.43068,-3.70891,Private room,,1,0,,,1,0,0,
+7143136,"Calle Mayor, bright and very central 1 bedroom, AC",37291567,Cris,Centro,Sol,40.41593,-3.70654,Entire home/apt,278,2,132,2025-09-09,1.13,12,349,17,
+7148125,Private living room and a hammock in Plaza Mayor,5592376,Yasmina,Centro,Sol,40.41566,-3.70689,Private room,38,25,16,2025-08-31,0.17,5,141,2,
+7168023,"Calle Mayor, studio, bright, central, AC",37291567,Cris,Centro,Sol,40.41545,-3.70643,Entire home/apt,273,2,14,2025-08-10,0.14,12,309,2,
+7169803,"Nice, confy close 2 airport & IFEMA",6964389,Alberto,Hortaleza,Canillas,40.46681,-3.63165,Entire home/apt,,2,5,2019-09-16,0.04,1,0,0,
+7174517,Habitación junto a la casa de campo,37579426,Oscar,Latina,Puerta del Angel,40.41408,-3.7294,Private room,,1,3,2017-07-03,0.02,1,0,0,
+7185251,Bonita Suit en el Centro de Madrid,37643913,Noemí,Arganzuela,Acacias,40.40232,-3.70909,Private room,,1,4,2015-08-20,0.03,1,0,0,
+7186478,Piso Madrid (Usera) 3 habitaciones,37648879,Julia,Usera,Zofío,40.37724,-3.71316,Entire home/apt,,15,0,,,1,0,0,
+7187817,Habitación en Madrid Río,37652506,María,Latina,Puerta del Angel,40.41094,-3.73704,Private room,,1,0,,,1,0,0,
+7190795,Enorme habitación exterior,6159520,Elisa,Centro,Universidad,40.42588,-3.7034,Private room,,1,0,,,1,0,0,
+7195684,Habitación espaciosa,37647001,Eli,Centro,Cortes,40.41425,-3.6969,Private room,,3,3,2015-08-11,0.02,1,0,0,
+7197046,ALQUILO BUHARDILLA PARA AGOSTO,37687278,Amparo,Centro,Universidad,40.42681,-3.70186,Entire home/apt,,1,0,,,1,0,0,
+7201076,Delightful Apt. Historic District-Sol,4975799,Kristian,Centro,Sol,40.41537,-3.70331,Entire home/apt,144,1,543,2025-09-14,4.38,14,119,49,
+7214366,Sunny Loft Historic District-Sol,4975799,Kristian,Centro,Sol,40.41755,-3.70388,Entire home/apt,178,1,770,2025-09-10,6.21,14,105,70,
+7214749,Apartamento - El Mirador de Goya,15347349,Adela,Latina,Puerta del Angel,40.41301,-3.72495,Entire home/apt,90,3,189,2025-07-21,1.55,2,179,25,
+7233990,Pvt Bedroom in Shared Flat in Barrio Salamanca,2055047,Eduardo,Salamanca,Lista,40.431,-3.67715,Private room,,2,164,2025-05-19,1.33,1,0,2,
+7252091,Habitación con baño privado cerca del Bernabéu,36702547,Maria,Tetuán,Cuatro Caminos,40.45546,-3.69918,Private room,78,2,103,2025-06-23,0.94,1,335,13,
+7269124,Business State R.M.,27488592,David,Salamanca,Goya,40.42553,-3.67824,Entire home/apt,65,10,74,2025-07-14,0.61,1,27,2,
+7273497,Room in Malasaña,4903694,Henar,Arganzuela,Acacias,40.39695,-3.70418,Private room,,1,0,,,3,0,0,
+7275493,Single bedroom in Malasaña,4903694,Henar,Centro,Universidad,40.42195,-3.70585,Private room,,1,9,2015-09-08,0.07,3,0,0,
+7275684,HABITACION EN MONCLOA,38092822,Igor,Chamberí,Gaztambide,40.43731,-3.71395,Private room,,1,0,,,1,0,0,
+7291511,Comfy flat next to Madrid Rio,38186336,Rens,Latina,Puerta del Angel,40.41453,-3.72467,Entire home/apt,,1,1,2015-08-19,0.01,1,0,0,
+7299665,Bedroom in Chueca,2932449,Riccardo,Centro,Justicia,40.42398196261024,-3.6963784676263938,Private room,58,2,67,2025-09-02,0.55,1,31,41,
+7300168,Apartamento Plaza Mayor (WIFI),23687124,Javier,Centro,Sol,40.41577,-3.70855,Entire home/apt,,3,137,2023-03-06,1.30,1,0,0,VT10613
+7304230,Apartamento en el centro de Madrid.,27723165,Laura,Centro,Palacio,40.42086,-3.70826,Entire home/apt,,5,0,,,1,0,0,
+7314378,"Habitación en barrio ""Salamanca""",38319548,Adan,Salamanca,Goya,40.42791,-3.6771,Private room,40,3,287,2024-11-07,2.35,1,13,8,
+7317218,buhardilla con encanto,38327906,Saray,Centro,Embajadores,40.40845,-3.70335,Entire home/apt,,1,0,,,2,0,0,
+7322409,Piso Plaza de España,38358846,Juan Pablo,Centro,Universidad,40.42675,-3.71063,Entire home/apt,,3,0,,,1,0,0,
+7324023,Charming apartment en Justicia,25122859,Maria,Centro,Justicia,40.42558,-3.69963,Entire home/apt,,7,0,,,1,0,0,
+7334578,Cosy flat close to Plaza España,38426919,Marian,Centro,Universidad,40.4269,-3.71083,Entire home/apt,132,250,31,2018-05-01,0.26,1,0,0,
+7344534,Habitacion disponible en centro de madrid,38476638,Olga,Usera,Moscardó,40.38968,-3.69948,Private room,,1,0,,,1,0,0,
+7346971,Friendly Room a 10min del centro,38489875,Antonio,Latina,Puerta del Angel,40.40939,-3.73828,Private room,,1,1,2015-07-19,0.01,1,0,0,
+7359580,"Plaza mayor, Madrid de los Austrias",2207264,Jesús,Centro,Palacio,40.41478,-3.7111,Entire home/apt,84,30,112,2025-08-05,0.91,2,292,9,
+7359826,Double Room. Retiro Park.,36434699,Alejandra,Retiro,Ibiza,40.42026,-3.67636,Private room,,1,24,2017-07-06,0.20,1,0,0,
+7362416,Pleasant Room in nice quiet flat.,38574593,Flo,Centro,Justicia,40.42813,-3.70071,Private room,,5,0,,,1,0,0,
+7397762,habitación en piso compartido,38760121,Esther,Tetuán,Bellas Vistas,40.44916,-3.70471,Private room,,1,0,,,1,0,0,
+7427956,Habitación Madrid centro,38908634,Loreto,Arganzuela,Palos de Moguer,40.40642,-3.69343,Private room,,1,2,2015-09-01,0.02,1,0,0,
+7431832,piso compartido,26495244,Alexis,Centro,Universidad,40.42276,-3.70125,Private room,,1,0,,,1,0,0,
+7432394,Habitación Privada y segura Madrid,37889820,Jay,Arganzuela,Delicias,40.3956,-3.69396,Private room,,15,0,,,1,0,0,
+7432987,Duplex entero con parking y piscina en centro.,38935659,Javier,Arganzuela,Acacias,40.4038,-3.70616,Entire home/apt,121,2,416,2025-08-15,3.38,1,206,42,
+7445971,Comfort and feeling home_3 bdrs+2bths+80m2 terraze,7976340,Pilar,Arganzuela,Palos de Moguer,40.402809143066406,-3.699892044067383,Entire home/apt,768,5,32,2024-11-06,0.26,7,90,1,
+7465105,Calle Huertas Coqueto by RegalateMadrid,30348413,Enrique H,Centro,Cortes,40.4133,-3.69678,Entire home/apt,162,3,431,2025-08-29,3.53,4,45,15,ESHFNT00002808900015584800200000000000000000000000004
+7479982,Habitación en Malasaña,20477647,Francisco José,Centro,Universidad,40.42396,-3.70366,Private room,43,6,159,2025-08-17,1.31,3,140,21,
+7487035,Apartamento de 2 dormitorios,15130417,Raquel,Hortaleza,Valdefuentes,40.50114,-3.6562,Entire home/apt,100,21,5,2023-03-15,0.04,1,262,0,
+7496237,"Ático cerca Palacio Real Madrid, Alquiler temporal",21102685,Ana Belen,Latina,Puerta del Angel,40.40697,-3.73305,Entire home/apt,,21,92,2025-08-02,0.75,1,74,5,ESFCNT00002810600009284000000000000000000000000000009
+7497713,Habitación doble con baño en pleno centro Madrid,14629836,Edu,Centro,Universidad,40.422332763671875,-3.70681095123291,Private room,34,1,781,2025-08-27,6.34,19,270,88,
+7505759,Bright Room In Salamanca Loft,2873877,Carl,Salamanca,Castellana,40.433,-3.68458,Private room,,2,7,2016-10-30,0.06,1,0,0,
+7512059,PISO TIPO LOFT DE DOS ALTURA,39354583,Horacio,Centro,Embajadores,40.4095,-3.69505,Entire home/apt,,1,0,,,3,0,0,
+7512252,ESTUPENDO PISO TIPO DUPLEX,39354583,Horacio,Centro,Embajadores,40.40915,-3.69971,Entire home/apt,,1,0,,,3,0,0,
+7512486,La Maker House: Home of the Future. Local & Green,1300909,Alejandro Jose,Centro,Justicia,40.42221,-3.69903,Entire home/apt,,2,161,2020-04-17,1.31,1,0,0,VT-6950
+7519381,Vistas excepcionales y baño privado,1811513,Pedro,Chamberí,Rios Rosas,40.44414,-3.69996,Private room,,1,0,,,1,0,0,
+7526991,Wonderful Loft in Tirso de Molina,3068676,Davide,Centro,Embajadores,40.41216,-3.70539,Entire home/apt,,16,0,,,1,0,0,
+7547992,Charming Flat - Well Located,39553794,Tomás,Hortaleza,Canillas,40.46089,-3.65824,Entire home/apt,,2,280,2023-07-12,2.32,1,0,0,
+7571127,"Calle Mayor, central, bright & spacious, AC, WiFi.",37291567,Cris,Centro,Sol,40.41619,-3.70754,Entire home/apt,536,2,568,2025-08-29,4.66,12,337,66,
+7574902,House on Nuevos Ministerios,39705260,Diego,Tetuán,Cuatro Caminos,40.44916,-3.69432,Entire home/apt,,6,0,,,1,0,0,
+7578060,Descansa un minuto de Atocha Renfe¡,18206649,Mercedes,Arganzuela,Palos de Moguer,40.40496,-3.69102,Private room,,2,0,,,1,0,0,
+7582198,Loft-Duplex Moderno con terraza y Garaje Opcional,39758265,Diego Hernan,San Blas - Canillejas,Simancas,40.43869,-3.624,Entire home/apt,81,3,222,2025-07-14,1.83,3,237,26,
+7598513,Comfortable apartment near Atocha.,18109796,Yudelki,Retiro,Jerónimos,40.40837,-3.68318,Entire home/apt,,2,7,2017-06-04,0.06,2,0,0,
+7606746,APART. BEST ACCOMOD. AT RETIRO DIST,39894267,Juan Andres,Retiro,Ibiza,40.41893768310547,-3.6777029037475586,Entire home/apt,240,31,59,2025-06-01,0.48,1,72,4,VT 12041
+7615675,Piso de 80m2 en Pza Toros Ventas,4427207,Anna,Ciudad Lineal,Ventas,40.42999,-3.65837,Entire home/apt,,4,0,,,1,0,0,
+7618785,HABITACIÓN EL LA LATINA,39958878,María,Centro,Palacio,40.41154,-3.70919,Private room,,1,0,,,1,0,0,
+7624956,Room in City Center + Terrace,7156044,Kelly,Centro,Embajadores,40.4096,-3.70423,Private room,,1,9,2016-10-04,0.07,1,0,0,
+7641247,"Bright and modern, just 8 minutes from Sol",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,104,3,325,2025-08-06,2.66,20,336,40,AM-336
+7641420,"Cozy and bright, in the heart of Madrid",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,88,3,430,2025-08-30,3.50,20,326,57,AM-336
+7650492,1 Bedroom Flat in Chamberi,8710915,Angel,Chamberí,Almagro,40.43698,-3.6992,Entire home/apt,,3,9,2025-03-07,0.07,1,0,1,
+7659665,Gran Via designer apartment,6733639,Susana,Centro,Sol,40.41967,-3.70072,Entire home/apt,,31,67,2024-11-11,0.55,1,288,1,
+7673910,"Apartamento céntrico, bien comunicado,bicimad",40294587,Iván,Puente de Vallecas,San Diego,40.39586,-3.66562,Entire home/apt,60,35,8,2024-12-20,0.16,3,165,1,Esfcnt00002809700002229900000000000000000000000000009
+7677127,"Renovated 3bd apt in La Latina, monthly rental",23849920,Emma,Centro,Embajadores,40.41023,-3.69859,Entire home/apt,88,60,32,2025-07-30,0.26,6,231,1,ESFCNT00002811800041474400000000000000000000000000003
+7685623,"Puerta del Sol, estudio-apartamento NO turístico.",11473376,Marita,Centro,Sol,40.41598,-3.70487,Entire home/apt,190,5,15,2024-10-11,0.13,2,88,1,
+7689476,"Habitación con baño compartido, Malasaña, Gran Via",14629836,Edu,Centro,Universidad,40.422332763671875,-3.70681095123291,Private room,30,1,760,2025-08-23,6.18,19,268,74,
+7691488,Cozy and clean Room/season rental,17968917,Eva Y Gloria,Latina,Puerta del Angel,40.40918,-3.73434,Private room,26,2,94,2025-02-16,0.93,2,154,12,ESHFNT00002810600017472000300000000000000000000000003
+7692443,Habitación en Alberto Aguilera,40399486,Campus,Centro,Universidad,40.42861,-3.7087,Private room,,1,0,,,1,0,0,
+7695434,Room in a nice flat and an excellent location,6818751,Conrado,Centro,Palacio,40.41525,-3.70994,Private room,,3,73,2018-08-27,0.65,3,0,0,
+7695494,Double Room Next to Plaza Mayor,6818751,Conrado,Centro,Palacio,40.41558,-3.71024,Private room,,2,14,2018-09-01,0.13,3,0,0,
+7701586,"WOOD, MARBLE AND BRICK",17443242,Rodrigo,Centro,Embajadores,40.40915,-3.70134,Entire home/apt,,1,600,2025-01-02,4.90,3,0,28,Registro Direccion General de Turismo VT-2042
+7701883,Apartment two travellers or couples,40458219,Luis,Centro,Embajadores,40.41003,-3.69848,Entire home/apt,,3,276,2022-08-03,2.25,1,0,0,
+7710206,ÁTICO EN PLAZA MAYOR,39354583,Horacio,Centro,Sol,40.4147,-3.70739,Entire home/apt,,1,0,,,3,0,0,
+7712666,LINDO APARTAMENTO MUY BIEN SITUADO,40516896,,Tetuán,Castillejos,40.4626,-3.69019,Entire home/apt,,7,0,,,1,0,0,
+7740638,Elegant coorporate apart. with views of the palace,9228673,Antonio Jose,Centro,Palacio,40.41759,-3.71188,Entire home/apt,,5,38,2025-06-02,0.32,4,296,2,Alquiler de temporada
+7745816,Precioso apto. al lado de Gran Vía,19227342,Gabriel,Centro,Universidad,40.42667,-3.70562,Entire home/apt,,2,6,2017-07-23,0.05,2,0,0,
+7753419,COZY TERRACE RETIRO PARK + WIFI,14239786,Sergio,Retiro,Ibiza,40.41683,-3.67613,Entire home/apt,,3,47,2018-07-14,0.38,1,0,0,
+7756448,2 habitaciones  con encanto,3053198,Juliana,Centro,Sol,40.41558,-3.703,Private room,,2,0,,,1,0,0,
+7758395,Habitación individual zona Legazpi.,39547828,Valgnei,Usera,Almendrales,40.38756,-3.6979,Private room,,1,0,,,1,0,0,
+7766534,Room in Ópera!! Month of AUGUST!,40847316,Erin Corine,Centro,Palacio,40.41804,-3.70975,Private room,,1,0,,,1,0,0,
+7783777,Cozy and bright room with breakfast.Wifi,40957790,Alejandra,San Blas - Canillejas,Arcos,40.42381,-3.6179,Private room,26,1,1031,2025-09-10,8.41,1,21,128,
+7786679,Comfy double bedroom in the heart of Madrid,35509766,Fabri&Alicia,Centro,Embajadores,40.40943,-3.70757,Private room,,2,70,2017-09-17,0.57,2,0,0,
+7795852,Monthly-Central 3BR apt. -AC in SOL -Huertas area,23849920,Emma,Centro,Cortes,40.41515,-3.70008,Entire home/apt,115,120,56,2025-07-24,0.46,6,268,1,ESFCNT00002808900004135600000000000000000000000000005
+7797002,Madrid Center sunny room wifi,29552300,Selvaggia,Centro,Embajadores,40.4098,-3.70041,Private room,,1,4,2015-08-31,0.03,2,0,0,
+7812823,Wide Skies Madrid apartment,41130999,Joanna,Centro,Palacio,40.40761,-3.71138,Entire home/apt,177,3,193,2025-09-08,1.59,1,126,19,
+7818234,"Cozy and quiet, in the heart of Madrid",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,117,3,257,2025-08-30,2.12,20,330,36,AM-336
+7819262,Fantastic private room in Madrid,21093815,Julia,Chamberí,Gaztambide,40.43139,-3.71421,Private room,,1,0,,,1,0,0,
+7841877,"Apartment near the bullring, zone Guindalera.",40324020,Orlanda Myrian,Salamanca,Guindalera,40.43765,-3.66051,Private room,51,5,332,2025-08-21,2.73,1,217,47,ESHFNT00002810300013343600100000000000000000000000001
+7845373,EXCLUSIVE 3 BEDROOMS APARTMENT IN CITY CENTER/SOL,26205011,Roberto,Centro,Palacio,40.41476,-3.71309,Entire home/apt,384,6,176,2025-07-04,1.54,8,104,15,
+7847068,"Letras Luxury, 5 peop, 80 sq.m, 2 BR 2 BathR",4190343,Ramon,Centro,Cortes,40.41282,-3.69973,Entire home/apt,143,60,333,2025-08-28,2.75,28,203,3,ESFCNT00002808900002843200000000000000000000000000005
+7851316,puerta del sol,41372542,Silvia,Centro,Sol,40.41912,-3.70179,Entire home/apt,111,2,317,2025-09-14,2.60,1,147,56,VT-3039
+7855175,Apartamento reformado en Latina,1571660,Pedro,Centro,Palacio,40.40965,-3.71257,Entire home/apt,,25,4,2017-11-30,0.03,1,0,0,
+7855853,Moderno apartamento en el centro,41398111,Elena,Chamberí,Arapiles,40.43415,-3.70526,Entire home/apt,,1,1,2015-09-03,0.01,1,0,0,
+7864511,Cozy Flat in the Lavapiés neighborhood,33447642,Igor,Centro,Embajadores,40.41171,-3.70078,Entire home/apt,,4,210,2025-08-03,2.16,1,8,28,VT-1054
+7897158,2 personas en Barrio de Las Letras,41633971,Cesar,Centro,Cortes,40.41276,-3.69495,Private room,54,2,401,2025-08-24,3.29,3,28,62,ESFCTU000028089000086951000000000000000000071430/76M6
+7899729,Flat close to Lavapies and Matadero,41415670,Santiago,Arganzuela,Acacias,40.40013,-3.70194,Entire home/apt,,5,2,2018-01-04,0.02,1,0,0,
+7932927,Apartamento en el centro de Madrid,41831324,Giuseppe,Centro,Universidad,40.4243,-3.70484,Entire home/apt,,1,0,,,1,0,0,
+7942269,Precioso apartamento en el centro,1316009,Marta,Arganzuela,Acacias,40.4054,-3.70701,Private room,,1,0,,,1,0,0,
+7952687,Ático en el centro histórico,30472095,Yara,Centro,Palacio,40.41539,-3.71207,Entire home/apt,,3,31,2024-09-26,0.26,1,0,3,
+7977144,Habitacion privada con cama doble en precioso piso,8815003,Maite,Chamartín,Hispanoamérica,40.4542,-3.67716,Private room,50,4,20,2025-03-09,0.22,2,274,2,
+7994589,At the Heart of Madrid,42199477,Paula,Centro,Palacio,40.41014,-3.71055,Entire home/apt,128,3,30,2025-07-30,0.25,1,90,3,
+8011473,PISO EN EL CENTRO DE MADRID,8831188,Petra,Centro,Embajadores,40.41328,-3.7031,Entire home/apt,60,180,0,,,1,364,0,
+8014398,habitación doble cama matrimonial,42316038,Joel,Arganzuela,Chopera,40.39655,-3.70134,Private room,,1,0,,,1,0,0,
+8024476,Downtown Comfortable Apartment Gran Vía | A035,5542111,Apartamentos Day Madrid,Centro,Universidad,40.42276,-3.705255,Entire home/apt,177,1,297,2025-04-14,2.43,31,141,6,VT-2151
+8053868,Apartment just in the center MAD,1706305,Diego Gaspar,Centro,Embajadores,40.41306,-3.70589,Private room,,1,0,,,1,0,0,
+8055704,Una persona en el Paseo del Arte,41633971,Cesar,Centro,Cortes,40.41097,-3.69479,Private room,35,2,480,2025-08-30,3.93,3,27,59,ESFCTU000028089000086951000000000000000000071430/76M6
+8056019,Moderno Apartamento Madrid centro,42550987,Diego,Centro,Universidad,40.42187,-3.70292,Entire home/apt,,3,6,2017-05-04,0.05,1,0,0,
+8056210,Chic apartment in the center,27997968,Marta,Centro,Embajadores,40.4093,-3.69804,Entire home/apt,105,14,219,2025-05-25,1.80,1,32,22,ESFCNT00002811800047165500000000000000000000000000007
+8061581,Esencial Apartments Madrid 4,42359977,Mast Qalanadar Sl,Centro,Embajadores,40.41365,-3.70317,Entire home/apt,,2,0,,,4,0,0,
+8062212,Habitación privada,42574276,Esther,Ciudad Lineal,Quintana,40.43349186152441,-3.6506012027891908,Private room,35,2,605,2025-09-06,4.96,2,186,67,ESHFNT00002811700037277100200000000000000000000000002
+8068242,Modern apartment in Center/Malasaña,42476287,Kristian,Centro,Universidad,40.42556,-3.70443,Entire home/apt,,3,7,2016-09-19,0.06,1,0,0,
+8075920,Esencial Apartment Madrid 2,42359977,Mast Qalanadar Sl,Centro,Embajadores,40.41316,-3.70306,Entire home/apt,,2,12,2017-08-28,0.10,4,0,0,
+8077894,"Penthouse near Sol, plaza Mayor.",21479826,Hector,Centro,Embajadores,40.40826416015625,-3.7030858993530273,Entire home/apt,100,2,337,2025-09-05,2.76,2,273,17,
+8078020,Esencial Apartments Madrid 3,42359977,Mast Qalanadar Sl,Centro,Sol,40.41669,-3.70553,Entire home/apt,,2,20,2017-09-01,0.17,4,0,0,
+8123562,PISO ENTERO  ZONA TRANQUILA  BIEN COMUNICADA IFEMA,21457188,Françoise,Hortaleza,Canillas,40.46284,-3.63952,Entire home/apt,171,4,6,2023-06-16,0.07,1,71,0,
+8128423,Habitación privada muy tranquila,42574276,Esther,Ciudad Lineal,Quintana,40.43393196787414,-3.6484552797551735,Private room,27,2,232,2025-09-14,1.90,2,237,50,ESHFNT00002811700037277100200000000000000000000000002
+8137242,"ROOM WITHOUT CONTACT WITH HOST,TOTALLY INDEPENDENT",200731,Jaime,Centro,Embajadores,40.41053,-3.70298,Private room,120,1,474,2025-09-08,3.89,1,258,60,ESHFNT00002811800044750600100000000000000000000000003
+8147896,Apart. Chamartín 1,11340614,Pedro,Chamartín,Castilla,40.47053,-3.68546,Entire home/apt,91,20,219,2025-07-05,1.80,4,107,10,ESFCNT00002811000047780400000000000000000000000000001
+8155821,Amazing Loft in Huertas Street with 2 bathroom!,17784363,Maria Eugenia,Centro,Cortes,40.4121,-3.69577,Entire home/apt,104,4,128,2025-08-30,1.17,1,23,15,VT-2471
+8158709,Charming apartment in Opera Square,2864064,Nuba Gestion De,Centro,Palacio,40.42101,-3.71032,Entire home/apt,105,1,310,2025-09-11,2.55,20,322,38,ESFCNT00002809100018144400000000000000000000000000001
+8179336,APART MADRID-HUERTAS/WIFI/AA,4083688,Teresa,Centro,Cortes,40.41315,-3.69597,Entire home/apt,80,4,338,2025-07-29,2.78,4,304,37,ESHFNT00002808900017595200300000000000000000000000001
+8201621,Acogedor apartamento en Lavapies,43255183,Marta,Centro,Embajadores,40.40862,-3.69975,Entire home/apt,,5,7,2019-09-16,0.06,1,0,0,
+8203469,Habitación céntrica en Madrid,43259319,Nuria,Moncloa - Aravaca,Casa de Campo,40.42213,-3.7244,Private room,,1,4,2015-12-08,0.03,1,0,0,
+8221248,Plaza Mayor Junior,3797913,Rocio,Centro,Sol,40.41667,-3.70748,Entire home/apt,99,5,184,2025-09-09,1.52,2,25,29,VT8283
+8271858,Room.Center.La Latina. Artists flat,43610052,Alejandro,Centro,Palacio,40.41132,-3.70982,Private room,,1,5,2015-11-01,0.04,1,0,0,
+8310672,Majestic Flat in Gran Via,3836436,Claudia,Centro,Sol,40.41964,-3.70261,Entire home/apt,136,4,165,2025-08-31,1.35,2,278,36,
+8325731,Great view Madrid SoHo (Salesas),23218041,Elsa,Centro,Justicia,40.42661,-3.69589,Entire home/apt,255,2,79,2025-09-14,0.65,1,20,14,0000149937
+8345256,Awsome space  in the downtown.,43988161,Roberto,Centro,Justicia,40.42074,-3.69787,Entire home/apt,,2,47,2018-07-15,0.39,1,0,0,
+8350653,"Habitación 2 personas, Cama Doble",2321467,Diego Lázaro,Latina,Puerta del Angel,40.41044,-3.73523,Private room,22,2,360,2025-08-06,2.98,2,107,46,
+8354418,Habitacion en piso compartido,44034356,Antonia,Salamanca,Lista,40.43163,-3.67591,Private room,,30,0,,,1,0,0,
+8356032,"Room Mate Madrid - Luxury living in Madrid center, 1ESP | DELUXE ROOM",547389,Eugenia,Chamberí,Vallehermoso,40.43984,-3.70494,Private room,40,30,1,2023-09-21,0.04,4,362,0,
+8356043,"Room Mate Madrid - Luxury living in Madrid center, 6ESP | JUNIOR SUITE",547389,Eugenia,Chamberí,Vallehermoso,40.43975,-3.70541,Private room,40,30,0,,,4,14,0,
+8356050,"Room Mate Madrid - Luxury living in Madrid center, 2ESP | PREMIUM ROOM",547389,Eugenia,Chamberí,Rios Rosas,40.43938,-3.70316,Private room,37,30,0,,,4,363,0,
+8368543,Acogedora casa a 15 min del centro 2,44107041,Marta,Moncloa - Aravaca,Ciudad Universitaria,40.46322,-3.72396,Private room,26,15,58,2025-06-27,0.48,2,69,6,
+8385825,Habitación con muy buena energia,3569462,Claudia,Salamanca,Lista,40.43229,-3.67494,Private room,,3,303,2025-07-10,2.49,2,0,25,
+8389063,Piso en madrid,22168282,Concha,Villa de Vallecas,Casco Histórico de Vallecas,40.37843,-3.62901,Entire home/apt,172,3,30,2023-10-23,0.25,1,354,0,
+8394827,Calle Huertas Galería by RegalateMadrid,30348413,Enrique H,Centro,Cortes,40.4133,-3.69678,Entire home/apt,128,3,344,2025-06-22,2.88,4,40,5,ESHFNT00002808900015584800400000000000000000000000002
+8394957,"Sunny, quiet studio, Madrid centre",44233425,Andrew,Centro,Embajadores,40.41045,-3.69721,Entire home/apt,64,3,454,2025-08-30,3.76,1,208,72,
+8395896,Room (2) Acogedora casa junto C.C.Plenilunio,5746574,Victor,San Blas - Canillejas,Rejas,40.44468,-3.58021,Private room,59,2,47,2025-07-23,0.39,2,337,13,
+8399290,"TRENDY APARTMENT NEAR GRAN VIA, CENTER",3939801,Juan,Centro,Justicia,40.42099,-3.69777,Entire home/apt,150,2,487,2025-09-06,5.25,4,95,77,VT-5387
+8418514,Casa- museo en Malasaña town 1,36628443,Chema,Centro,Universidad,40.42367,-3.70454,Private room,50,2,256,2025-09-12,2.12,2,191,46,0353628VK4705C0022DI
+8422607,"Cozy and quiet, in the heart of Madrid",5239042,Maribel & Jose,Centro,Embajadores,40.41058,-3.70217,Entire home/apt,102,3,306,2025-08-25,2.52,20,338,52,AM-336
+8424880,"Room Mate Madrid - Luxury living in Madrid center, 5ESP | PREMIUM ROOM",547389,Eugenia,Chamberí,Rios Rosas,40.43896,-3.70318,Private room,37,30,0,,,4,363,0,
+8438464,Habitación con wc independiente en zona centro,43172155,Jairo,Centro,Embajadores,40.40733,-3.70608,Private room,49,4,198,2025-09-10,1.80,1,71,21,
+8454596,"Calle Mayor, trendy, bright, central, balcony",37291567,Cris,Centro,Sol,40.41507,-3.70782,Entire home/apt,294,2,150,2025-09-13,1.33,12,355,17,
+8455978,Relájate después de patear Madrid,43787660,Oscar,Arganzuela,Delicias,40.39597,-3.68378,Entire home/apt,100,4,90,2025-04-14,0.76,1,39,1,
+8469941,Apartamento amplio y luminoso,44604616,Miguel,Salamanca,Goya,40.42467,-3.67037,Entire home/apt,157,7,151,2025-08-02,1.27,1,27,12,
+8470560,LOVELY APARTMENT IN THE HEART OF MADRID,8097675,Gustavo,Centro,Embajadores,40.40816,-3.70513,Entire home/apt,,2,134,2022-08-26,1.13,1,0,0,
+8470935,BEAUTIFUL&BRIGHT&UNIQUE APARTMENT AT RASTRO,4615520,Mahdrid Apartments,Centro,Embajadores,40.40785,-3.70728,Entire home/apt,90,3,222,2025-08-27,1.83,23,308,7,
+8517585,COSY & CHARMING / next to IFEMA - Free parking,17979672,Manuel,Hortaleza,Palomas,40.45411,-3.61186,Entire home/apt,,2,346,2025-09-03,2.87,2,7,39,ESHFNT00002809900057165400200000000000000000000000002
+8519462,precioso flat Opera best location,4835230,Teresa,Centro,Palacio,40.41784,-3.70888,Entire home/apt,,360,3,2016-10-23,0.03,1,358,0,
+8520533,Best central location Opera,44860676,Julia Y Mª Teresa,Centro,Palacio,40.41955,-3.70915,Entire home/apt,,14,9,2016-07-05,0.08,1,0,0,
+8528953,LOFT IN THE  HEART OF MADRID,31608532,Cesar,Centro,Universidad,40.42328,-3.70661,Entire home/apt,139,4,81,2025-03-24,0.67,2,233,16,
+8549390,quiet double room and apartment available 4u,13471137,Roberto,Centro,Palacio,40.41246,-3.71135,Private room,,3,14,2016-11-21,0.12,1,0,0,
+8550478,"Unbeatable Location, Next to Royal Palace & Sol.",398526428,Maria,Centro,Palacio,40.41673,-3.70969,Entire home/apt,262,4,502,2025-09-09,4.14,4,67,78,VT2640
+8563507,Remodeled flat in PLAZA DE CHUECA,45069177,Luca,Centro,Justicia,40.42253,-3.69639,Entire home/apt,,3,37,2018-12-11,0.31,1,0,0,
+8569433,Spacious attic in Malasaña,5950981,Raúl,Centro,Universidad,40.42366,-3.70102,Entire home/apt,,90,124,2025-01-08,1.03,4,0,3,VT-0000
+8569806,CHICAS PRA COMPARTIR PISO EL   MADR,45102439,Edna2015931@Gmail.Com,Carabanchel,Puerta Bonita,40.38387,-3.73111,Private room,,1,0,,,1,0,0,
+8574490,City Center+ private bath+ 24h direct airport bus,20111903,Sergio,Retiro,Ibiza,40.42046,-3.67426,Private room,,2,108,2022-12-12,0.89,2,0,0,
+8579373,"Santa Ana Classy IV, 6 peop.,75 sq.m, 2 BR, 2 BTHR",4190343,Ramon,Centro,Cortes,40.41489,-3.70142,Entire home/apt,200,4,464,2025-08-30,3.83,28,123,51,ESFCNT00002808900032045100000000000000000000000000001
+8592552,Apartment with views,14920069,Elena,Centro,Palacio,40.40879,-3.71539,Entire home/apt,,1,2,2015-10-21,0.02,1,0,0,
+8607519,2 personas a un minuto del Prado,41633971,Cesar,Centro,Cortes,40.41071,-3.69525,Private room,54,2,353,2025-08-30,2.91,3,25,65,ESFCTU000028089000086951000000000000000000071430/76M6
+8634850,Historic Center. Views!  Attic Apt,8540658,Sandra,Centro,Palacio,40.41518,-3.71204,Entire home/apt,105,3,137,2025-07-13,1.20,1,299,16,
+8650327,Habitación cómoda y tranquila. Con baño privado,45433928,Maria Wilma,Usera,Orcasur,40.36851,-3.70284,Private room,33,2,103,2025-07-13,0.87,1,6,16,
+8652516,Single room Malasaña,20477647,Francisco José,Centro,Universidad,40.4242,-3.70175,Private room,39,5,142,2025-08-31,1.17,3,137,23,
+8657858,Cosy central apartment in Madrid heart,1232533,Manuel,Centro,Universidad,40.4249,-3.70741,Entire home/apt,,6,143,2023-12-19,1.48,2,0,0,
+8666776,SINGLE OR DOUBLE ROOM CITY CENTER,45530559,Ana María,Arganzuela,Acacias,40.40354,-3.70311,Private room,51,2,187,2025-07-14,1.55,1,242,32,ESHFNT00002803700069967100100000000000000000000000005
+8668278,Charming Duplex in the Heart of Madrid,42621480,Gerard Y Byron,Centro,Embajadores,40.40753,-3.69912,Entire home/apt,,3,488,2025-09-05,4.04,1,12,59,VT-7939
+8695926,"At Home in Madrid I, Centro, Prado, Barrio Letras",31509536,Gorete,Centro,Cortes,40.41377,-3.70153,Entire home/apt,146,3,146,2025-08-31,1.23,10,200,12,ESFCNT00002808900038224400000000000000000000000000009
+8708735,Loft con encanto Plaza de España,674118530,Adrian,Centro,Universidad,40.427,-3.71115,Entire home/apt,,30,67,2021-12-22,0.56,14,0,0,ESFCNT00002810800021192400000000000000000000000000007
+8719352,"LA LATINA BEST LOCATION, 2 BTHS, AC, WIFI",36503894,Marta Y Enrique,Centro,Embajadores,40.41222,-3.70738,Entire home/apt,174,1,372,2025-08-16,3.08,65,295,62,ESFCNT00002811800031759500000000000000000000000000009
+8728948,Cozy room in El Rastro,33832455,Ricardo,Centro,Embajadores,40.40926,-3.7073,Private room,70,5,311,2025-07-22,2.78,1,281,28,Exempt
+8752740,Habitación en Madrid centro,1888816,Margarita,Arganzuela,Acacias,40.4035,-3.70339,Private room,46,5,82,2025-06-21,0.68,3,330,16,ESHFNT00002803700026698900300000000000000000000000005
+8755195,VERÓNICA Precioso Lavapiés.,723539,Eloísa,Centro,Embajadores,40.40721,-3.6996,Entire home/apt,150,1,161,2025-09-01,1.34,10,87,19,ESFCNT00002811800041925100000000000000000000000000001
+8755504,Habitación abovedada center,45917370,Rodrigo,Centro,Embajadores,40.41386,-3.70303,Private room,105,2,255,2025-07-06,2.11,1,13,16,ESHFNT00002811800009493900100000000000000000000000001
+8768739,Piso Amplio y tranquilo céntrico,5012713,Janette,Centro,Embajadores,40.40908,-3.69948,Entire home/apt,284,28,37,2025-04-30,0.33,10,307,6,ESFCNT00002811800036447600000000000000000000000000009
+8769145,Casa-museo en Malasaña town  2,36628443,Chema,Centro,Universidad,40.42418,-3.70477,Private room,50,2,320,2025-09-08,2.65,2,170,56,0353628VK4705C0022DI
+8804545,Private room in La Latina-El Rastro,45339508,Daisuke,Centro,Embajadores,40.40837,-3.70842,Private room,69,2,94,2025-08-08,0.78,1,41,42,
+8811202,Sunny Double Bedroom with Balcony,20754377,Marián & Juan Gabriel,Centro,Embajadores,40.40651,-3.70216,Private room,,2,128,2018-02-25,1.06,1,0,0,
+8838482,Madrid Best Location Casa Moderna RetiroPark&Prado,6821236,Mar E,Retiro,Jerónimos,40.41267,-3.68889,Private room,146,2,26,2024-11-22,0.22,3,365,2,
+8840190,Grand apartment in Madrid,8229155,Natalia,Chamartín,Nueva España,40.4643,-3.68182,Entire home/apt,,5,0,,,1,0,0,
+8844082,2PLEX HOME,20740084,Rafa,Centro,Embajadores,40.40976,-3.69692,Entire home/apt,,60,321,2024-08-28,2.67,1,0,0,VT-851
+8858054,Cozy apartment by Puente de Segovia,2260846,Sara,Latina,Puerta del Angel,40.41165,-3.72658,Entire home/apt,,14,37,2020-12-27,0.31,1,0,0,VT-6023
+8873865,Cozy attic  in the heart of Madrid,46442859,Carmela,Centro,Sol,40.41634,-3.70209,Entire home/apt,153,2,477,2025-09-11,4.01,1,149,78,ESFCNT00002808900036627500000000000000000000000000005
+8881201,Apartamento centro Madrid,6213248,Ben,Centro,Embajadores,40.4092,-3.7,Entire home/apt,,2,5,2015-12-09,0.04,4,0,0,
+8881869,Huertas / Wifi/Aire Acondicionado,4083688,Teresa,Centro,Cortes,40.41315,-3.69597,Entire home/apt,80,4,341,2025-08-31,2.83,4,142,41,ESHFNT00002808900017595200200000000000000000000000002
+8883924,3 Luxury apartment /center/wifi/aa,4292037,Miguel,Centro,Universidad,40.42411,-3.70264,Entire home/apt,68,2,390,2025-08-28,3.23,5,277,12,
+8893602,Cool & Trendy Madrid Centre,43940819,Diego,Centro,Universidad,40.42461,-3.70549,Entire home/apt,288,1,260,2025-08-20,2.22,2,69,68,ESFCNT00002810800021863300000000000000000000000000001
+8894850,Antiguo convento Lavapies. 6 pax. (Habitaciones),46533685,Alicia  Y Juan,Centro,Embajadores,40.40947,-3.70522,Entire home/apt,217,3,228,2025-06-22,1.99,3,63,32,ESHFNT00002811800025790700400000000000000000000000004
+8902683,Room and bathroom in Bravo Murillo,46567593,David,Tetuán,Bellas Vistas,40.45385,-3.70343,Private room,,1,17,2021-01-30,0.14,1,0,0,
+8904822,Incredible View! Plaza Colón,7597002,Isabel,Chamberí,Almagro,40.42625,-3.69175,Entire home/apt,75,31,82,2025-08-26,0.68,1,173,6,
+8914957,Piso confortable 4 pax 15min centro,46624167,Pedro Pablo,Puente de Vallecas,Palomeras Bajas,40.38005,-3.65491,Entire home/apt,,2,171,2025-07-06,1.42,1,283,27,
+8915060,A 10' del centro de Madrid,46623913,Gloria María,San Blas - Canillejas,Arcos,40.4197,-3.61808,Entire home/apt,131,2,3,2019-04-21,0.03,1,331,0,
+8928899,SPACIOUS FLAT IN THE CITY CENTRE,44902886,Angel,Centro,Embajadores,40.40832,-3.70798,Private room,,1,14,2016-06-11,0.12,1,0,0,
+8931977,"Luxury Villa  18 people - POOL, WiFi, BBQ",9360920,La Calandria Villa,Fuencarral - El Pardo,Peñagrande,40.47564,-3.72707,Entire home/apt,1092,3,102,2025-06-29,0.89,1,333,12,VT-3726
+8937444,Apartamento moderno,46725622,Ghadeer,Arganzuela,Legazpi,40.39206,-3.67961,Entire home/apt,,1,0,,,1,0,0,
+8957802,Ático / Attic Dúplex Santa Ana,7702501,Miguel,Centro,Sol,40.41639,-3.70079,Entire home/apt,,1,0,,,1,0,0,
+8963605,loft cerca de atocha,46845753,,Puente de Vallecas,San Diego,40.39525,-3.66877,Entire home/apt,,1,0,,,1,0,0,
+8965165,Apartamento luminoso en Madrid Río,46800094,María Emilia,Latina,Puerta del Angel,40.41403,-3.72908,Entire home/apt,165,2,79,2025-09-08,2.29,1,166,42,
+8975384,Luxury 4 Bedrooms in Golden Mile,46902285,Antonio,Salamanca,Recoletos,40.42814,-3.68562,Entire home/apt,276,4,271,2025-08-17,2.25,1,27,20,
+8979120,Cozy Double Room in city center of Madrid,46910088,Alejandra,Centro,Embajadores,40.41288,-3.70553,Private room,,2,24,2019-03-25,0.22,1,0,0,
+8984546,Apartment with courtyard C.Peñalver II,32046323,Ivory,Salamanca,Lista,40.43001,-3.6744,Entire home/apt,144,30,0,,,13,257,0,
+8999236,In the middle of Madrid,41697374,Víctor,Centro,Embajadores,40.40947,-3.70541,Entire home/apt,86,32,125,2025-07-22,1.04,1,108,5,ESFCNT00002803700015425500000000000000000000000000001
+9002603,Apartamento en Tirso de molina,793546,Sebastian,Centro,Embajadores,40.41114,-3.70406,Entire home/apt,,4,3,2016-03-06,0.03,1,0,0,
+9017416,Cozy apartment C. Peñalver I,32046323,Ivory,Salamanca,Lista,40.43182,-3.67416,Entire home/apt,139,30,1,2018-07-22,0.01,13,45,0,
+9030867,Comfortable Room center area,47139513,James,Centro,Embajadores,40.407190172584286,-3.7007380265760785,Private room,46,5,6,2025-02-27,0.43,2,269,5,
+9084826,Beautiful loft in Madrid,43885079,Oreana,Chamartín,Ciudad Jardín,40.44398,-3.67502,Entire home/apt,85,60,0,,,2,199,0,
+9084945,Estudio acogedor y luminoso Tetuan,47332487,Irene,Tetuán,Castillejos,40.46161,-3.69782,Entire home/apt,,2,5,2016-10-02,0.04,1,0,0,
+9109924,Cozy apartment in Madrid downtown.,23999609,Maximiliano,Centro,Cortes,40.4137,-3.69642,Entire home/apt,,3,4,2016-06-05,0.03,1,0,0,

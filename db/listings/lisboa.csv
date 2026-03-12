@@ -1,0 +1,1048 @@
+id,name,host_id,host_name,neighbourhood_group,neighbourhood,latitude,longitude,room_type,price,minimum_nights,number_of_reviews,last_review,reviews_per_month,calculated_host_listings_count,availability_365,number_of_reviews_ltm,license
+6499,Belém 1 Bedroom Historical Apartment,14455,Bruno,Lisboa,Belm,38.6975,-9.19768,Entire home/apt,87,3,95,2025-09-03,0.71,1,283,19,
+25659,Heart of Alfama - Le cœur d'Alfama (3 people),107347,Ellie,Lisboa,Santa Maria Maior,38.71241,-9.12706,Entire home/apt,92,2,223,2025-09-18,1.60,1,324,10,56539/AL.
+29396,Alfama Hill - Boutique apartment,126415,Mónica,Lisboa,Santa Maria Maior,38.71156,-9.12987,Entire home/apt,77,3,433,2025-09-11,2.67,1,287,32,28737/AL
+29720,TheHOUSE - Your luxury home,128075,Francisco,Lisboa,Estrela,38.71108,-9.15979,Entire home/apt,1250,2,161,2025-09-14,0.90,1,308,27,55695/AL
+29915,Modern and Spacious Apartment in Lisboa,128890,Sara,Lisboa,Avenidas Novas,38.74571,-9.15264,Entire home/apt,96,6,61,2024-05-20,0.33,1,68,0,85851/AL.
+33348,Happy Season,144484,Bruno,Lisboa,Lumiar,38.76427,-9.15301,Private room,40,1,2,2011-07-22,0.01,1,0,0,
+42519,Nice Apart.BAIRRO ALTO (ADAMASTOR) 6-1º,136230,David,Lisboa,Misericrdia,38.71062,-9.149,Entire home/apt,93,1,208,2025-08-24,1.22,6,320,8,81551/AL
+48025,Apartment for renting  in Lisbon,218778,José,Lisboa,Misericrdia,38.71195,-9.14463,Entire home/apt,95,7,53,2025-09-18,0.31,9,329,9,66950/AL
+48058,Small House Downtown Cascais,218990,Pim,Cascais,Cascais e Estoril,38.69665,-9.42354,Entire home/apt,122,5,54,2023-10-24,0.42,1,162,0,55201 Alojamento Local para Turistas
+50108,Duplex do Pipas,229376,Pipas,Lisboa,Estrela,38.70388,-9.16546,Entire home/apt,108,2,30,2019-11-05,0.18,2,0,0,
+76132,Romantic & Renewed 1 bedroom Apartment @ Campolide,405842,Augusto,Lisboa,Campolide,38.72727,-9.16273,Entire home/apt,88,3,54,2025-09-12,0.62,7,347,9,78247/AL
+83700,Cascais  ocean view  elevator  swimming pool 4 p,456477,Claudio,Cascais,Cascais e Estoril,38.70018,-9.43272,Entire home/apt,87,3,311,2025-09-17,1.77,1,338,39,2729/AL
+83933,Charming flat with terrace in Graça,335614,Sebastien,Lisboa,So Vicente,38.72092115283526,-9.128046411596074,Entire home/apt,,2,326,2025-08-14,1.90,1,204,26,60551/AL
+84599,"Lv Premier Baixa PR1 elevator, balcony, riverview",181902,Jose Luz,Lisboa,Santa Maria Maior,38.7106,-9.13689,Entire home/apt,306,1,97,2025-08-02,0.60,19,311,6,8954/AL
+89015,Lisbon Cottage - Principe Real,485573,Justo,Lisboa,Misericrdia,38.71299,-9.15004,Entire home/apt,131,3,127,2025-09-11,0.74,1,338,29,88834/AL
+91282,Lovely apartment in Estrela,133304,Maria,Lisboa,Campo de Ourique,38.71879,-9.15853,Entire home/apt,,7,17,2025-06-28,0.41,1,0,4,5478/AL
+95212,BIG 3 BD CHARM&LIGHT #greenstreet,502806,Kathia,Lisboa,Misericrdia,38.70901,-9.15158,Entire home/apt,,3,78,2023-05-29,0.49,1,0,0,
+103252,BALCONY · Vila Berta,538753,André & Cristina,Lisboa,So Vicente,38.71838,-9.129015,Entire home/apt,80,2,182,2025-09-07,1.62,8,211,13,89565/AL
+107159,Noite a bordo  barco Yatch Astinor,554343,José,Lisboa,Estrela,38.70065,-9.17491,Private room,360,1,0,,,1,365,0,
+112497,Ocean View from The Sunny Flat,574017,Mateus,Cascais,Cascais e Estoril,38.69744,-9.4391,Entire home/apt,159,4,41,2024-10-21,0.24,1,159,1,
+119120,Lapa 2Bdr with City and River Views,387186,Nuno,Lisboa,Estrela,38.70927,-9.16122,Entire home/apt,125,3,399,2025-09-03,2.32,4,39,32,6820/AL
+122572,A confortable room in a nice place,614156,Isabel,Lisboa,So Domingos de Benfica,38.75643,-9.177,Private room,,1,0,,,1,0,0,
+122998,Casa do Jardim,615634,Rita,Lisboa,Misericrdia,38.7127,-9.15215,Entire home/apt,104,4,138,2025-09-19,0.80,1,219,32,24263/AL
+125835,Rent quarter,624965,Vanessa,Vila Franca De Xira,Vila Franca de Xira,38.95635,-9.00327,Private room,,1,0,,,1,0,0,
+125848,Historical Alfama-Pantheon Charming 1 bed flat,624278,Cesar,Lisboa,So Vicente,38.71478,-9.1241,Entire home/apt,64,3,166,2025-06-10,1.02,3,331,9,82014/AL
+129786,House in Bairro Alto,626177,Maria Do Carmo,Lisboa,Misericrdia,38.70853,-9.14613,Entire home/apt,107,121,3,2011-08-30,0.02,1,213,0,
+130708,Private Room in City Center,643374,Jesse James,Lisboa,Arroios,38.71806,-9.13738,Private room,61,3,256,2025-08-23,1.49,2,336,16,
+133645,A pleasure in Lisbon,656138,Juan Carlos,Lisboa,Santa Maria Maior,38.71091,-9.13251,Entire home/apt,95,2,510,2025-09-20,2.97,2,346,49,AL/6125
+134438,The Oasis   Beautiful outside terrace and garden!,659768,Matt,Lisboa,So Vicente,38.71841,-9.1233,Entire home/apt,93,5,209,2025-08-17,1.22,2,151,4,60792/AL
+135261,Lisbon City Center 2 Bedroom Apt,663233,Leo,Lisboa,Misericrdia,38.71298,-9.14541,Entire home/apt,158,2,408,2025-09-05,2.36,2,280,57,20021/AL
+137054,A pleasure in Lisbon 2,656138,Juan Carlos,Lisboa,Santa Maria Maior,38.71236,-9.13129,Entire home/apt,95,2,401,2025-09-14,2.37,2,334,37,AL/6167
+137461,Atalaia apartment,218778,José,Lisboa,Misericrdia,38.71413,-9.14425,Entire home/apt,95,5,30,2025-09-19,0.18,9,336,9,
+138542,Dear Home ★ In the Heart of Lisbon,676330,Margarida,Lisboa,Santo Antnio,38.71821,-9.15398,Entire home/apt,140,3,97,2025-08-24,2.06,6,114,23,
+138929,Regueira street Apartm 88 4floor Alfama - 28599/AL,677938,Diogo And Maria,Lisboa,Santa Maria Maior,38.71231,-9.12918,Entire home/apt,75,3,608,2025-09-19,3.52,1,303,55,28599/AL
+141883,Gomes Freire Studio with Balcony,688914,Luis,Cascais,Cascais e Estoril,38.6961,-9.42215,Entire home/apt,150,1,62,2025-08-21,0.39,30,311,4,10955/AL
+144851,MyPlaceLisbon - Bairro Alto Apartment,701650,Joao,Lisboa,Misericrdia,38.71261,-9.14456,Entire home/apt,120,2,132,2025-08-03,0.77,9,129,13,10977/AL
+148344,Casa do Celeiro (architect/artist house),716185,Mary,Sintra,Colares,38.78666,-9.46231,Entire home/apt,200,7,70,2025-09-17,0.44,1,323,4,34367
+149274,"Sunny 1BR - Av. D. Carlos I, Lisbon",676330,Margarida,Lisboa,Misericrdia,38.70996,-9.15206,Entire home/apt,,4,155,2023-10-29,0.96,6,0,0,
+149589,Refuge at the Heart of the Castle!,721565,Ana,Lisboa,Santa Maria Maior,38.71331,-9.13314,Entire home/apt,100,1,408,2025-08-30,2.44,3,223,71,31903/AL
+155865,Great apartment in Lisbon!,749485,Ricardo,Lisboa,Alcntara,38.70546,-9.17579,Entire home/apt,83,2,256,2025-08-08,1.48,1,361,18,Registration Number: 12807/AL
+172638,Duplex at old typical Lisbon - Alfama,823780,André,Lisboa,Santa Maria Maior,38.71112823486328,-9.129698753356934,Entire home/apt,104,4,606,2025-09-07,3.52,3,328,56,59682/AL
+176153,The White House - Historical Center,842219,Inês & António,Lisboa,Misericrdia,38.70781,-9.1451,Entire home/apt,112,1,918,2025-09-14,5.34,2,329,62,
+178515,Meet Lisboa on your foot,753902,Bruno,Lisboa,Santa Maria Maior,38.71133,-9.13093,Entire home/apt,79,3,298,2025-09-06,2.21,5,197,47,35038/AL
+178524,Duplex central Apt with river view,753902,Bruno,Lisboa,Santa Maria Maior,38.70916,-9.13222,Entire home/apt,92,4,406,2025-09-05,2.37,5,212,39,86946/AL
+179273,"Quarto c/ varanda, quadrado Tercena",544047,Sérgio,Oeiras,Barcarena,38.7469167,-9.2789757,Private room,25,1,20,2025-05-16,0.77,2,260,7,
+184888,Caravela - Torre Sao Rafael,887175,Tania,Lisboa,Parque das Naes,38.76861,-9.09669,Entire home/apt,218,3,19,2025-09-01,0.15,1,328,7,
+186996,"Jasmim Apartment, in historic downtown!",899179,Beco Do Jasmim,Lisboa,Santa Maria Maior,38.71677,-9.13359,Entire home/apt,68,3,145,2025-09-13,1.29,4,62,17,23582/AL
+187442,Alfama Balcony: Awesome Tagus View!,901710,"André, Ricardo & Luís",Lisboa,Santa Maria Maior,38.71095,-9.13192,Entire home/apt,205,2,651,2025-07-20,3.85,3,342,52,8023/AL
+189676,Santa Catarina - City / river views,915146,Pedro,Lisboa,Misericrdia,38.70997,-9.14864,Entire home/apt,116,28,233,2023-11-18,1.40,1,0,0,19438AL
+193321,Double Room - Perfect View in City Center Lisbon,515924,Joel,Lisboa,Santo Antnio,38.71971,-9.14339,Private room,36,10,28,2024-08-22,0.16,11,319,0,
+198480,Ideal to work from home; close to the Airport,640147,Ana,Lisboa,Lumiar,38.77596,-9.15101,Entire home/apt,,14,42,2025-04-26,0.38,1,0,1,61599/AL.
+199461,Central Cosy Apartment in Baixa 107,914126,Martin,Lisboa,Santa Maria Maior,38.71095,-9.13673,Entire home/apt,206,1,260,2025-09-19,1.56,15,276,39,114187/AL
+208683,Cozy central apartment with view,753902,Bruno,Lisboa,Santa Maria Maior,38.71052,-9.13365,Entire home/apt,53,3,124,2022-12-02,0.84,5,4,0,35037/AL
+211616,Beguinhos: A balcony over Lisbon,1091599,Francisco,Lisboa,Santa Maria Maior,38.71315,-9.12715,Entire home/apt,85,3,322,2025-09-04,2.02,1,102,25,25786/AL
+214729,Lisboa alojamento de curta duração,1108485,Maria,Lisboa,Alvalade,38.74825,-9.1459,Private room,30,15,45,2025-06-28,0.35,2,232,4,
+217281,Room near the University of Lisbon,1108485,Maria,Lisboa,Alvalade,38.74877,-9.1478,Private room,22,15,25,2025-05-31,0.43,2,204,6,6743/AL
+218584,"Sea View  Apartment Almocageme, Sintra",1130719,Mario,Sintra,Colares,38.79286,-9.47899,Entire home/apt,,5,24,2021-09-09,0.17,1,0,0,11447/AL
+220359,Zen Central Apartment,1142308,Rui,Lisboa,Avenidas Novas,38.73513,-9.14904,Entire home/apt,106,1,188,2025-08-31,1.14,1,302,10,121858/AL
+220830,CASA MAYA  - BEAUTIFUL STONE HOUSE,763034,Eduardo,Mafra,Igreja Nova e Cheleiros,38.8917,-9.31176,Entire home/apt,40,2,65,2025-09-07,0.42,4,214,8,65979/AL
+220831,Casa do Pátio,763034,Eduardo,Mafra,Igreja Nova e Cheleiros,38.89195,-9.31181,Entire home/apt,113,2,15,2025-08-24,0.12,4,70,2,65979/AL
+229846,Alfama - Tiny penthouse  with a river view,624278,Cesar,Lisboa,So Vicente,38.71478,-9.1241,Entire home/apt,67,3,227,2025-08-29,1.39,3,297,5,82021/AL
+234910,Central Cascais Great Terrace 5 px,1230207,Rita,Cascais,Cascais e Estoril,38.69914,-9.41998,Entire home/apt,104,3,125,2025-09-02,0.74,1,153,10,57836/AL
+249727,FAMILY HOUSE - DREAM SPOT - 2207/AL,1308681,Paulo,Sintra,Colares,38.840667724609375,-9.46168041229248,Entire home/apt,218,4,48,2025-08-01,0.30,1,346,3,2207/AL
+250288,LISBON'S PERFECT LOCATION STUDIO,647439,Hugo,Lisboa,Santa Maria Maior,38.71379,-9.13521,Entire home/apt,87,7,518,2025-08-31,3.07,3,344,35,22027/AL
+250491,3min to Rossio square. Cosy & Comfy with A/c.,1312785,Juan,Lisboa,Arroios,38.71686,-9.14014,Entire home/apt,107,3,68,2023-11-16,0.43,12,306,0,2543/AL
+250526,Trendy apartment - historic center,1313374,Joana,Lisboa,Misericrdia,38.71004,-9.15209,Entire home/apt,114,3,341,2025-09-19,2.02,6,333,48,77756/AL
+252744,"Holiday House Lisbon, old town",1327000,Miguel/Mafalda,Lisboa,Misericrdia,38.71149,-9.15204,Entire home/apt,,4,69,2024-08-16,0.41,1,0,0,
+257480,Window to the river • Alfama,152243043,Maria Joao Fragateiro De,Lisboa,So Vicente,38.71343,-9.12557,Entire home/apt,111,2,543,2025-09-02,3.25,8,216,52,56195/AL
+257560,Top Loft w/ River view in authentic Alfama,1328660,Pedro,Lisboa,Santa Maria Maior,38.71081,-9.12816,Entire home/apt,107,2,382,2025-09-08,2.38,1,55,35,13495/AL
+261733,"Cosy, Central & FreeWiFi BairroAlto",1373142,Sara And Sergio,Lisboa,Misericrdia,38.71165,-9.1463,Entire home/apt,110,3,412,2025-09-14,2.49,1,338,25,45101/AL
+262251,Apartment in the center of Lisbon,1375871,Augusto,Lisboa,Avenidas Novas,38.7462,-9.15094,Private room,,1,0,,,1,0,0,
+262616,Central Lisbon with Private Garden,996180,Filipe,Lisboa,Santo Antnio,38.71774,-9.15487,Entire home/apt,147,3,99,2025-07-18,0.61,1,316,7,
+266659,A private room in a charming place,1398359,Rodrigo,Lisboa,Misericrdia,38.71257,-9.1521,Private room,,2,6,2017-09-20,0.05,1,0,0,
+267235,Apartment with garden in Lisbon,1039097,Try,Lisboa,Santo Antnio,38.7225,-9.15488,Entire home/apt,155,3,106,2025-09-18,0.66,11,299,2,44083-AL
+270591,Spacious and family friendly villa at Lisbon coast,1416570,Iveta,Torres Vedras,"S.Pedro e Santiago, S.Maria e S.Miguel, e Mataces",39.10639,-9.2355,Entire home/apt,346,2,60,2025-08-30,0.49,1,264,5,
+271430,"Luxury, best quarter free parking no cleaning fees",1416183,Fadoflats,Lisboa,Santa Maria Maior,38.71291,-9.14234,Entire home/apt,183,2,260,2025-08-28,1.65,9,125,19,24027/AL
+273835,Challet Joset I Old Fashioned House,1432350,Samantha,Cascais,Carcavelos e Parede,38.69186,-9.35836,Entire home/apt,150,3,43,2025-08-29,0.30,3,243,2,
+279549,"3 Bedrooms, 3 bathrooms and terrace - Chiado",1457564,Ines,Lisboa,Misericrdia,38.71001,-9.14374,Entire home/apt,266,5,378,2025-09-03,2.33,2,267,33,35949/AL
+281407,BERNARDIM BROWN IN CENTRAL LISBON,1466881,Victor,Lisboa,Santo Antnio,38.72621,-9.14318,Entire home/apt,,3,13,2025-05-21,0.13,7,257,2,15252/AL
+286706,BERNARDIM GREY IN CENTRAL LISBON,1466881,Victor,Lisboa,Santo Antnio,38.72486,-9.14329,Entire home/apt,,3,9,2019-11-02,0.07,7,83,0,AL15255
+291676,City Center Apt in Lively Bairro Alto!,682628,Maud Marly,Lisboa,Misericrdia,38.71308,-9.14514,Entire home/apt,255,2,16,2025-08-30,0.10,2,173,4,2696/AL
+291999,C1 Fully Renovated & Modern | Central | BICA | A/C,1029524,Seven Hills Apartments,Lisboa,Misericrdia,38.71099,-9.14829,Entire home/apt,270,1,382,2025-09-05,2.30,21,350,12,61842/AL
+297131,Lovely Apartment close to the sea,1532497,Maria,Cascais,Cascais e Estoril,38.69918,-9.43981,Entire home/apt,112,3,35,2019-08-25,0.22,1,347,0,35001/AL
+299321,Central Apartment & 360º Terrace,9416641,Sandra & Sofia,Lisboa,Santo Antnio,38.7213,-9.14437,Entire home/apt,124,3,761,2025-09-09,4.59,1,306,47,2156/AL
+301264,200yrs apart. - Balcony and WIFI! 2,1552056,Maria Simone,Lisboa,Arroios,38.72139,-9.14023,Entire home/apt,97,2,134,2025-09-05,0.84,7,242,15,36052/AL
+301871,Heart of Lisbon: varanda and  A/C,1552056,Maria Simone,Lisboa,Santo Antnio,38.72419,-9.1474,Entire home/apt,108,3,178,2025-09-05,1.09,7,256,31,93932/AL
+303692,200yr Duplex Apartment beside garden with lake,1552056,Maria Simone,Lisboa,Arroios,38.72138,-9.13945,Entire home/apt,95,1,217,2025-09-01,1.37,7,244,31,36052/AL
+304025,Cozy 3 Bedroom Apt in lively Bairro Alto,682628,Maud Marly,Lisboa,Misericrdia,38.71308,-9.14514,Entire home/apt,162,2,28,2025-09-05,0.18,2,174,7,2699/AL
+306191,"Bairro Alto Cute Apartment, Central",1574678,Tiago,Lisboa,Misericrdia,38.71279,-9.14503,Entire home/apt,82,3,576,2025-09-06,3.52,1,338,43,61340/AL
+307666,Confortable & contemporary - Expo,1582924,Paulo Jorge,Lisboa,Parque das Naes,38.7787,-9.09634,Entire home/apt,115,3,18,2024-08-17,0.12,1,223,0,722/AL
+307683,"Alfama,Lisbon--Window of the World",727771,Susana,Lisboa,Santa Maria Maior,38.71143,-9.12778,Entire home/apt,80,6,489,2025-09-16,2.95,6,169,35,84334/AL
+311040,até 4 p Alfama - Sé de Lisboa I,1599678,Patrícia,Lisboa,Santa Maria Maior,38.71235,-9.1275,Entire home/apt,155,7,66,2025-09-21,0.64,2,37,16,AL 1587
+311047,Central - Alfama - Sé de Lisboa II,1599678,Patrícia,Lisboa,Santa Maria Maior,38.71252,-9.12911,Entire home/apt,125,3,131,2025-09-18,1.06,2,319,24,AL 1627
+322284,LISBON HISTORICAL CITY CENTER APART,1650507,Jp,Lisboa,Santa Maria Maior,38.70989,-9.13637,Entire home/apt,165,3,510,2025-09-05,3.11,1,61,63,46752/AL
+324364,Da Silva Surfcamp Areia Branca,1659960,Daniel,Lourinh,Lourinh e Atalaia,39.27423,-9.31898,Entire home/apt,731,3,6,2018-08-24,0.04,45,351,0,8651/AL
+327945,Downtown Lisbon - Sunny and central,1675942,Patrícia,Lisboa,Santa Maria Maior,38.70943,-9.13722,Entire home/apt,79,2,678,2025-09-03,4.12,2,36,66,85271/AL
+335344,Bairro Alto Vintage Apartment ! (90 m2),1707481,Patrícia,Lisboa,Misericrdia,38.71386,-9.14483,Entire home/apt,120,3,349,2025-09-07,2.18,1,308,51,30159/AL
+344035,Quiet flat in middle Bairro Alto,1730158,Aida,Lisboa,Misericrdia,38.71112,-9.14799,Entire home/apt,114,3,163,2025-09-23,1.39,1,73,34,52334/AL
+348764,1 BR apartment in central Lisbon,1767259,Ricardo,Lisboa,Misericrdia,38.71246,-9.15262,Entire home/apt,90,3,353,2025-09-09,2.15,1,27,31,39408/AL
+349459,S. Lourenço Street / Lisbon Center,1770472,André,Lisboa,Santa Maria Maior,38.71418,-9.13572,Entire home/apt,112,4,157,2025-09-15,0.96,1,331,13,19/AL
+349971,BERNARDIM BEIGE IN CENTRAL LISBON,1466881,Victor,Lisboa,Santo Antnio,38.72659,-9.14522,Entire home/apt,200,3,5,2017-11-01,0.04,7,0,0,AL15252
+349974,BERNARDIM BLUE  IN CENTRAL LISBON,1466881,Victor,Lisboa,Santo Antnio,38.72488,-9.14511,Entire home/apt,179,3,12,2024-01-01,0.08,7,347,0,AL15257
+349975,BERNARDIM WHITE  IN LISBON,1466881,Victor,Lisboa,Santo Antnio,38.72541,-9.14519,Entire home/apt,131,3,13,2025-02-07,0.15,7,335,1,AL15252
+351289,Casa de Pedra - CASAS DA MARIA,1779418,Teresa,Lourinh,Reguengo Grande,39.28958,-9.21641,Entire home/apt,80,5,91,2025-08-30,0.61,1,365,4,64585AL
+354431,Casa da Saudade - Praça das Flores,1794425,Clara Regina,Lisboa,Misericrdia,38.71446,-9.15179,Entire home/apt,165,6,218,2025-08-24,1.33,2,136,14,32096/AL
+362009,VISIT LISBON,1829625,Ivone,Oeiras,Barcarena,38.73478,-9.28131,Private room,,30,0,,,1,0,0,
+362562,Romantic 2 Bedrooms Apartment @ Campolide,405842,Augusto,Lisboa,Campolide,38.727,-9.16478,Entire home/apt,120,7,47,2025-05-14,0.31,7,341,3,
+369360,Huge 6Bedroom Apartments. Jardim do Príncipe Real.,1593947,Nuno,Lisboa,Santo Antnio,38.71665,-9.14627,Entire home/apt,354,5,182,2022-01-30,1.11,11,354,0,86359/AL
+379156,Apartment in Historic  Building,1039097,Try,Lisboa,Estrela,38.70498,-9.17156,Entire home/apt,82,3,30,2025-06-01,0.19,11,288,3,44076-AL
+393699,Huge 13 Bedroom Apartments in Príncipe Real,1593947,Nuno,Lisboa,Santo Antnio,38.71724,-9.14755,Entire home/apt,1080,5,148,2022-10-08,0.90,11,275,0,86359/AL
+393700,Lightful 3Bedroom Apartment in Príncipe Real.,1593947,Nuno,Lisboa,Santo Antnio,38.71693,-9.148,Entire home/apt,135,4,54,2025-09-10,0.33,11,355,5,86359/AL
+395874,Sunny apartment with a river view,1165468,Nuno,Lisboa,Misericrdia,38.70691,-9.14846,Entire home/apt,90,3,255,2025-07-24,1.57,1,293,21,88259/AL
+396204,Fantastic Sea View in Ericeira,1731572,Luis Pedro,Mafra,Ericeira,38.98615,-9.41622,Entire home/apt,135,75,63,2020-10-15,0.43,1,293,0,
+403760,Alfama 1 | Terrace Lisboa Vida Boa,1654712,Susanna,Lisboa,So Vicente,38.71337,-9.12548,Entire home/apt,112,3,215,2025-09-09,1.32,3,254,14,4498/AL
+405876,Cascais Central Charming Duplex,2023076,Pedro,Cascais,Cascais e Estoril,38.69641,-9.42494,Entire home/apt,140,3,270,2025-09-15,1.71,3,228,37,
+407623,Watch from your bed the river Tejo,2030219,Marta,Lisboa,So Vicente,38.71732,-9.13098,Entire home/apt,90,3,47,2023-08-17,0.29,1,356,0,
+416929,A room at the República das bananas,2073678,Augusto,Lisboa,Arroios,38.7338,-9.133,Private room,40,1,814,2025-09-10,5.09,2,317,80,62988/AL
+417448,Cute & Cozy Boho Gem Avenida Lisbon,2075804,Josie Georgia,Lisboa,Santo Antnio,38.71956,-9.14255,Entire home/apt,104,3,216,2025-09-08,1.33,1,128,31,56942/AL.
+418945,Nice view over Tagus River @ Lisboa,2083563,Manuel,Lisboa,Belm,38.71156,-9.21046,Private room,1421,1,2,2016-07-10,0.01,3,365,0,
+424664,Lavanda House Air Cond & Fireplace & Garden,815805,Catarina,Cadaval,Cadaval e Pro Moniz,39.23805,-9.12181,Entire home/apt,108,3,152,2025-08-29,0.96,3,304,25,41833/AL
+427653,Loft - Downtown / Castle - historic,2125391,Nuno,Lisboa,Santa Maria Maior,38.71147,-9.13382,Entire home/apt,80,3,171,2025-07-12,1.07,1,322,9,7679/AL
+428784,Central Elegant Spacious Apartment in Baixa 107,914126,Martin,Lisboa,Santa Maria Maior,38.71296,-9.1363,Entire home/apt,244,1,160,2025-09-11,1.10,15,274,26,114240/AL
+428785,Central Artistic Apartment in Baixa 107,914126,Martin,Lisboa,Santa Maria Maior,38.7129,-9.13817,Entire home/apt,206,1,210,2025-08-24,1.40,15,307,14,114239/AL
+429865,Chalet with swimming pool in Sintra,2136909,Pedro,Sintra,Colares,38.805931091308594,-9.472200393676758,Entire home/apt,135,1,274,2025-08-03,1.72,3,304,4,17354/AL
+438108,Luxury apartment in Monte Estoril,2176038,Susana,Cascais,Cascais e Estoril,38.7096,-9.4084,Entire home/apt,255,1,1,2024-07-09,0.07,2,317,0,
+438431,Guest House Graça Castle. By Alfama,2101702,João,Lisboa,So Vicente,38.71359,-9.12974,Entire home/apt,110,4,566,2025-09-09,3.51,13,241,47,9480/AL
+444996,Charming room for Lisbon lovers,2211068,Rui,Lisboa,Misericrdia,38.71441,-9.14908,Private room,100,3,400,2025-09-14,2.59,1,244,24,18541/AL
+447832,Your home in Bairro Alto,2223892,Teresa + Andy,Lisboa,Misericrdia,38.7116263,-9.1461882,Entire home/apt,119,4,889,2025-09-18,5.46,1,294,68,21830/AL
+451351,"Lv Premier Baixa CN1- AC, elevator, central, view",181902,Jose Luz,Lisboa,Santa Maria Maior,38.70984,-9.13632,Entire home/apt,401,1,225,2025-09-07,1.46,19,290,28,8958/AL
+454267,"Sao Vicente I, Eco-flat with best view in Lisbon",2229758,Ulrik,Lisboa,So Vicente,38.7143,-9.13059,Entire home/apt,73,2,386,2025-09-09,2.55,4,133,40,28089/AL
+454328,"Alfama I, eco-penthouse with view & french balcony",2229758,Ulrik,Lisboa,Santa Maria Maior,38.71189,-9.12867,Entire home/apt,76,2,426,2025-06-11,2.66,4,149,15,28201/AL
+464021,"A Casa e o Mundo, peaceful to stay",2199291,Rosário,Cascais,Cascais e Estoril,38.69601,-9.42239,Private room,60,2,152,2025-07-17,0.94,2,236,30,9996001810163
+473519,"Quarto charme Algés, entre a praia e a cidade.",940404,Alice,Oeiras,"Algs, Linda-a-Velha e Cruz Quebrada-Dafundo",38.7056,-9.23021,Private room,45,2,39,2025-04-17,0.41,2,349,3,496571
+474818,"CASTELO, ALFAMA - CASA MENINO DEUS    ( 53816/AL )",2353669,Jorge,Lisboa,Santa Maria Maior,38.71284,-9.13085,Entire home/apt,89,1,743,2025-09-21,4.82,1,203,81,53816/AL
+478989,GreatStay Fanqueiros 5 Room 210 (Private Bathroom),862470,Great Stay,Lisboa,Santa Maria Maior,38.71135,-9.13616,Private room,125,1,137,2023-12-05,0.85,16,29,0,35089/AL
+479093,"Excellent family home, come visit!",2372961,Ekk,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.76656,-9.36203,Private room,,1,0,,,1,0,0,
+487394,Bright & cozy apartment in Alfama,2412046,Pedro,Lisboa,Santa Maria Maior,38.71259,-9.12912,Entire home/apt,65,5,421,2025-08-14,2.61,1,93,25,24017/AL
+487633,Charming Apartment Mouraria Castelo,2412924,Michela,Lisboa,Santa Maria Maior,38.71376,-9.1364,Entire home/apt,106,3,562,2025-09-19,3.50,1,141,42,1368/AL
+488241,TRV2- Quiet and Warm Historic Alfama with A/C,2396258,Paula & Eduardo,Lisboa,Santa Maria Maior,38.71252,-9.1245,Entire home/apt,183,1,128,2025-09-14,0.90,11,334,19,2819/AL
+488694,TRV3 - glamour in Lisbon's historic center,2396258,Paula & Eduardo,Lisboa,Santa Maria Maior,38.71275,-9.12475,Entire home/apt,250,1,132,2025-07-24,0.82,11,296,13,10212/AL
+489178,"Alfama Lisbon-""Windows to the Sun""",727771,Susana,Lisboa,Santa Maria Maior,38.71214,-9.12936,Entire home/apt,90,6,460,2025-08-31,2.85,6,202,29,40032/AL.
+493274,The Flat with The View,2437170,Bruno,Lisboa,So Vicente,38.72068,-9.13157,Entire home/apt,185,2,862,2025-09-18,5.40,3,272,84,7617/AL
+493438,CENTRAL 2 BED APT - Very cozy and typical!,2437658,Cristina,Lisboa,Penha de Frana,38.73067,-9.13103,Entire home/apt,66,3,38,2020-02-29,0.33,1,263,0,
+495237,Renovated! Amazing Terraces in Alfama,2446180,Chiho & Nuno,Lisboa,So Vicente,38.7144,-9.12395,Entire home/apt,231,4,454,2025-09-18,2.82,12,217,52,53906/AL
+496725,Among the gorse and the breeze,2453228,Claire,Sintra,So Joo das Lampas e Terrugem,38.84932,-9.45326,Entire home/apt,45,5,183,2025-07-28,1.39,1,229,17,10254/AL
+500107,"Santa Catarina, Lisbon Details",780618,Alexandre And Carolina,Lisboa,Misericrdia,38.71133,-9.14796,Entire home/apt,167,4,612,2025-09-12,3.79,5,234,47,24149/AL
+502180,Bairro Alto apartment,218778,José,Lisboa,Misericrdia,38.71304,-9.14684,Entire home/apt,95,5,40,2024-09-19,0.25,9,323,0,
+505372,"Nice room, nice family, nice view",2491484,Armando,Lisboa,Alvalade,38.75377,-9.14852,Private room,,1,5,2016-08-10,0.03,1,0,0,
+505847,Central Duplex Apartment with Rooftop in Baixa 107,914126,Martin,Lisboa,Santa Maria Maior,38.71091,-9.13784,Entire home/apt,224,1,165,2025-08-19,1.08,15,290,12,29852/AL
+506047,BAIRRO ALTO Ap (Free Pocket Wi-Fi),2494477,Paulo,Lisboa,Misericrdia,38.71286453378754,-9.14623217416979,Entire home/apt,80,2,301,2025-09-20,1.86,3,257,25,18534/AL
+515794,Look this very nice double room,879007,José Carlos,Torres Vedras,Ramalhal,39.13224,-9.23682,Private room,,1,0,,,1,0,0,
+526914,Tranquilidade em Lisboa / Lisbon Tranquility,2589476,Rui,Lisboa,Ajuda,38.70846,-9.19649,Private room,70,1,441,2025-09-07,3.01,1,343,42,
+528641,Lisbon Tejo Apartment Best Location and River View,2414871,Carla,Lisboa,Misericrdia,38.7074,-9.14209,Entire home/apt,308,3,412,2025-09-20,2.58,1,231,20,83492/AL
+528892,Casa do Jardim - a lovely corner!!!,763034,Eduardo,Mafra,Igreja Nova e Cheleiros,38.89015,-9.31153,Entire home/apt,64,2,56,2025-08-31,0.37,4,193,10,65979/AL
+535226,ALMIRANTE77 now with double glazing,2372087,Albertino,Lisboa,Arroios,38.72735,-9.13494,Entire home/apt,279,3,69,2025-07-07,0.43,58,259,7,
+537107,Central Inviting Spacious Apartment in Baixa 107,914126,Martin,Lisboa,Santa Maria Maior,38.71127,-9.13762,Entire home/apt,260,1,233,2025-08-21,1.46,15,261,37,4538/AL
+538364,Castelo Patio Apartment 6-8 persons,2644593,Thi Hien,Lisboa,Santa Maria Maior,38.7144889831543,-9.134299278259277,Entire home/apt,276,3,169,2025-09-16,1.11,1,301,37,19710/2015
+538667,Studio Santa Catarina (68m2),2643430,Ana,Lisboa,Misericrdia,38.71052,-9.14874,Entire home/apt,,15,14,2022-08-27,0.10,1,0,0,
+543049,B1 Luminous & Spacious Gem | Central Location BICA,1029524,Seven Hills Apartments,Lisboa,Misericrdia,38.71033,-9.14651,Entire home/apt,146,1,441,2025-09-11,2.79,21,326,38,450/AL
+543783,Tram 28: Perfect View over Alfama!,901710,"André, Ricardo & Luís",Lisboa,Santa Maria Maior,38.71046,-9.13134,Entire home/apt,189,2,608,2025-08-23,3.82,3,355,40,
+544784,Clara's cosy corner,2678906,Clara,Lisboa,Santa Maria Maior,38.71656,-9.13428,Entire home/apt,95,3,99,2025-09-15,0.78,1,150,16,47121/AL
+547502,Spacious with amazing seafront view @ ocean side,2691427,Anabela,Cascais,Cascais e Estoril,38.69392,-9.37232,Entire home/apt,,4,111,2025-08-21,0.75,1,5,2,51174
+553492,Have a nice stay!,2720064,Manuela,Torres Vedras,"S.Pedro e Santiago, S.Maria e S.Miguel, e Mataces",39.1019,-9.28356,Entire home/apt,60,3,43,2025-08-23,0.39,1,358,4,33451/AL
+557764,Lovely & Cozy with Amazing View & Central Location,2742343,André,Lisboa,Arroios,38.7162,-9.13928,Entire home/apt,106,3,329,2025-09-19,2.07,2,269,61,5807/AL
+564050,Apartment in historical Alfama,2773320,Pedro,Lisboa,Santa Maria Maior,38.71315,-9.12436,Entire home/apt,93,2,475,2025-08-11,2.99,1,278,21,5633/AL
+568655,Charming Apartment 2bed with patio in Alfama,5691663,Alexandra Pedro And Team,Lisboa,Santa Maria Maior,38.71255,-9.12677,Entire home/apt,146,2,335,2025-09-14,2.11,114,325,48,1411/AL
+571283,Cascais Guincho - 4+1 Guests - 80m2 w/ balcony,2811099,André,Cascais,Cascais e Estoril,38.70650100708008,-9.445342063903809,Entire home/apt,85,2,16,2025-09-14,0.10,1,337,9,
+573313,Casa de Malvar apto local agradavel,2820083,Sylvia,Lisboa,Carnide,38.75956,-9.19062,Entire home/apt,,3,24,2022-09-01,0.15,2,0,0,3384AL
+579469,Gulbenkian Apartment,2381723,Renata,Lisboa,Avenidas Novas,38.73708,-9.14621,Entire home/apt,73,2,273,2025-05-01,1.82,1,218,9,24086/AL
+579988,Yellow House-Relax for big families,2127831,Paulo,Sintra,Colares,38.80871,-9.45194,Entire home/apt,300,2,184,2025-08-30,1.32,1,278,21,8418/AL
+585175,BAIRRO ALTO Std (Free Pocket Wi-Fi),2494477,Paulo,Lisboa,Misericrdia,38.71265820933468,-9.146186265840324,Entire home/apt,89,2,276,2025-09-20,1.74,3,253,23,18532/AL
+585285,ChezChaouen~Lovely well located Ap. Bairro Alto,2884698,Patrícia,Lisboa,Misericrdia,38.71322,-9.1471,Entire home/apt,89,60,145,2025-07-04,0.99,1,77,3,
+594877,Apartment with private garden and wifi in Lisbon.,2939406,Inês,Lisboa,Santo Antnio,38.72344,-9.14339,Entire home/apt,100,5,209,2025-09-18,1.92,1,245,43,13521/AL
+596705,Very Central in Alfama - Lisbon from the Past,727771,Susana,Lisboa,Santa Maria Maior,38.71212,-9.12934,Entire home/apt,84,6,562,2025-09-09,3.52,6,195,33,36954/AL
+597541,GreatStay Fanqueiros 2 Room 110,862470,Great Stay,Lisboa,Santa Maria Maior,38.71038,-9.13534,Private room,117,1,40,2025-08-28,0.25,16,44,6,35092/AL
+600565,Apartamento aconchegante no bairro alto,2971040,Estela,Lisboa,Misericrdia,38.7127571105957,-9.144913673400879,Entire home/apt,182,2,161,2025-09-05,1.01,13,324,3,3131/AL
+601241,Old Cascais Central Charming Attic,2023076,Pedro,Cascais,Cascais e Estoril,38.69962,-9.42424,Entire home/apt,102,3,167,2025-09-13,1.11,3,172,20,
+602156,Apartament Miradouro Portas do Sol,2979246,Maria,Lisboa,Santa Maria Maior,38.71369,-9.1311,Entire home/apt,,3,12,2025-01-02,0.32,1,0,7,
+603477,T1 in the center of Lisbon Homely,2987411,Vera,Lisboa,Areeiro,38.73866,-9.13047,Private room,,30,0,,,1,0,0,
+604554,Casa Nino III - Miradouro do Adamastor,3812367,Nino,Lisboa,Misericrdia,38.70952,-9.15025,Entire home/apt,57,4,473,2024-07-15,2.96,2,21,0,88042/AL
+605995,Wonderful apartment 20 min. from Lisbon,2602745,Barbara & Fernando,Amadora,Mina de gua,38.76198,-9.23031,Entire home/apt,60,5,12,2023-09-27,0.08,1,0,0,
+607083,Principe Real Garden Apartment,7547027,Maria,Lisboa,Misericrdia,38.71456,-9.14727,Entire home/apt,92,2,173,2025-08-31,1.09,4,330,15,25927/AL
+607621,Principe Real duplex Apartment,7547027,Maria,Lisboa,Misericrdia,38.71509,-9.14644,Entire home/apt,300,3,92,2025-08-03,0.58,4,331,6,25926
+608322,Cozy Apartment with Private Terrace - Bairro Alto,3015120,João,Lisboa,Misericrdia,38.71104,-9.14523,Entire home/apt,124,4,257,2025-09-15,1.61,1,285,18,18393/AL
+610771,Casa Nino II  - Miradouro do Adamastor,3812367,Nino,Lisboa,Misericrdia,38.70953,-9.15028,Entire home/apt,57,4,474,2024-07-15,2.99,2,20,0,89759/AL
+612831,House of Maps : Downtown Lisbon,3033288,Pedro,Lisboa,Santa Maria Maior,38.71386,-9.13664,Entire home/apt,130,2,491,2025-08-24,3.07,2,328,35,81782/AL
+619755,Cascais: modern apartment,3071136,Daniel,Cascais,Cascais e Estoril,38.70047,-9.43292,Entire home/apt,90,5,92,2025-08-15,0.58,1,358,10,55952/AL
+625871,Large  studio in best neighbourhood,1416183,Fadoflats,Lisboa,Santa Maria Maior,38.71294,-9.14233,Entire home/apt,118,3,201,2025-08-31,1.26,9,123,35,15662/AL
+629209,Charming  flat with killer views,3125722,Sabine,Lisboa,Misericrdia,38.71101,-9.15092,Entire home/apt,171,2,212,2024-08-24,1.43,1,0,0,88065/AL
+630794,Spacious Flat with a view over Tagus  river,492321,Monica,Lisboa,Penha de Frana,38.7271,-9.11631,Entire home/apt,272,5,20,2016-01-02,0.13,1,83,0,
+632865,Lapa Studio with Private Patio,387186,Nuno,Lisboa,Estrela,38.70926,-9.16124,Entire home/apt,127,3,457,2025-09-09,2.87,4,47,40,21716/AL
+634959,IN CASCAIS near the centre holidays,3163158,Ana,Cascais,Cascais e Estoril,38.70796,-9.42341,Private room,,3,0,,,1,0,0,
+635040,Casa do Jasmim - Vila de Sintra,3163622,Beatriz,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.80051,-9.39353,Entire home/apt,91,3,97,2024-04-04,0.61,1,274,0,11878/AL
+640801,Charming apartment in Bairro Alto,3200138,Maria,Lisboa,Misericrdia,38.71246,-9.14655,Entire home/apt,,8,250,2023-10-26,1.57,1,0,0,7271/AL
+643914,WONDERFULL APT PACO DE ARCOS BEACH,2372087,Albertino,Oeiras,"Oeiras e S.Julio da Barra, Pao de Arcos e Caxias",38.69555,-9.29309,Entire home/apt,153,3,55,2025-09-15,0.41,58,258,7,
+643954,Bela Vista à Graça + Parking,3221454,Ana Isabel,Lisboa,So Vicente,38.71927,-9.13033,Entire home/apt,319,1,1,2014-05-26,0.01,1,364,0,64383
+645500,Belém Large Two Bedroom Apartment with Living Room,2358059,Rita,Lisboa,Ajuda,38.70254,-9.1999,Entire home/apt,80,4,57,2025-08-27,0.38,1,239,18,
+646351,Comfort and modernity in old town,428380,Ricardo,Lisboa,Arroios,38.72606,-9.1309,Private room,250,3,19,2016-05-21,0.12,1,0,0,
+646461,CARCAVELOS BEACH,2372087,Albertino,Cascais,Carcavelos e Parede,38.68133,-9.33027,Entire home/apt,166,3,99,2025-08-30,0.74,58,195,8,
+653686,Madressilva House: garden and Tagus,4622172,Tiago,Lisboa,So Vicente,38.71507,-9.13115,Entire home/apt,96,5,106,2025-09-23,0.67,2,131,24,
+654182,Bohemian two bedroom apartment with garden patio,3290701,Sam,Lisboa,Ajuda,38.70464,-9.19741,Entire home/apt,65,14,46,2025-08-18,0.29,1,131,6,68626/AL
+656771,Charming Apt  @ Bairro Alto/Chiado,3308607,Daniela,Lisboa,Misericrdia,38.71188,-9.14874,Entire home/apt,114,2,377,2025-08-14,2.37,1,298,28,50248/AL
+658135,"2 bedroom fully renovated, sleeps 6",3317908,Monica,Mafra,Santo Isidoro,38.99253,-9.39914,Entire home/apt,101,7,5,2019-08-14,0.04,1,358,0,
+663710,"Center!Comfy room, house with view!",515924,Joel,Lisboa,Santo Antnio,38.72148,-9.14355,Private room,39,5,25,2023-10-14,0.17,11,174,0,
+669690,Sweet Alfama,3391088,Ana Cristina,Lisboa,So Vicente,38.713829040527344,-9.129521369934082,Entire home/apt,91,2,349,2025-08-31,3.02,1,354,36,57303/AL
+679226,T2- Grace Lisbon Historic area,3457018,Nuno,Lisboa,Arroios,38.72109,-9.1344,Entire home/apt,83,3,269,2025-09-02,1.88,1,300,33,
+681723,"Great View Alfama Private Roof Garden, Loft Studio",3471692,Anna + Ricardo,Lisboa,Santa Maria Maior,38.71241,-9.12574,Entire home/apt,100,3,433,2025-09-16,2.74,2,236,29,50327/AL
+688279,LV Premier P.Real PI1- Central/River Views/Terrace,181902,Jose Luz,Lisboa,Misericrdia,38.71614,-9.15307,Entire home/apt,328,1,204,2025-09-15,1.30,19,299,17,46272/AL
+688942,Flat in Estoril  with outside space,3522341,Eliane Juster,Cascais,Cascais e Estoril,38.70813,-9.38133,Entire home/apt,,3,0,,,1,0,0,
+693886,Duplex Penthouse in Central Lisbon,3549065,Filipe,Lisboa,Penha de Frana,38.72409,-9.13139,Entire home/apt,351,3,261,2024-11-11,1.72,1,221,3,6685/AL
+696683,Lisbon Center Apartment with Terrace,3567716,João,Lisboa,Misericrdia,38.71183,-9.15138,Entire home/apt,109,2,202,2025-09-13,2.04,1,300,40,358744
+701131,Charm&Cosy-Lisbon Apartment WIFI& Ar Condicionado,2958677,José & Maria,Lisboa,Misericrdia,38.71206,-9.15124,Entire home/apt,104,3,307,2025-08-15,1.98,1,353,18,1887 AL
+704203,Cozy apartment in Lisbon's center!,2445147,Miguel,Lisboa,Misericrdia,38.71095,-9.14837,Entire home/apt,140,2,124,2024-01-28,0.81,2,337,0,3356/AL
+704462,"Prime location, private room, kitchenette and wc",332898,Sabina,Lisboa,Santa Maria Maior,38.70907,-9.13507,Private room,99,3,414,2025-08-18,2.72,8,317,39,
+706077,Flat in the heart of Lisbon - Baixa,3628019,Filipa,Lisboa,Santa Maria Maior,38.71326,-9.13509,Entire home/apt,147,4,295,2025-07-28,1.87,1,336,24,12526/AL
+707577,3- Cozy  Double Bed -  Metro:Arroios & Alameda.,2958491,Jarbas,Lisboa,Arroios,38.73319,-9.13452,Private room,27,1,117,2025-08-31,0.77,5,234,14,29078/AL
+712034,FONTE DO CABO APARTMENT,3664224,Ana,Mafra,Ericeira,38.96218,-9.4144,Entire home/apt,,3,26,2018-08-03,0.18,1,0,0,
+713782,Vintage Bairro Alto Lisbon Apartment,3674919,Simoes,Lisboa,Misericrdia,38.71250366623338,-9.14491407350066,Entire home/apt,362,3,55,2024-10-25,0.40,4,326,1,13917/AL
+715030,Charming apartment Principe Real - 1 bedroom,6191581,Jorge,Lisboa,Santo Antnio,38.7178,-9.15326,Entire home/apt,86,3,292,2025-09-07,1.97,1,240,23,30460/AL
+715217,House Santo Antoninho,3684048,Pedro,Lisboa,Misericrdia,38.70782,-9.14607,Entire home/apt,72,2,472,2025-09-15,3.05,1,166,81,49871/AL
+718511,ANGOLA,2372087,Albertino,Lisboa,Arroios,38.72621,-9.13421,Entire home/apt,336,3,109,2025-09-15,0.72,58,312,15,
+720167,TILES APARTMENT - BY MAYORAL,3716977,Alexandre,Lisboa,Santa Maria Maior,38.71089,-9.13044,Entire home/apt,122,2,720,2025-09-05,4.62,10,309,68,1713/AL
+720544,Cozy Apartment in Lisbon's Green Street,3719372,Helena & Pedro,Lisboa,Misericrdia,38.70933,-9.15136,Entire home/apt,120,3,436,2025-09-06,2.77,2,334,33,40609/AL
+724835,Top Location Beautiful Apartment!,2730513,Diana,Lisboa,Santo Antnio,38.72792434692383,-9.147682189941406,Entire home/apt,98,4,508,2025-09-04,3.23,3,308,47,
+725982,Campo Pequeno - friends & children!,3755705,Luís Tiago,Lisboa,Areeiro,38.74346,-9.14105,Entire home/apt,115,3,64,2025-08-07,0.41,2,279,7,14472/AL
+730465,Cozy & Central Apt Olhar da Moura,3798663,Maria / Pedro,Lisboa,Santa Maria Maior,38.71329,-9.13509,Entire home/apt,50,29,257,2021-10-02,1.70,1,87,0,
+730749,OCEAN VIEWS -  ESTORIL BEACH HOUSE,2681923,Carlos,Cascais,Cascais e Estoril,38.70361,-9.39368,Entire home/apt,132,4,378,2025-09-06,2.51,2,201,38,
+737280,Room in Lisbon Center,3849818,Linda,Lisboa,Misericrdia,38.710639535565875,-9.148086054347328,Private room,29,5,10,2025-07-27,0.06,5,29,9,
+739135,Bright and spacious apartment in th,3865188,Mario,Lisboa,Santa Maria Maior,38.71267,-9.13556,Entire home/apt,120,3,254,2025-09-07,1.74,2,295,42,
+739227,Apartment T1 Bairro Alto - Baixa - Chiado,3865513,Álvaro,Lisboa,Misericrdia,38.71048,-9.14336,Entire home/apt,190,3,179,2025-09-21,1.22,1,23,61,33128/AL
+741243,Apartment in Carcavelos Near Beach,3878913,Paulo,Cascais,Carcavelos e Parede,38.68475,-9.34379,Entire home/apt,220,5,124,2025-09-12,0.82,1,127,14,28140/AL
+741631,Inglesinhos loft - modest apartament,2372087,Albertino,Lisboa,Misericrdia,38.71285,-9.14526,Entire home/apt,191,3,87,2025-09-10,0.59,58,358,13,
+742502,Central Colorful & Sunny Apartment in Baixa 107,914126,Martin,Lisboa,Santa Maria Maior,38.71326,-9.13773,Entire home/apt,342,1,360,2025-08-30,2.33,15,275,34,29971/AL
+743292,Riba Coxos Lovely Surf Beach House,3893045,Alexandra,Mafra,Santo Isidoro,39.01075,-9.41653,Entire home/apt,200,6,101,2025-08-19,0.67,2,353,6,18661/AL
+744454,Beautiful Stone House Suite,763034,Eduardo,Mafra,Igreja Nova e Cheleiros,38.89021,-9.31018,Entire home/apt,54,2,11,2025-08-17,0.10,4,64,4,65979/AL
+748394,1- Cozy  Double Bed -  Metro:Arroios & Alameda.,2958491,Jarbas,Lisboa,Arroios,38.73204,-9.13374,Private room,23,1,103,2025-09-19,0.68,5,329,18,29078/AL
+748488,Quarto Individual para Senhora,2687142,Isabel,Cascais,Cascais e Estoril,38.70748,-9.39285,Private room,40,15,0,,,2,38,0,
+751725,"Lapa Terrace, Luxury Apartment",4235131,Jorge,Lisboa,Estrela,38.70945,-9.15873,Entire home/apt,341,2,219,2021-05-24,1.48,2,53,0,28348/AL
+753685,Lisbon at your feet - River View!,3964565,Flowermind,Lisboa,Santa Maria Maior,38.70969,-9.14167,Entire home/apt,105,2,641,2025-09-09,4.16,2,42,53,
+754658,Your private garden in Lisboa! (Castelo/Alfama),3964565,Flowermind,Lisboa,Santa Maria Maior,38.71227,-9.13208,Entire home/apt,83,2,355,2025-09-06,2.29,2,68,43,
+756329,Santa Catarina * stylish with yard *,2496172,Ana,Lisboa,Misericrdia,38.71063,-9.15173,Entire home/apt,,4,386,2020-07-29,2.49,1,0,0,20625/AL
+757865,T3 & single room for renting Lisbon,3991816,Inês,Lisboa,Alvalade,38.74996,-9.13358,Entire home/apt,213,7,9,2022-09-04,0.07,1,327,0,55201
+760499,Baixa Sunny apartment with a View!,822877,Joao,Lisboa,Santa Maria Maior,38.71274,-9.13625,Entire home/apt,136,4,496,2025-09-09,3.19,1,110,34,47358/AL
+762993,Apartment Central Lisbon - Av. Roma,4022596,Ana,Lisboa,Alvalade,38.74552,-9.14223,Entire home/apt,140,7,52,2025-04-01,0.35,1,319,2,55959/AL
+763199,Pleasant and much SYMPATHY,4023643,Isabel,Lisboa,Olivais,38.76793,-9.12509,Private room,17,1,848,2025-08-05,5.66,2,0,25,
+764915,Stylish duplex located in the festive district,4032515,Isabelle,Lisboa,Misericrdia,38.71192,-9.14714,Entire home/apt,78,3,623,2025-09-20,4.02,2,229,36,11608/AL
+766765,Chiado Loft 8 Terrace Lisbon Loft,4043364,Pedro,Lisboa,Misericrdia,38.71146,-9.1469,Entire home/apt,173,2,742,2025-09-16,4.75,24,280,75,
+776285,2 bedroom apartment in Lisbon with garden view,4094259,Lisbon,Lisboa,So Vicente,38.71448,-9.12453,Entire home/apt,186,2,21,2025-05-27,0.15,7,305,2,21405/AL
+783713,T2 Duplex central for up to 4p,4132554,Alexandra,Lisboa,Santo Antnio,38.72128,-9.14353,Entire home/apt,94,3,193,2025-09-06,1.31,2,106,25,AL 5998
+785650,Condessa Doll's House by Lisbon Heart,4141894,Maria E João,Lisboa,Santa Maria Maior,38.71274,-9.14142,Entire home/apt,187,2,487,2025-09-02,3.14,5,346,22,3539/AL
+785822,Loft in Heritage Building with City View Terrace,4043364,Pedro,Lisboa,Misericrdia,38.71027,-9.14686,Entire home/apt,179,2,762,2025-09-17,4.89,24,331,64,3323/AL
+786813,Charming Apartment in Alfama Area,3634413,Birds,Lisboa,Santa Maria Maior,38.71022,-9.13193,Entire home/apt,144,2,240,2025-08-27,1.58,13,344,5,7981/AL
+787004,Stunning Apartment in Alfama Area,3634413,Birds,Lisboa,Santa Maria Maior,38.70981,-9.13384,Entire home/apt,299,2,366,2025-08-16,2.43,13,299,24,7978/AL
+787414,PRINCIPE REAL - HEART OF LISBON,4150684,Pedro,Lisboa,Santo Antnio,38.71699,-9.14733,Entire home/apt,170,4,170,2025-09-16,1.15,1,16,24,AL 1305
+789789,Chiado Loft 3 Fantastic New Place,4043364,Pedro,Lisboa,Misericrdia,38.71121,-9.14693,Entire home/apt,151,2,800,2025-09-18,5.13,24,320,61,
+790907,Chiado Loft 2 Fantastic Last Floor,4043364,Pedro,Lisboa,Misericrdia,38.70898,-9.14708,Entire home/apt,130,2,768,2025-09-22,4.94,24,322,54,
+791190,"Chiado ""Loft"" 4 Fantastic Place",4043364,Pedro,Lisboa,Misericrdia,38.70914,-9.1458,Entire home/apt,164,2,390,2025-09-18,2.52,24,145,31,
+792158,CASA DA VILA 2,4173201,Burghard,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79675,-9.39181,Entire home/apt,89,2,271,2025-09-06,1.99,5,364,11,
+792168,Charming Apartment near Basilica Estrela,4190120,Helena,Lisboa,Estrela,38.714973,-9.162873,Entire home/apt,129,2,51,2025-08-28,0.33,1,332,3,
+795692,Apartamento no coração de Alfama,288645011,Carla Sofia,Lisboa,Santa Maria Maior,38.71151,-9.1299,Entire home/apt,82,2,299,2025-09-07,2.00,11,332,50,60143/AL
+796929,Magnificent Lisbon View Design,2437170,Bruno,Lisboa,So Vicente,38.71991,-9.13289,Entire home/apt,193,2,415,2025-10-05,3.28,3,97,81,38505/AL
+797650,Welcome to Lisbon : Art for you,4200619,Vera,Lisboa,Areeiro,38.73928,-9.13471,Entire home/apt,94,2,239,2025-09-16,1.58,4,202,71,62811/AL
+801587,"Ericeira apartment, frontal seaview",1655665,Goncalo,Mafra,Carvoeira,38.95202,-9.41257,Entire home/apt,199,5,22,2023-02-18,0.15,1,364,0,3254/AL
+804869,Romantic flat in Alfama (Lisbon),4236958,Irina,Lisboa,Santa Maria Maior,38.71147,-9.12931,Entire home/apt,85,4,440,2025-09-15,2.84,1,323,50,69499/AL
+804957,Lisbon Sant'Ana Restelo 1br terrace,3455628,Pedro And Claudia,Lisboa,Arroios,38.71648,-9.13857,Entire home/apt,94,2,570,2025-09-01,3.68,5,313,29,4610/AL
+805264,Beautiful and wide flat in Alfama (Lisbon),4239072,Irina,Lisboa,Santa Maria Maior,38.71022,-9.12776,Entire home/apt,112,4,289,2025-09-17,1.87,1,332,43,69498/AL
+808192,Apartamento Mouraria Guesthouse - Room 1,4252169,Rafael,Lisboa,Santa Maria Maior,38.716621,-9.133551,Private room,36,1,593,2025-09-01,3.82,4,314,60,923/AL
+819589,"Lv Premier Baixa FI- central, balcony, space, ac",181902,Jose Luz,Lisboa,Santa Maria Maior,38.71314,-9.13701,Entire home/apt,200,1,145,2025-09-01,0.94,19,318,10,8936/AL
+821922,Spacious Fully Equiped Apartment,1039097,Try,Lisboa,Estrela,38.70585,-9.16998,Entire home/apt,144,3,14,2025-03-29,0.10,11,313,1,44072-AL
+828063,STUDIO 1 Príncipe Real,4341539,The 3 Sisters Lisbon,Lisboa,Misericrdia,38.7141,-9.14637,Entire home/apt,101,4,85,2025-09-05,0.58,9,95,17,4104/AL
+828360,STUDIO 2 Príncipe Real,4341539,The 3 Sisters Lisbon,Lisboa,Misericrdia,38.71245,-9.1482,Entire home/apt,95,4,45,2025-06-06,0.32,9,96,8,4109/AL
+829448,MODERN CONDE BARAO - RIVER DUPLEX,33252155,Priscilia,Lisboa,Misericrdia,38.70859379713662,-9.15150336921215,Entire home/apt,182,3,89,2025-08-21,0.59,14,53,10,1699/AL
+834220,Spacious apartment - city center,4364368,Pedro,Lisboa,Santo Antnio,38.72252,-9.15217,Entire home/apt,,3,90,2021-09-21,0.60,1,0,0,102220/AL
+834653,Centrality and comf house in Lisbon,4365267,Milene,Lisboa,Misericrdia,38.70988,-9.14886,Entire home/apt,65,2,199,2025-07-07,1.30,1,221,14,
+834674,Two Bedrooms w/ Garden,4366168,Prédio Dos Poemas,Lisboa,Santa Maria Maior,38.71274,-9.12841,Entire home/apt,146,3,437,2025-09-06,2.82,2,327,40,
+838844,Studio in the Historic Center/Baixa,3478817,Zé,Lisboa,Santa Maria Maior,38.7152,-9.13492,Entire home/apt,89,3,470,2025-08-02,3.03,2,332,29,56756/AL
+842105,"Two Bedrooms Duplex with heating, Alfama",4366168,Prédio Dos Poemas,Lisboa,Santa Maria Maior,38.71266,-9.12852,Entire home/apt,124,3,496,2025-08-24,3.21,2,325,43,
+842337,"Atalaia, 164, 2",4344063,Luis,Lisboa,Misericrdia,38.71388,-9.14513,Entire home/apt,25,1,114,2022-05-16,1.05,2,312,0,29175/AL
+845724,Alfama: Enjoy Lisbon as a Local,213556525,Lisbon Hideouts,Lisboa,Santa Maria Maior,38.71148,-9.12883,Entire home/apt,77,3,314,2025-09-17,2.07,7,39,28,63717/AL
+850008,Lisbon Sant'Ana Alcantara 2br apart,3455628,Pedro And Claudia,Lisboa,Arroios,38.71648,-9.13857,Entire home/apt,102,2,449,2025-08-01,2.94,5,306,23,14246/AL
+851559,Apart. Santa Catarina 23-3,136230,David,Lisboa,Misericrdia,38.71009,-9.15004,Entire home/apt,88,2,229,2025-08-24,1.57,6,282,16,80198/AL
+852766,Casa do Azulejo | 2 BD Apt | 4 pax | Príncipe Real,264900,Cristina,Lisboa,Santo Antnio,38.71684,-9.15264,Entire home/apt,138,5,363,2025-09-16,2.40,1,234,24,210/AL
+859059,"Chiado Lisboa Loft of 250,0 m2",4496825,Margarida,Lisboa,Misericrdia,38.70995,-9.14523,Entire home/apt,,3,111,2021-05-24,0.80,1,0,0,9574/AL
+860424,Heart of Lisbon modern apartment,4506583,Gonzalo,Lisboa,Misericrdia,38.7114,-9.14432,Entire home/apt,102,4,238,2025-09-03,1.60,2,294,39,42655/AL
+865779,Former Olive Press Turned Country House with Pool,2329751,Barbara Nella,Sintra,So Joo das Lampas e Terrugem,38.86133,-9.35597,Entire home/apt,255,7,177,2025-09-08,1.17,1,272,14,13816/AL
+869312,Lisbon Windmill Apartment (green),4580196,Joao_and_Vera,Lisboa,Arroios,38.72113,-9.14075,Entire home/apt,95,3,398,2025-09-12,2.63,2,67,22,4742/AL
+870275,Marmel 3 - Central Location,5691663,Alexandra Pedro And Team,Lisboa,Arroios,38.71641,-9.13977,Entire home/apt,147,2,214,2025-09-14,1.62,114,339,32,4615/AL
+870384,House near the Atlantic Ocean,4204084,Rüdiger,Lourinh,So Bartolomeu dos Galegos e Moledo,39.28231,-9.24619,Entire home/apt,80,5,31,2025-07-23,0.21,1,254,7,
+873215,Underdog Surf House - Peralta Room,455096,Daniel (Underdog Surf House),Lourinh,Lourinh e Atalaia,39.26432,-9.33019,Private room,88,1,2,2015-08-11,0.01,7,365,0,
+880865,Castle View near Rossio + AC,4659742,António,Lisboa,Arroios,38.71645,-9.13823,Entire home/apt,99,2,371,2025-09-17,2.73,6,321,57,63668/AL
+888141,2 Bedroom Apt - Downtown Lisbon,10911362,Pedro,Lisboa,Santa Maria Maior,38.7091,-9.13599,Entire home/apt,209,2,194,2024-08-07,1.27,1,322,0,2677/AL
+890016,Charming Apartment  |  Historical Center,2511568,Diogo,Lisboa,Misericrdia,38.710369,-9.143807,Entire home/apt,173,2,394,2025-09-23,2.59,1,277,75,
+896173,NICE APARTMENT IN LISBON OURIQUE 2,4777554,Gile,Lisboa,Campo de Ourique,38.72012,-9.16876,Entire home/apt,65,3,87,2025-08-28,0.76,2,196,17,
+896591,"Charm, light and accessibility",4773942,Sandra,Lisboa,Santa Maria Maior,38.70758,-9.14022,Entire home/apt,168,14,257,2025-07-03,1.67,2,324,3,7286/AL
+898363,Typical & historical in the center,4794066,Miguel,Lisboa,Santa Maria Maior,38.71306,-9.13284,Entire home/apt,100,2,430,2023-01-14,2.81,1,145,0,
+903287,Upper Floor in a Duplex Apartment,4137980,Joana,Mafra,Ericeira,38.98713,-9.41596,Private room,32,3,178,2025-07-06,1.17,2,43,5,9757/AL
+906305,Carpediem Apt in typical street,4851054,Isabel,Lisboa,Misericrdia,38.70877,-9.15169,Entire home/apt,73,3,320,2025-09-14,2.21,4,206,29,31140/AL
+906831,🚋Lisbon Gloria Apartment Downtown ⭐Superhost⭐,4855165,Laura & Diogo,Lisboa,Santo Antnio,38.7163,-9.14314,Entire home/apt,138,3,173,2025-09-12,1.14,2,253,25,2628/AL
+907042,Central Studio - Chiado classy,33252155,Priscilia,Lisboa,Santa Maria Maior,38.71166,-9.13852,Entire home/apt,,4,629,2025-09-07,4.13,14,5,31,1616/AL
+910109,Bright and Spacious Apartment in Ajuda,4881335,André,Lisboa,Ajuda,38.70399084720352,-9.19647446625353,Entire home/apt,97,5,80,2025-08-22,0.52,2,182,20,
+911602,Apartamento Mouraria Guesthouse - Room 2,4252169,Rafael,Lisboa,Santa Maria Maior,38.716564,-9.133464,Private room,37,1,658,2025-09-09,4.29,4,274,88,923/AL
+911777,A romantic getaway inside the castle walls,4892522,Mafalda,Lisboa,Santa Maria Maior,38.7131812,-9.1331545,Entire home/apt,74,4,131,2025-09-14,0.88,1,143,29,61916/AL
+913734,Bairro Alto Vintage Apartment Lisbo,4817234,Goncalo,Lisboa,Misericrdia,38.71205,-9.1438,Entire home/apt,115,3,589,2025-09-09,3.86,1,327,54,AL/6273
+919036,Alfama Terrace on Tejo,4936264,Quiterie,Lisboa,Santa Maria Maior,38.7114,-9.12767,Entire home/apt,90,3,486,2025-09-18,3.17,1,220,43,
+919557,Charming Alfama Charmosa,4156641,SamNuno,Lisboa,Santa Maria Maior,38.71142,-9.12984,Entire home/apt,49,2,274,2025-09-04,1.86,5,327,30,53475
+922585,"Lisbon - one season, your apartment",4960606,Carla,Lisboa,Misericrdia,38.71226,-9.15092,Entire home/apt,88,7,331,2025-09-14,2.21,1,314,12,3561/AL
+922645,Nice 3 Bedrooms Apartment @ Campolide,405842,Augusto,Lisboa,Campolide,38.72767,-9.1655,Entire home/apt,110,3,29,2024-08-28,0.20,7,332,0,30904/AL
+925301,Apartamento Mouraria Guesthouse - Room 3,4252169,Rafael,Lisboa,Santa Maria Maior,38.716434,-9.133377,Private room,29,1,664,2025-09-05,4.34,4,279,77,923/AL
+925378,Apartamento Mouraria Guesthouse - Room 4,4252169,Rafael,Lisboa,Santa Maria Maior,38.71664,-9.133519,Private room,32,1,695,2025-09-04,4.61,4,239,99,923/AL
+925879,House for 8 on the west coast,4981486,Ângela,Torres Vedras,Ramalhal,39.14607,-9.23349,Entire home/apt,106,3,77,2025-09-10,0.52,1,143,10,32289/AL
+931101,"Rosa Residence, cosy chic & patio",5015120,Luis & Nina,Lisboa,So Vicente,38.71288,-9.12907,Entire home/apt,111,2,233,2025-09-05,1.54,1,232,19,24700/AL
+935811,Apt MONDRIAN historic center/garage,2551693,Isabel,Lisboa,Misericrdia,38.70932,-9.15131,Entire home/apt,95,2,502,2025-09-06,3.30,1,293,54,83027/AL
+942483,Underdog Surf House - double room 2,455096,Daniel (Underdog Surf House),Lourinh,Lourinh e Atalaia,39.26519,-9.3293,Private room,88,1,5,2023-09-24,0.05,7,365,0,
+942510,Underdog Surf House - Male shared room,455096,Daniel (Underdog Surf House),Lourinh,Lourinh e Atalaia,39.26546,-9.33042,Shared room,36,1,8,2025-05-27,0.07,7,365,3,
+942922,Writer's House Lisbon (Bairro Alto),3676955,Pedro,Lisboa,Misericrdia,38.71098,-9.14835,Entire home/apt,150,3,359,2025-09-17,2.38,1,348,28,55940/AL
+944662,Cozy Apartment. City Center. Av. Liberdade,3519021,Marta E Rui,Lisboa,Santo Antnio,38.72295,-9.14489,Entire home/apt,111,3,457,2025-09-12,3.03,10,318,40,18301/AL
+944960,Room overlooking the river-6,5117829,António,Lisboa,Estrela,38.70775,-9.16027,Private room,40,3,228,2025-09-05,1.53,6,59,36,4597/AL
+945673,ALFAMA Cozy and modern flat!,213556525,Lisbon Hideouts,Lisboa,Santa Maria Maior,38.71258,-9.12498,Entire home/apt,91,3,151,2025-09-08,1.00,7,329,15,967/AL
+951717,ECO Green Studio Apartment Lisbon,270457,Antonio,Lisboa,Estrela,38.7046,-9.16718,Entire home/apt,72,3,164,2025-09-15,1.08,6,334,20,22121/AL
+961554,Alfama river and roofs view,1695029,Gonçalo,Lisboa,Santa Maria Maior,38.71179,-9.12488,Entire home/apt,94,3,493,2025-09-15,3.25,4,212,29,7715/AL
+976954,Correeiros  28 - 2 Bedrooms Apartment,4511947,Armando,Lisboa,Santa Maria Maior,38.70898,-9.13636,Entire home/apt,199,7,566,2025-09-05,3.71,2,285,59,58346/AL
+977488,"Cosy apartment, with terrace!",3680667,Ana,Lisboa,Belm,38.69705,-9.19974,Entire home/apt,79,1,29,2024-12-18,0.19,5,329,3,
+984260,Cactus apartment with terrace,4434549,Paula E Zita,Lisboa,Misericrdia,38.71228,-9.14324,Entire home/apt,126,3,579,2025-09-03,3.81,2,23,48,5933/AL
+987973,"Santa Catarina, Lisbon Details II",780618,Alexandre And Carolina,Lisboa,Misericrdia,38.71101,-9.14733,Entire home/apt,123,4,582,2025-09-13,3.84,5,334,50,11098/AL
+1006307,Lalita Apartment - 3 rooms downtown,5334076,Lalita,Lisboa,Santo Antnio,38.71701,-9.14389,Entire home/apt,127,3,295,2025-07-29,1.95,1,349,10,28652/AL
+1013904,C2 Authentic Stay | XVIII Century Charm | DT,1029524,Seven Hills Apartments,Lisboa,Misericrdia,38.71051,-9.14833,Entire home/apt,91,1,458,2025-09-18,3.04,21,338,35,1265/AL
+1015159,Historical Lisbon Apartment,688914,Luis,Lisboa,Misericrdia,38.71386,-9.14464,Entire home/apt,149,1,35,2022-12-31,0.23,30,291,0,1954/AL
+1015672,Casa das Andorinhas - Cozy studio,6815713,Susana,Lisboa,Santa Maria Maior,38.7132,-9.13203,Entire home/apt,74,2,250,2025-09-02,1.67,3,90,23,1376/AL
+1016061,Apartamento charme no coração de lisboa,2971040,Estela,Lisboa,Misericrdia,38.713748931884766,-9.146364212036133,Entire home/apt,169,2,190,2025-07-24,1.26,13,300,2,432/AL
+1018094,T1  apartment Saldanha 3p,4132554,Alexandra,Lisboa,Arroios,38.72902,-9.14044,Entire home/apt,67,3,125,2025-08-14,0.90,2,114,6,3108/AL
+1018826,MyFlatinLisbon | Graça 2 sunny views of Tagus,5608588,João Miguel,Lisboa,So Vicente,38.71811,-9.12741,Entire home/apt,115,3,228,2025-09-15,1.79,1,326,47,8265/AL
+1020660,By the sea in the center @ Ericeira,5617958,Rita,Mafra,Ericeira,38.96695,-9.41797,Entire home/apt,221,2,119,2025-07-27,0.80,1,48,11,3427AL
+1026382,Underdog Surf House - Female Dorm,455096,Daniel (Underdog Surf House),Lourinh,Lourinh e Atalaia,39.26393,-9.33106,Shared room,36,1,8,2023-11-01,0.07,7,365,0,
+1038192,Senhora do Monte Apartment,5695645,Francisco,Lisboa,So Vicente,38.71964,-9.13181,Entire home/apt,89,3,241,2025-09-04,1.73,1,336,41,49731/AL
+1048515,Small studio city center -Lisbon,3913558,Maria,Lisboa,Santo Antnio,38.72183,-9.14373,Entire home/apt,70,4,255,2025-07-26,1.69,1,305,16,
+1050645,FADO S.RAFEL,5774321,Julien & Romuald & Nathalie,Lisboa,Santa Maria Maior,38.71011,-9.12922,Entire home/apt,,3,441,2025-09-21,2.93,2,253,53,56187/AL
+1051719,Principe Real Town House,7547027,Maria,Lisboa,Misericrdia,38.71458,-9.1473,Entire home/apt,450,3,156,2025-08-25,1.17,4,327,18,25927/AL
+1052466,"Walk to Museums from an Eclectic, Art-Filled Apartment",5795275,Ana Maria & Miguel,Lisboa,Estrela,38.70825,-9.164,Entire home/apt,107,3,511,2025-09-13,3.39,2,1,44,10315/AL
+1056297,Chiado Studio III Amazing Place,4043364,Pedro,Lisboa,Santa Maria Maior,38.71067,-9.14151,Entire home/apt,196,2,756,2025-09-09,5.00,24,26,74,
+1056544,Bairro Alto w/ View up to 20guests by Central Hill,2681397,Central Hill Apartments,Lisboa,Santo Antnio,38.7173,-9.14741,Entire home/apt,593,1,378,2025-08-14,2.50,34,295,25,3076/AL
+1062064,"Welcome to your home, in Lisbon",5845991,André,Lisboa,Penha de Frana,38.73527,-9.13029,Entire home/apt,79,15,28,2025-09-08,0.19,1,339,3,
+1069495,Typical Duplex Apartment in Bairro Alto,5884168,Nuno,Lisboa,Misericrdia,38.71332,-9.14579,Entire home/apt,152,3,314,2025-09-11,2.08,5,341,20,12294/AL
+1071344,Condessa in Historical Chiado -,3897446,Lisbon,Lisboa,Santa Maria Maior,38.71377,-9.14109,Entire home/apt,128,3,107,2025-09-08,0.73,1,339,26,58988/AL
+1073166,Chiado Studio II Fantastic Place,4043364,Pedro,Lisboa,Santa Maria Maior,38.71034,-9.14105,Entire home/apt,,2,643,2025-08-28,4.26,24,0,16,
+1075655,PS LISBON FLATS- Av Liberdade I - Clean&Safe Stamp,5918228,Rita Alexandra,Lisboa,Santo Antnio,38.71927,-9.14281,Entire home/apt,136,2,286,2025-08-31,1.90,7,319,14,3862/AL
+1082718,Rural House silver coast 5m from the beach,683588712,Dias Assimétricos,Lourinh,Lourinh e Atalaia,39.25591,-9.31842,Entire home/apt,68,2,52,2025-08-17,0.38,2,333,2,
+1085634,Cozy  Flat at Bica/ Bairro Alto,5968047,Maria,Lisboa,Misericrdia,38.7096,-9.14628,Entire home/apt,62,1,1144,2025-09-07,7.60,1,274,71,84876
+1088275,Rural House silver coast 5m from the beach,683588712,Dias Assimétricos,Lourinh,Lourinh e Atalaia,39.25434,-9.31748,Entire home/apt,68,2,21,2025-08-13,0.14,2,363,1,
+1088571,"Casa do Guincho, Cozy modern Beach House",5795275,Ana Maria & Miguel,Cascais,Cascais e Estoril,38.72777,-9.44642,Entire home/apt,277,5,22,2024-08-22,0.16,2,143,0,137848/AL
+1089100,Azenhas do Mar Sintra beach house 2,1271930,Luis,Sintra,Colares,38.84127,-9.45857,Entire home/apt,70,6,48,2025-09-17,0.33,7,36,8,
+1090171,CHIADO STUDIO I BEST APARTMENT,4043364,Pedro,Lisboa,Santa Maria Maior,38.71206,-9.13991,Entire home/apt,,2,614,2025-08-30,4.10,24,0,15,
+1091821,@ SWEET BAIRRO ALTO,5998744,Ana And Pedro,Lisboa,Misericrdia,38.71175,-9.14445,Entire home/apt,123,3,491,2025-09-18,3.26,4,318,44,23399/AL
+1093747,"Best location! ! Spacious, charm. 2BR. GreatViews!",6009249,João,Lisboa,Santa Maria Maior,38.70932,-9.13667,Entire home/apt,158,3,110,2025-09-07,0.76,1,167,21,54803/AL
+1095757,Just4u NewFlat@Bairro Alto & Chiado,6020594,Susana & Miguel,Lisboa,Misericrdia,38.71097,-9.14998,Entire home/apt,47,3,469,2020-06-23,3.11,1,0,0,46856/AL
+1098546,Historical center with garden,6036710,Daniela,Lisboa,Santa Maria Maior,38.71241,-9.12898,Entire home/apt,90,2,451,2025-09-06,2.99,1,236,64,8460/AL
+1100597,LISBON - BEDROOM + COFFEE,6027176,Isabel,Lisboa,Olivais,38.776218,-9.11723,Private room,55,1,589,2025-09-03,3.92,1,357,52,86691/AL
+1100687,DOWNTOWN APARTMENT LISBON,6046508,Margarida Maria,Lisboa,Santo Antnio,38.72461,-9.14378,Entire home/apt,,2,67,2025-03-19,0.45,1,236,4,2179/AL
+1106913,CHIADO STUDIO IV GREAT APARTMENT!,4043364,Pedro,Lisboa,Santa Maria Maior,38.71044,-9.13984,Entire home/apt,,2,674,2025-09-15,4.49,24,37,58,
+1110107,Lisbon Windmill Apartments (white),4580196,Joao_and_Vera,Lisboa,Arroios,38.72173,-9.14113,Entire home/apt,136,3,323,2025-09-13,2.18,2,66,19,4678/AL
+1112596,Lines of Wellington - Apartment,4141894,Maria E João,Torres Vedras,"S.Pedro e Santiago, S.Maria e S.Miguel, e Mataces",39.10452,-9.2626,Entire home/apt,71,2,93,2025-08-16,0.63,5,351,3,35621/AL
+1113013,Room With a View /Bairro Alto,6108315,Hugo,Lisboa,Misericrdia,38.713902,-9.146406,Private room,57,2,177,2025-09-15,1.19,3,176,22,61122/AL
+1113142,ApartmentCampo Grande - Metro Entrecampos,6109250,Susana,Lisboa,Alvalade,38.74842,-9.14985,Entire home/apt,176,4,12,2024-09-12,0.10,2,335,0,47187/AL
+1114716,Alfama 2 You,5920645,Pedro,Lisboa,So Vicente,38.71338,-9.12958,Entire home/apt,105,3,780,2025-09-20,5.19,1,302,65,44432/AL
+1116885,Alfama Stay Inn,6129991,Vasco,Lisboa,Santa Maria Maior,38.71124,-9.12926,Entire home/apt,80,3,378,2025-09-08,2.58,6,124,20,49404/AL
+1120763,"(NEW) LapaCosy apart,Central Lisbon",4235131,Jorge,Lisboa,Estrela,38.70624,-9.16028,Entire home/apt,131,2,105,2024-05-26,0.70,2,205,0,70143/AL
+1124000,Horizonte Mar,2903216,Lucilia,Sintra,So Joo das Lampas e Terrugem,38.91862,-9.41914,Entire home/apt,,7,27,2022-09-16,0.18,1,0,0,51451/AL
+1125521,"Your entry to Alfama, Lisbon easy!",3757461,"Guillaume, Sandra & Gabriel",Lisboa,So Vicente,38.71628,-9.12193,Entire home/apt,50,3,0,,,1,327,0,
+1126009,3BR+2Bath in Central Lisbon with AC,4450024,Helena,Lisboa,Santa Maria Maior,38.71274,-9.13662,Entire home/apt,210,4,420,2025-09-13,2.79,8,142,35,22569/AL
+1127443,Ljmonade hostel - Twin room with shared bathroom,6117734,Ljmonade,Cascais,Cascais e Estoril,38.69777,-9.4264,Private room,75,1,62,2025-09-11,0.42,9,361,10,
+1127505,Duplex with a river view in Alfama,6185960,Alejandra,Lisboa,Santa Maria Maior,38.71188735961914,-9.127358436584473,Entire home/apt,112,3,402,2025-09-14,2.72,1,235,28,AL30579
+1128670,Lovely Villa w/shared swim. pool - Air Cond,815805,Catarina,Mafra,Ericeira,38.9693,-9.40645,Entire home/apt,143,4,119,2025-09-05,0.82,3,325,16,13526/AL
+1129073,Charming suite in Lisbon Baixa,5878527,Hugo,Lisboa,Santa Maria Maior,38.712136576027135,-9.136079459530952,Private room,66,2,567,2025-09-11,3.80,3,219,36,22358/AL
+1134130,"The Shelter sea view, near beach and forest",6191361,Petra & Constantino,Cascais,Alcabideche,38.75356190845916,-9.443364590406418,Entire home/apt,108,3,89,2025-08-22,0.60,1,343,34,14600/AL
+1141518,Little patio for two. Alfama,6260071,A Lisboeta,Lisboa,So Vicente,38.71419,-9.1291,Entire home/apt,86,3,474,2025-09-12,3.16,1,314,43,17289/AL
+1142938,Charming room in Baixa,5878527,Hugo,Lisboa,Santa Maria Maior,38.71211175819244,-9.135969941036725,Private room,64,2,564,2025-09-14,3.79,3,293,51,22358/AL
+1143451,Family Apartment T3 Duplex,1039097,Try,Lisboa,Estrela,38.70683,-9.17326,Entire home/apt,185,3,84,2025-09-14,0.62,11,324,8,44063-AL
+1143780,Lisbon Life Alfama I,6271273,LisbonLife,Lisboa,Santa Maria Maior,38.7126,-9.1262,Entire home/apt,74,1,587,2025-09-15,4.03,3,294,56,23864/AL
+1143829,Ericeira(center) close to the beach,6271524,Claudia,Mafra,Ericeira,38.96582,-9.41741,Entire home/apt,85,6,78,2025-08-31,0.52,1,292,4,38839/AL
+1144323,Príncipe Real sunny flat with view - 31276/AL,6274216,Isabel,Lisboa,Santo Antnio,38.71729,-9.15167,Entire home/apt,,365,75,2018-11-11,0.50,1,0,0,31276/AL
+1148064,The Hidden Hill's House/river view,6293975,Mónica,Lisboa,So Vicente,38.7147,-9.12923,Entire home/apt,80,2,529,2025-09-19,3.56,2,144,56,48071/AL
+1150049,Classic Family Friendly Central Apartment in Baixa,914126,Martin,Lisboa,Santa Maria Maior,38.7118,-9.13795,Entire home/apt,233,1,223,2025-09-01,1.50,15,301,22,25788/AL
+1150070,Trendy apartment in Bairro Alto,6304160,Cristina,Lisboa,Misericrdia,38.71373,-9.14688,Entire home/apt,135,3,527,2025-09-01,3.69,3,264,58,11979/AL
+1155134,Quinta de São Thiago - Guest House,6330572,Quinta De São Thiago,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79638,-9.41398,Entire home/apt,1360,2,18,2018-06-28,0.12,8,339,0,1085
+1161211,"Ljmonade Cascais, Double Private Room-shared WC",6117734,Ljmonade,Cascais,Cascais e Estoril,38.6969,-9.42419,Private room,75,1,170,2025-09-14,1.23,9,364,69,
+1162896,"Janela de Lisboa, 3 min from center",6317960,Bárbara,Lisboa,Arroios,38.71798,-9.13783,Entire home/apt,81,2,502,2025-09-08,3.34,3,315,66,
+1168796,Luxury Apartment in historic center,577680,Rui,Lisboa,Misericrdia,38.70721,-9.14347,Entire home/apt,231,12,33,2025-06-28,0.24,1,293,5,
+1168885,Charming&Central with Balcony,1675942,Patrícia,Lisboa,Santa Maria Maior,38.70929,-9.13868,Entire home/apt,79,2,569,2025-09-06,3.81,2,44,67,85264/AL
+1174379,Luxury apartment in Estoril 200m from the beach,6267566,Ariadne,Cascais,Cascais e Estoril,38.70403,-9.40666,Entire home/apt,420,6,8,2024-09-02,0.07,1,355,0,
+1175357,Casa em Belém,2644971,Ana,Lisboa,Belm,38.6981,-9.19538,Entire home/apt,108,3,88,2020-08-05,0.59,1,83,0,197562/AL
+1177672,"""NEW"" Studio A, in the heart of Lisbon",6443329,Elisabete,Lisboa,Santa Maria Maior,38.7139,-9.13582,Entire home/apt,65,4,200,2025-09-21,1.40,2,150,33,1098 / AL
+1179134,"""NEW"" Studio B, in the heart of Lisbon",6443329,Elisabete,Lisboa,Santa Maria Maior,38.71391,-9.13586,Entire home/apt,65,4,344,2025-09-13,2.31,2,209,46,1098 / AL
+1181886,1Room + WC -APT Partilhado,507925,Maria,Cascais,Cascais e Estoril,38.70065,-9.38145,Private room,51,7,0,,,1,139,0,19650/AL
+1185656,Spacious Flat 5 Bedrooms 250m2,5537580,Olga,Lisboa,Campo de Ourique,38.71933,-9.16686,Entire home/apt,380,3,157,2025-08-03,1.14,1,210,12,21374/AL
+1188395,Long stay - perfect for nomads,5691663,Alexandra Pedro And Team,Lisboa,Arroios,38.71561,-9.13886,Entire home/apt,135,2,216,2025-09-15,1.56,114,330,30,4623/AL
+1190287,Minha Casa Linda. Alfama - Lisboa,6506525,Sara,Lisboa,Santa Maria Maior,38.70941,-9.13305,Entire home/apt,,3,63,2025-09-08,0.43,1,3,12,80864/AL
+1196860,80mBEACH | CASCAIS | 20mTRAIN STATiON,6539213,Roque Udson,Cascais,Cascais e Estoril,38.70021,-9.41814,Entire home/apt,149,5,220,2025-09-16,1.48,1,344,12,59/2014
+1197060,"A Portuguesa III, Bica's Funicular St.",3250665,The Blue House,Lisboa,Misericrdia,38.70883,-9.14657,Entire home/apt,91,1,307,2025-07-26,2.08,12,101,12,87504/AL
+1197772,"Unique beach Villa with ocean view, pool, tennis",6522242,Joao,Cascais,Cascais e Estoril,38.69662,-9.44576,Entire home/apt,467,3,156,2025-08-04,1.15,3,214,22,47677/AL
+1198340,"Room/private WC's, pool/ beach",6546567,Marta,Cascais,Alcabideche,38.73259,-9.43639,Private room,,30,8,2017-07-08,0.05,1,365,0,
+1198570,Spiritual Home in Lisbon with terrace,3987199,Cátia,Lisboa,So Vicente,38.71664,-9.12593,Entire home/apt,,3,492,2024-11-17,3.31,1,0,10,34624/AL
+1199811,Best Deal Lisboa Alfama Fado apart.,6552656,Francisco,Lisboa,Santa Maria Maior,38.71054,-9.13008,Entire home/apt,106,3,434,2025-09-21,3.00,2,277,57,46120/AL
+1202634,"Lisbon Center - Charming, Quiet, Yard and Parking",118241230,Francisco António,Lisboa,Santo Antnio,38.71981,-9.14338,Entire home/apt,200,1,616,2025-08-30,4.28,19,341,49,19800/AL
+1214801,"Terrace & Sunny - City Center, Quiet & Pratical",118241230,Francisco António,Lisboa,Santo Antnio,38.72268,-9.14295,Entire home/apt,133,1,541,2025-09-06,3.78,19,341,52,19541/AL
+1215943,Alfama - Marta's magical place,823780,André,Lisboa,Santa Maria Maior,38.71112823486328,-9.129698753356934,Entire home/apt,104,3,385,2025-08-20,2.61,3,223,37,65298/AL
+1216499,The Enchantment of Lisbon (Graça),6638070,Teresa,Lisboa,So Vicente,38.71979,-9.12623,Entire home/apt,85,4,237,2025-09-20,1.60,4,174,24,54968
+1216731,"City Center, Sun, Charm with Terrace and Fireplace",118241230,Francisco António,Lisboa,Santo Antnio,38.72179,-9.14397,Entire home/apt,118,1,422,2025-09-06,2.96,19,332,66,86124/AL
+1218713,Lisbon city center/design/bold/authentic/quiet,5439541,Miguel,Lisboa,Arroios,38.723,-9.13791,Entire home/apt,121,3,140,2025-08-31,1.03,1,343,16,18702/AL
+1221116,Apartment Estoril - 650 m Beach,2687142,Isabel,Cascais,Cascais e Estoril,38.70684,-9.39292,Entire home/apt,120,7,20,2025-08-31,0.27,2,294,2,
+1221781,Casa da Saudade - Terrace,1794425,Clara Regina,Lisboa,Misericrdia,38.7152,-9.15119,Entire home/apt,174,6,223,2025-09-13,1.50,2,139,11,32093/AL
+1222023,Splendid Beachfront Apartment,6666619,João,Cascais,Cascais e Estoril,38.69449,-9.37099,Entire home/apt,,4,25,2022-11-10,0.17,1,0,0,70815/AL
+1225349,"Duplex with terrace in Alfama, Central Lisbon",1969564,Ekaterina,Lisboa,So Vicente,38.71394,-9.12499,Entire home/apt,199,3,175,2025-09-02,1.29,1,262,18,70223/AL
+1229115,LisbOn LOw COst,6704599,Alexander,Lisboa,Santa Maria Maior,38.71292,-9.13556,Entire home/apt,,10,122,2018-08-11,0.82,1,0,0,56161/AL
+1233940,"3 Bed Apartment in ALVALADE, LISBON",6729294,Florbela,Lisboa,Alvalade,38.75129,-9.14867,Entire home/apt,96,3,67,2025-09-14,0.48,1,286,12,
+1238457,Single room for girls  Algés/Belém,6748391,Ester Maria,Oeiras,"Algs, Linda-a-Velha e Cruz Quebrada-Dafundo",38.70709,-9.22889,Private room,34,2,6,2016-08-20,0.05,2,232,0,
+1239454,Alfama Chic 3,6748692,Estelle,Lisboa,Santa Maria Maior,38.71035,-9.134223,Entire home/apt,282,4,281,2025-09-09,1.91,4,322,27,7288/AL
+1241072,Alfama Chic Loft,6748692,Estelle,Lisboa,Santa Maria Maior,38.71035,-9.134223,Entire home/apt,151,5,284,2025-09-07,1.90,4,347,21,
+1241506,Central Cosy Apartment with Terrace in Green Stree,914126,Martin,Lisboa,Misericrdia,38.70828,-9.15184,Entire home/apt,118,1,110,2025-09-01,0.81,15,319,13,29776/AL
+1242711,Attenuata Villa Guincho Cascais,6773446,Carmen,Cascais,Cascais e Estoril,38.7358,-9.45264,Entire home/apt,260,4,48,2022-10-20,0.33,1,324,0,95161/AL
+1242823,Creto Village - Santa Cruz - 700 m beach,6770243,Pedro,Torres Vedras,A dos Cunhados e Maceira,39.14733,-9.36084,Entire home/apt,150,7,3,2024-08-14,0.02,1,0,0,84171/AL
+1246686,Heart Wish Bairro Alto- river view,6793568,Tiago,Lisboa,Misericrdia,38.710972442467714,-9.143778462385706,Entire home/apt,93,3,358,2025-09-10,2.40,2,142,38,18857/AL
+1248575,Central terrace @ cool Bica Chiado,6233761,Vera,Lisboa,Misericrdia,38.70975,-9.14721,Entire home/apt,111,3,78,2025-08-24,0.56,1,269,19,13463/AL
+1251954,The Countess Quarters,5505140,Rita,Lisboa,Santa Maria Maior,38.71274,-9.14114,Entire home/apt,142,2,359,2025-09-04,2.41,2,315,57,6449/AL
+1254140,House of Castanets Modern Cadaval,6832551,Maria,Cadaval,Cadaval e Pro Moniz,39.25359,-9.10053,Entire home/apt,,4,10,2020-08-19,0.11,1,0,0,
+1254395,Appartement T1 dans villa traditionnelle à ESTORIL,626319,Michel,Cascais,Cascais e Estoril,38.70867,-9.39894,Entire home/apt,100,7,33,2025-07-22,0.41,2,340,6,61466/AL
+1256242,Compact apartment near  Nova University and beach,1432350,Samantha,Oeiras,"Oeiras e S.Julio da Barra, Pao de Arcos e Caxias",38.68492,-9.31519,Entire home/apt,74,10,12,2025-08-31,0.38,3,215,3,
+1260447,Alfama Doll House,2635913,Luisa,Lisboa,Santa Maria Maior,38.71131,-9.13054,Entire home/apt,80,3,68,2025-09-06,0.46,2,346,7,62838/AL
+1260940,"Enchanting, Contemporary Central Lisbon Loft",6868102,Eitan,Lisboa,Santo Antnio,38.72046,-9.14351,Entire home/apt,155,2,386,2025-08-17,2.70,1,204,19,32092/AL
+1266604,Red Apartment- Bairro Alto/Lisboa,33252155,Priscilia,Lisboa,Misericrdia,38.70884,-9.15164,Entire home/apt,125,3,32,2025-01-01,0.25,14,65,1,1693/AL
+1269601,WHITE APARTMENT - Bairro Alto,33252155,Priscilia,Lisboa,Misericrdia,38.70892,-9.1516,Entire home/apt,104,5,17,2025-06-30,0.13,14,48,1,1697/AL
+1272479,Estrella d'Ouro House - city center,6925599,Filipa,Lisboa,So Vicente,38.72064,-9.1309,Entire home/apt,64,2,134,2025-07-29,0.90,4,325,15,8859/AL
+1272722,Sea Level ParedeFlats in Lisbon,6926994,Jorge,Cascais,Carcavelos e Parede,38.68925,-9.35625,Entire home/apt,144,2,48,2022-09-28,0.32,2,235,0,
+1273329,Lisbon Sky View Loft - DOWN TOWN,6930224,Ana & Vitor,Lisboa,Misericrdia,38.71195,-9.15221,Entire home/apt,233,2,572,2025-09-13,3.84,2,174,39,rnal9636/AL
+1275760,Apartamento acolhedor no coração,6943835,Fernanda,Lisboa,Estrela,38.70854,-9.15391,Entire home/apt,71,14,49,2025-09-07,0.34,2,189,6,28395 / AL
+1277296,Cosy apartment in the heart of L.,2962216,Anna,Lisboa,Santa Maria Maior,38.71728,-9.13321,Entire home/apt,81,3,268,2025-08-31,1.81,1,332,18,71285/AL
+1277431,Chiado Design & Terrace Apartment,6952834,Esther,Lisboa,Misericrdia,38.70707,-9.14228,Entire home/apt,163,3,438,2025-08-13,2.95,3,222,43,1324/AL
+1278764,"Trendy flat / Chiado, downtown",6930385,Sílvia,Lisboa,Santa Maria Maior,38.71265,-9.13982,Entire home/apt,160,4,389,2025-09-07,2.61,2,100,45,
+1280500,Beach villa pool Ericeira surf spot,6967118,Alexandra,Mafra,Ericeira,38.98467,-9.41354,Entire home/apt,644,7,4,2024-08-17,0.03,1,365,0,47662/AL
+1298401,romantic-alfama - Duplex -Lisboa,7060187,Maria E Bárbara,Lisboa,Santa Maria Maior,38.71284,-9.12819,Entire home/apt,120,3,99,2025-07-06,0.67,1,320,7,2236/AL
+1300113,PASTELEIRO HOUSE in Historical Center of Lisbon,7068394,Lisbon,Lisboa,Estrela,38.70906,-9.15417,Entire home/apt,101,2,249,2025-09-11,1.68,1,299,13,58986/AL
+1309184,* * Sé Central - Downtown View * *,7116579,Ricardo,Lisboa,Santa Maria Maior,38.70978,-9.13443,Entire home/apt,195,3,426,2025-09-11,2.87,2,53,46,6911/AL
+1309533,Moinho do Lebre,7118537,Clotilde,Alenquer,Ventosa,39.12847,-9.07916,Entire home/apt,77,2,89,2025-09-14,0.66,1,335,12,7166/AL
+1310810,Modern and Charming Studio in Estoril,7068706,Manuel Isaias,Cascais,Cascais e Estoril,38.70229,-9.38861,Entire home/apt,90,3,304,2025-09-20,2.04,2,349,23,46583/AL
+1315334,Casa da Porteira: for 2 with terrace,3308104,Carolina,Lisboa,Santo Antnio,38.72693,-9.14798,Entire home/apt,80,3,491,2025-08-28,3.31,1,110,22,27157/AL
+1320006,Simply Bairro Alto,2635913,Luisa,Lisboa,Misericrdia,38.71183,-9.14723,Entire home/apt,235,3,42,2025-08-22,0.28,2,19,8,62843/AL
+1333791,Lisbon's Hippie Homestay -Alafama!,4156641,SamNuno,Lisboa,So Vicente,38.71532,-9.12494,Private room,,2,72,2019-11-07,0.48,5,0,0,53475
+1343550,One Room Apartment Parque da Nações,7287388,Alexandra & Nuno,Lisboa,Parque das Naes,38.77463,-9.09762,Entire home/apt,95,14,65,2025-08-31,0.47,1,192,2,4253/AL
+1345425,Apartment sec. XIX Lapa / Santos,7298530,João,Lisboa,Estrela,38.7056,-9.16299,Entire home/apt,295,2,68,2017-11-05,0.48,1,356,0,
+1346433,A beautiful comfy room in Cascais,7304430,Nice Way,Cascais,Cascais e Estoril,38.69598,-9.42219,Private room,,1,2,2017-10-13,0.02,11,0,0,70768/AL
+1350705,Discover Secrets of a Kings Life,7329161,Christiane,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79721,-9.39086,Entire home/apt,95,3,209,2025-09-17,1.41,1,273,15,76851/AL
+1358001,Alfama - House with a river view,3845615,Susana,Lisboa,Santa Maria Maior,38.71075,-9.1288,Entire home/apt,140,2,118,2023-01-01,0.80,1,359,0,
+1367292,The best city view in a rooftop,7418176,Diogo&Joana,Lisboa,Campo de Ourique,38.7216,-9.15733,Entire home/apt,128,3,443,2025-09-03,2.99,1,338,37,49902/AL
+1367921,*Artist Beautiful Studio Flat*,6717472,Andrea,Lisboa,So Vicente,38.72017,-9.13008,Entire home/apt,,3,53,2017-11-03,0.36,2,0,0,52597/AL
+1371959,Príncipe Real -Daydream Portugal,7437890,Paula,Lisboa,Misericrdia,38.71544,-9.14859,Entire home/apt,151,3,123,2025-08-28,0.84,5,179,17,AL 25330/AL
+1374395,FEEL the city HEART BEAT from here!,7447743,Life,Lisboa,Santa Maria Maior,38.71201,-9.13687,Entire home/apt,85,2,312,2025-09-18,2.13,1,174,45,26531/AL
+1378010,Alfama & Baixa apartment with a view,5242473,Sílvia,Lisboa,Santa Maria Maior,38.70965,-9.13248,Private room,41,5,258,2025-07-12,1.74,1,174,13,53847/AL
+1378048,Fabulous duplex in Belem with river view,3634413,Birds,Lisboa,Belm,38.6979,-9.20356,Entire home/apt,167,2,244,2025-08-25,1.65,13,327,26,60303/AL
+1380975,Bed in a 10 mixed dorm shared wc,6855202,Lisboa Central Hostel,Lisboa,Santo Antnio,38.72372,-9.14687,Shared room,35,1,543,2025-09-05,5.32,6,349,164,11282/AL
+1382238,Airport Lisbon Guest House,356715,Luiz,Lisboa,Olivais,38.76696,-9.12165,Entire home/apt,128,1,88,2025-03-06,1.76,1,79,4,121300/AL
+1390653,Alfama Chic 1,6748692,Estelle,Lisboa,Santa Maria Maior,38.71035,-9.134223,Entire home/apt,226,4,222,2025-08-24,1.50,4,337,20,7444/AL
+1397427,Great bedroom with private garden in Estoril,7459345,Ana,Cascais,Cascais e Estoril,38.71568,-9.37533,Private room,56,2,8,2025-09-02,0.09,1,35,5,
+1398805,ANGOLA TOP FLOOR,2372087,Albertino,Lisboa,Arroios,38.72621,-9.13421,Entire home/apt,240,3,89,2025-08-12,0.63,58,259,9,
+1403520,Vintage charme in Bairro Alto,7574704,Suzana,Lisboa,Misericrdia,38.71452,-9.14579,Entire home/apt,92,3,318,2025-08-26,2.16,1,50,35,34343/2016
+1406437,*Artist Beautiful Flat* (Tagus),6717472,Andrea,Lisboa,Alcntara,38.70075,-9.19116,Entire home/apt,70,3,50,2022-04-19,0.50,2,59,0,44458/AL
+1409855,"Rooftops in Bairro Alto, Lisbon",7603168,João,Lisboa,Misericrdia,38.71295,-9.14529,Entire home/apt,97,3,385,2025-09-17,2.73,1,303,32,17496/AL
+1411656,Castle/Alfama Historic city center,7610653,Fabíola And António,Lisboa,Santa Maria Maior,38.71254,-9.1314,Entire home/apt,109,3,142,2025-09-20,0.97,9,320,12,37371/AL
+1412335,Centre of Cascais Buganvilia House,7614033,Patricia,Cascais,Cascais e Estoril,38.7,-9.4256,Entire home/apt,95,2,54,2019-10-03,0.39,1,80,0,19308/AL
+1415659,Lisbon Life Alfama II - Studio,6271273,LisbonLife,Lisboa,Santa Maria Maior,38.7126,-9.1262,Entire home/apt,75,1,401,2025-09-14,2.87,3,213,64,23865/AL
+1427168,"D_Room, Belém Restelo, Lisbon",7649262,Daniel,Lisboa,Belm,38.70221,-9.21788,Private room,51,3,47,2025-07-13,0.34,1,365,5,
+1433854,"The perfect apartment, 125m2 heart of Lisbon",7706152,Maria,Lisboa,Santo Antnio,38.72685,-9.14445,Entire home/apt,,3,7,2023-11-17,0.05,1,0,0,Exempt
+1450805,Red Studio @ Mouraria | Castle,7785557,João,Lisboa,Santa Maria Maior,38.71357,-9.13526,Entire home/apt,73,7,264,2025-09-10,1.82,2,235,33,1738/AL
+1453045,CheckinCheckout - Villa Lunae - Sintra Flats II,3423826,"Villa Lunae, LDA",Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79905,-9.38627,Entire home/apt,80,3,200,2025-09-11,1.35,3,356,15,1947/AL
+1456404,Yellow Studio @ Mouraria | Castle,7785557,João,Lisboa,Santa Maria Maior,38.71357,-9.13526,Entire home/apt,71,7,213,2025-09-18,1.45,2,307,36,185/AL
+1458827,"Luxury villa, sea view, private garden 5m to beach",7820956,Sofia,Sintra,Colares,38.80215,-9.47214,Entire home/apt,1029,3,11,2025-07-20,0.11,1,321,1,36803/AL
+1458854,Estúdio Charmoso no meio da Natureza c/ Piscina,7821075,Alexandra,Sintra,So Joo das Lampas e Terrugem,38.87659,-9.42275,Entire home/apt,143,2,53,2025-09-08,1.70,3,335,11,11882/AL
+1461720,Tranquil Retreat with Pinewood View,7821075,Alexandra,Sintra,So Joo das Lampas e Terrugem,38.87533,-9.42043,Private room,113,2,0,,,3,356,0,
+1466410,Hugo's Historic Studio,7854849,HuGo,Lisboa,Santa Maria Maior,38.7117,-9.13502,Entire home/apt,75,2,568,2025-09-20,4.35,2,271,65,63841/AL
+1469053,Quinta das Murtas - Quarto Triplo 3 camas,7584438,Quinta Das Murtas,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79518,-9.38468,Private room,,1,2,2019-10-03,0.01,4,0,0,7840/AL
+1469233,Quinta das Murtas - Apartamento para 4 pessoas B,7584438,Quinta Das Murtas,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79568,-9.38348,Entire home/apt,,1,10,2025-08-21,0.14,4,0,1,7840/AL
+1470914,Typical Mouraria,7875114,Maria,Lisboa,Santa Maria Maior,38.71296,-9.13492,Entire home/apt,70,3,161,2025-07-14,1.13,1,270,31,36633/AL
+1476052,In Love with Alfama in Lisbon 2,5680473,Ricky & Diana,Lisboa,So Vicente,38.71398,-9.12759,Entire home/apt,175,2,215,2025-09-14,1.47,2,196,66,77902/AL
+1484616,Apartamento luxuoso no Campo Grande,6109250,Susana,Lisboa,Alvalade,38.75022,-9.15005,Entire home/apt,215,5,13,2021-10-11,0.11,2,224,0,165671327
+1487586,Calm and quiet central  Art Apartment,154341,Clara,Lisboa,Santo Antnio,38.71979,-9.15471,Entire home/apt,113,5,151,2025-09-09,1.04,1,328,15,19486/AL
+1488382,Attic w/Terrace Downtown Old Lisbon,7959258,Joao,Lisboa,Arroios,38.72045,-9.13792,Entire home/apt,95,5,328,2025-09-03,2.23,1,279,20,58590/AL
+1492637,Apartamento Cascais - centro/praia 1km,7978569,Maria,Cascais,Cascais e Estoril,38.7016,-9.43252,Entire home/apt,90,2,160,2025-08-27,1.09,1,54,16,11199/AL
+1492815,Pool House,7979317,Marco,Mafra,Ericeira,38.97079,-9.41231,Entire home/apt,90,7,45,2025-09-01,0.32,1,199,12,26777/AL
+1503219,Be 1 of Us Bairro Alto Sta Catarina,270457,Antonio,Lisboa,Misericrdia,38.70985,-9.14982,Entire home/apt,83,3,254,2025-09-12,1.73,6,353,31,22113/AL
+1506789,Sunny 1bdr in Belém with river view + free parking,8048828,Dina E Ana,Lisboa,Belm,38.69843,-9.19719,Entire home/apt,95,4,503,2025-09-04,3.54,2,7,44,20069/AL
+1508078,FindMeInn Alcantara 2 Room Terrace,8055540,Sara,Lisboa,Alcntara,38.70446,-9.17554,Entire home/apt,104,2,240,2025-05-27,1.64,2,250,4,24006/AL
+1509249,Sunny and cosy apartment at Baixa/downtown,7006265,Fernanda,Lisboa,Santa Maria Maior,38.71361,-9.13467,Entire home/apt,96,5,424,2025-09-10,2.89,1,319,38,28938/AL
+1510009,"Vimeiro, THE place for family vacations.",8064773,Andreia,Torres Vedras,A dos Cunhados e Maceira,39.17484,-9.319,Entire home/apt,,5,30,2022-08-31,0.20,1,0,0,
+1518124,Cozy One Bedroom Apartment!,8104036,Ana,Lisboa,Alvalade,38.75175,-9.14101,Entire home/apt,112,5,3,2024-09-29,0.12,1,80,1,
+1522440,Hidden Gem I in Alfama perfect to explore Lisbon,5894536,Rita,Lisboa,Santa Maria Maior,38.71267,-9.12554,Entire home/apt,81,1,192,2025-08-25,1.38,4,330,2,19789/AL
+1522441,Central Alfama Hideaway perfect to explore Lisbon,5894536,Rita,Lisboa,Santa Maria Maior,38.71304,-9.12806,Entire home/apt,84,1,399,2025-09-02,2.72,4,338,31,19884/AL
+1524735,Apartamento familiar com terraço muito espaçoso,8135407,The Sunny,Cascais,Alcabideche,38.71387,-9.40955,Entire home/apt,200,4,21,2024-10-31,0.54,1,232,1,102685/AL
+1526014,Charming room near the beaches!,7304430,Nice Way,Cascais,Cascais e Estoril,38.69598,-9.42219,Private room,,1,13,2022-06-28,0.09,11,0,0,70768/AL
+1527617,"Sunset Pool Villa — Sunbathe, Chill & Sleep Deep",5481547,Salsa Livre,Lourinh,Lourinh e Atalaia,39.24349936003179,-9.330857880446793,Entire home/apt,162,3,24,2025-09-18,0.86,5,359,7,145803/AL
+1533412,Lisbon City Center,8177951,José,Lisboa,Santo Antnio,38.71617,-9.14541,Entire home/apt,138,3,6,2022-09-18,0.05,1,228,0,4427/AL
+1533868,Charming Flat right in the heart of Alfama,1312785,Juan,Lisboa,Santa Maria Maior,38.71181,-9.13071,Entire home/apt,110,3,195,2025-08-30,1.33,12,331,12,1646/AL
+1538897,Studio in the Historic Centre with Garden,8199985,Portas Do Sol,Lisboa,Santa Maria Maior,38.7111482,-9.133262499999999,Entire home/apt,154,2,35,2025-08-22,0.29,23,274,3,25194/AL
+1541393,3-Bedroom Apt with Terrace Garden in the Centre,8199985,Portas Do Sol,Lisboa,Santa Maria Maior,38.7111482,-9.133262499999999,Entire home/apt,320,2,132,2025-09-15,1.03,23,258,30,1907/AL
+1542519,My Lisbon Flat,8221454,Miguel,Lisboa,Santa Maria Maior,38.71713,-9.13408,Entire home/apt,75,2,405,2025-09-22,2.81,1,339,55,8280
+1549906,Story Flat Lisbon - Alfama,8255315,Ana & Rita,Lisboa,So Vicente,38.7155,-9.12446,Entire home/apt,113,3,619,2025-09-02,4.25,3,312,49,
+1559071,Charming T3 apartment at Downtown,8126691,Miguel,Lisboa,Misericrdia,38.70983,-9.14788,Entire home/apt,115,2,328,2025-09-23,2.24,6,233,60,112802/AL
+1559376,Wonderful Flat T2 at Downtown Bica,8126691,Miguel,Lisboa,Misericrdia,38.70978,-9.14578,Entire home/apt,105,2,313,2025-09-07,2.23,6,240,46,112801/AL
+1563589,Cheese & Wine | Alfama - Sé Cathedral 1,4189583,Cheese & Wine,Lisboa,Santa Maria Maior,38.71024,-9.13195,Entire home/apt,119,1,504,2025-09-12,3.44,15,63,57,4290/AL
+1568172,Sunny Duplex in the Heart of Alfama,4622172,Tiago,Lisboa,Santa Maria Maior,38.71,-9.13036,Entire home/apt,60,5,175,2025-08-27,1.19,2,168,25,19685/AL
+1572547,Crows Nest Romantik Alfama Loft,8418836,Carlos,Lisboa,Santa Maria Maior,38.71353,-9.12816,Entire home/apt,930,3,237,2025-07-14,1.62,1,344,17,49400/AL
+1577851,House with garden and swimming pool,8386499,Ângela,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.76313,-9.3816,Entire home/apt,300,7,43,2025-08-27,0.32,1,365,5,
+1580765,Cozy Duplex flat with Ac. Lovely neighbourhood.,1312785,Juan,Lisboa,So Vicente,38.71951,-9.13103,Entire home/apt,157,3,169,2025-08-08,1.15,12,264,2,17058/AL
+1591355,3F,8489429,Jesus E Carlos,Lisboa,Arroios,38.72319,-9.13214,Entire home/apt,75,2,225,2025-08-30,1.62,1,101,8,11153/AL
+1603166,Apartment full of CHarm in Baixa,8542734,Ben Et Lena,Lisboa,Santa Maria Maior,38.70833,-9.13643,Entire home/apt,150,5,161,2025-07-08,1.10,1,94,1,
+1608229,Alfama  Castelo Sao Jorge with Swimming Pool,8566101,Antonio,Lisboa,Santa Maria Maior,38.71476,-9.13257,Entire home/apt,181,4,99,2025-08-12,0.75,2,292,12,1281/AL
+1612380,8 room villa with breathtaking view of the sea,7756545,David,Cascais,Alcabideche,38.75559,-9.46256,Entire home/apt,333,3,99,2025-09-17,0.80,1,317,9,
+1617589,Quarto Duplo com vista - Sintra Small Hostel,8595443,Jorge,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.78897,-9.3781,Private room,45,2,94,2025-09-06,0.68,2,365,11,29569 SM
+1628001,Sintra Beach House,8652195,Nuno,Sintra,So Joo das Lampas e Terrugem,38.84836,-9.4494,Entire home/apt,400,10,15,2017-08-13,0.11,1,281,0,
+1628119,Al-Hamma Apartment - Alfama,8653570,Andreia,Lisboa,Santa Maria Maior,38.71196,-9.12724,Entire home/apt,117,3,558,2025-09-16,3.84,3,306,53,1233/AL
+1631639,Charming apartment in Ericeira,8669228,Ana Cristina,Mafra,Carvoeira,38.93174,-9.41176,Entire home/apt,97,4,47,2025-09-06,0.37,1,112,3,62803/AL
+1631708,"Estoril/Cascais -  beach, gardens&pool, wifi",8650300,Monica,Cascais,Cascais e Estoril,38.70894,-9.40524,Entire home/apt,,7,78,2024-09-01,0.53,2,0,0,32520/AL
+1636024,Fantástico T3 a 50 metros da praia,8689131,João,Mafra,Ericeira,38.95651,-9.41221,Entire home/apt,200,2,71,2025-09-03,0.51,1,311,7,50548/AL
+1643758,Precioso apartamento en Bairro Alto,8724638,Leonor,Lisboa,Misericrdia,38.7117,-9.14447,Entire home/apt,60,29,11,2025-07-02,0.08,1,305,3,
+1646031,Magoito's Villa (Tennis/Futsal Court),8729026,Manuel,Sintra,So Joo das Lampas e Terrugem,38.864080791608494,-9.438462042106435,Entire home/apt,474,3,97,2025-09-02,0.70,1,268,12,00000/AL
+1659471,"Madragoa Flat/central, historic quarter in Santos",2341627,Elsa,Lisboa,Estrela,38.70844,-9.15615,Entire home/apt,110,4,166,2025-09-02,1.16,3,156,17,2846/AL
+1663817,Spacious modern rustic character,1416183,Fadoflats,Lisboa,Santa Maria Maior,38.71251,-9.12641,Entire home/apt,232,3,207,2025-08-31,1.43,9,114,32,3663/AL
+1672286,Central Vintage Flat near Bairro Alto,8852830,Amandio,Lisboa,Misericrdia,38.70996,-9.14949,Entire home/apt,,2,115,2024-08-08,0.81,1,18,0,55105/AL
+1675398,Spacious 3br w/ patio & rooftop,8866075,Miguel,Lisboa,So Vicente,38.7161,-9.13017,Entire home/apt,138,2,492,2025-08-26,3.54,1,191,60,5130/AL
+1676645,Remodeled Historic Apartment in Bairro Alto,6798815,Vasco,Lisboa,Misericrdia,38.71303,-9.14537,Entire home/apt,140,3,346,2025-09-17,2.44,4,277,64,2690/AL
+1679907,Casa do Beco - Amazing river view!,128128,Susana,Lisboa,Santa Maria Maior,38.71166,-9.1263,Entire home/apt,99,3,304,2025-09-12,2.23,1,306,15,55724/AL
+1680924,Apartamento Charmoso da Arrochela,6319121,Celeste,Lisboa,Misericrdia,38.71091,-9.15106,Entire home/apt,74,1,139,2025-09-03,1.07,2,313,23,
+1680951,Casa da Arrochela,6319121,Celeste,Lisboa,Misericrdia,38.71261,-9.15275,Entire home/apt,80,1,121,2025-08-31,0.92,2,317,23,
+1682496,Cascais Apartamento Super Moderno e Confortável,7776099,José,Cascais,Cascais e Estoril,38.70593,-9.43067,Entire home/apt,,7,14,2022-10-09,0.14,2,0,0,10082/AL
+1683495,Your Home  in Mouraria - Castle and Music,5691663,Alexandra Pedro And Team,Lisboa,Santa Maria Maior,38.71618,-9.1327,Entire home/apt,176,2,295,2025-09-10,2.03,114,317,36,25852/AL
+1692783,Low cost room b/t Lisbon-Sintra,8940691,Manuel,Sintra,Rio de Mouro,38.78335,-9.32368,Private room,33,1,89,2025-09-17,0.67,1,356,15,
+1692949,My Romantic Home near the Castle,5691663,Alexandra Pedro And Team,Lisboa,Santa Maria Maior,38.71452,-9.13305,Entire home/apt,168,2,381,2025-09-14,2.63,114,315,48,25849/AL
+1695056,Perfect location with garden & pool,8952596,Carole,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79775,-9.39382,Entire home/apt,130,2,313,2025-09-04,2.23,2,187,39,8623/AL
+1701395,BEACH HOUSE with pool near Sintra,8983260,Eduardo,Sintra,Colares,38.81308,-9.47149,Entire home/apt,357,5,114,2025-07-19,0.79,2,323,4,12347/AL
+1701590,CASCAIS T2 SUPER ACOLHEDOR ATÉ 6 PX,7776099,José,Cascais,Cascais e Estoril,38.70632,-9.43053,Entire home/apt,,7,22,2022-12-29,0.16,2,0,0,10073/AL
+1703240,Charming Villa Golf & Beach,8991556,Edite,Cascais,Cascais e Estoril,38.70793,-9.46103,Entire home/apt,250,4,77,2025-08-31,0.56,1,315,8,10553/AL
+1710864,"Spacious, Sunny Sao Paulo Home",9006026,Tanya,Lisboa,Misericrdia,38.70724,-9.14583,Entire home/apt,238,3,163,2024-05-27,1.14,1,238,0,21049/AL
+1720796,Central apartment. Amazing view.,9071140,Nuno,Lisboa,So Vicente,38.716446,-9.132438,Entire home/apt,147,3,252,2025-09-05,1.93,3,323,37,82874/AL
+1721829,Design and character downtown,6305819,Inês,Lisboa,Misericrdia,38.71256,-9.14364,Entire home/apt,162,5,167,2025-08-10,1.16,1,189,5,35909/AL
+1723975,Charming apart overlooking the sea,9077554,Carla,Mafra,Ericeira,38.98224,-9.41314,Entire home/apt,60,2,15,2018-01-09,0.11,1,0,0,
+1726473,Lisbon Center Apartment,3619738,Joana E Leonor,Lisboa,Beato,38.7358,-9.12325,Entire home/apt,76,4,197,2025-06-04,1.36,1,350,10,49940/AL
+1726996,Rossio balcony  Fast Internet AirCon and Heating,5691663,Alexandra Pedro And Team,Lisboa,Arroios,38.71672,-9.13791,Entire home/apt,135,2,160,2025-09-11,1.11,114,327,28,4629/AL
+1727325,Terraço vista Tejo. 10%  month discount !,491798,Musicas Do Mundo,Lisboa,Estrela,38.709583,-9.158687,Entire home/apt,99,3,461,2025-09-12,3.18,1,139,38,85528/AL
+1728602,In fancy P. Real Room w/ private WC,8677407,Patricia,Lisboa,Misericrdia,38.7135,-9.14896,Private room,,3,21,2023-10-15,0.18,1,0,0,
+1733994,Charmant pied à terre / Rossio,9134600,Anne,Lisboa,Santa Maria Maior,38.71266,-9.13536,Entire home/apt,107,2,464,2025-06-16,3.25,2,325,21,88052/AL
+1746573,At the beach with a private garden,4932645,Goncalo,Cascais,Carcavelos e Parede,38.67974,-9.32924,Entire home/apt,100,2,65,2025-08-27,0.47,1,215,8,E-DCID/2016/19896
+1754700,Modern @ Historical Center,9228581,Idea!,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79948,-9.38478,Entire home/apt,152,3,349,2025-09-15,2.57,1,338,22,10035/AL
+1763340,Dreaming Lisbon - Trigueiros 4,9268837,Ricardo,Lisboa,Santa Maria Maior,38.71317,-9.13497,Entire home/apt,126,3,117,2025-09-07,0.82,2,336,16,23064/AL
+1764860,Charming room in Lisbon's center,2308261,Olga,Lisboa,Campo de Ourique,38.71671,-9.16624,Private room,72,7,71,2025-09-18,0.62,1,358,2,
+1767629,"Segredo da Rua da Rosa 
+Bairro Alto",7589163,Antonio,Lisboa,Misericrdia,38.71249,-9.14539,Entire home/apt,66,3,18,2025-09-07,3.97,1,100,18,4187/AL
+1773997,SURFBOARD APARTMENT - BY MAYORAL,3716977,Alexandre,Lisboa,Santa Maria Maior,38.71128,-9.12926,Entire home/apt,96,2,664,2025-09-06,4.58,10,353,51,1480/AL
+1780150,APART. MARUCAS GARDEN IN ESTORIL,5847348,Essential,Cascais,Cascais e Estoril,38.70469,-9.38691,Entire home/apt,150,4,24,2025-08-02,0.22,2,365,1,
+1781075,The Enchantment of Lisbon (Graça) 2,6638070,Teresa,Lisboa,So Vicente,38.71934,-9.1279,Entire home/apt,100,4,297,2025-09-19,2.06,4,167,28,54969
+1796065,Central Chiado 2E by Central Hill,2681397,Central Hill Apartments,Lisboa,Misericrdia,38.71024,-9.14533,Entire home/apt,334,1,382,2025-09-02,2.64,34,249,46,4007/AL
+1801264,JULIA'S PÁTEO - Yellow House,9443785,Julia,Cascais,Carcavelos e Parede,38.69075,-9.33831,Entire home/apt,90,7,12,2024-07-08,0.09,5,0,0,24379/AL
+1812762,Estrela River View Flat | Remote Work Ready,855035,Rui,Lisboa,Estrela,38.709177,-9.159566,Entire home/apt,90,30,0,,,1,167,0,
+1820114,Old City Center Apt 2 Bedroom- WIFI,9530121,Joana,Lisboa,Misericrdia,38.7093391418457,-9.146126747131348,Entire home/apt,132,3,420,2025-09-16,2.94,1,295,57,27026/AL
+1833962,Live in a traditional neighbourhood,8177737,Maria,Lisboa,Alcntara,38.70723,-9.18145,Entire home/apt,45,5,66,2023-08-14,0.46,4,6,0,85765/AL
+1855526,Central Chiado RC by Central Hill,2681397,Central Hill Apartments,Lisboa,Misericrdia,38.71024,-9.14533,Entire home/apt,408,1,399,2025-09-17,2.76,34,257,41,4040/AL
+1865558,Chiado - Historical City Apartment,230390,Antonio,Lisboa,Santa Maria Maior,38.71292495727539,-9.141711235046387,Entire home/apt,128,3,215,2025-09-17,1.54,1,344,26,
+1868751,"T1 ""Sleeping to the sound of Fado""",205253115,Ohmm Team,Lisboa,Santa Maria Maior,38.70906,-9.12957,Entire home/apt,103,3,284,2025-09-02,1.99,4,301,22,17949/AL
+1869774,Charming & Central Apartment Lisbon,9745566,Matilde & Luisa,Lisboa,Estrela,38.71328,-9.15581,Entire home/apt,112,3,167,2025-09-14,1.19,2,294,10,62503/AL
+1892459,Red Passion Apartment Lisbon Lovers,270457,Antonio,Lisboa,Estrela,38.71517,-9.16359,Entire home/apt,76,3,74,2025-08-31,0.52,6,354,8,22120/AL
+1894573,Quarto e sala aconchegantes,9568449,Amz,Cascais,Cascais e Estoril,38.70677,-9.39958,Entire home/apt,,3,0,,,1,0,0,877
+1896109,"Apartamento quartos , sala com varanda.",9850963,Manuel,Cascais,Cascais e Estoril,38.69488,-9.36998,Entire home/apt,65,7,12,2025-05-15,0.32,2,355,1,
+1899735,Charme em Alfama...,3433772,Manuel,Lisboa,Santa Maria Maior,38.71243,-9.12819,Entire home/apt,172,3,329,2025-09-21,2.33,8,333,36,33189/ AL
+1900295,"Hidden Treasure in the Castle / stunning view,",9750030,Adozinda,Lisboa,Santa Maria Maior,38.7142,-9.13551,Entire home/apt,131,7,110,2025-08-28,0.96,1,173,8,64659/AL
+1904815,JULIA'S PÁTEO - Blue House,9443785,Julia,Cascais,Carcavelos e Parede,38.68996,-9.33842,Entire home/apt,90,3,10,2024-03-01,0.07,5,0,0,24379/AL
+1905337,JULIA'S PÁTEO - Red House,9443785,Julia,Cascais,Carcavelos e Parede,38.68936,-9.33923,Entire home/apt,68,7,7,2023-08-15,0.06,5,0,0,24379/AL
+1912564,Ericeira-Country House/ 2km beach,6003730,Maria,Mafra,Ericeira,38.96572,-9.40575,Entire home/apt,220,4,39,2025-09-01,0.29,1,99,4,6180/AL
+1915721,A private Miradouro in Lisbon with incredible view,9439914,Eglantine&Caroline,Lisboa,Penha de Frana,38.72313,-9.13086,Entire home/apt,139,3,189,2025-09-09,1.63,1,310,25,23695/AL
+1916892,Alfama Blue House I (River View),8866903,Hugo & Silvia,Lisboa,Santa Maria Maior,38.71303,-9.12701,Entire home/apt,116,3,827,2025-09-16,5.76,2,204,84,7654/AL
+1924764,Two-room  loft in shared apartment near the ocean,7764813,Isabel,Cascais,Cascais e Estoril,38.70145,-9.38363,Private room,,3,57,2024-11-03,0.41,1,0,2,
+1925124,VINTAGE PLACE IN THE CENTER,6028324,Marta,Lisboa,Misericrdia,38.71085,-9.14299,Entire home/apt,,2,97,2025-09-01,0.67,1,0,4,
+1929751,The Windhouse - Moinho,9992576,Nuno,Lourinh,So Bartolomeu dos Galegos e Moledo,39.29309,-9.27531,Entire home/apt,76,2,44,2025-08-11,0.33,1,333,21,
+1933183,Family apartement in the city center!,3634413,Birds,Lisboa,Santa Maria Maior,38.70995,-9.13378,Entire home/apt,343,2,407,2025-08-20,2.88,13,265,53,7984/AL
+1937934,Apartamento penthouse com vista fabulosa,3634413,Birds,Lisboa,Santa Maria Maior,38.70844,-9.13289,Entire home/apt,247,2,473,2025-09-07,3.35,13,95,52,7071/AL
+1938910,Stylish loft with amazing view,3634413,Birds,Lisboa,Santa Maria Maior,38.71034,-9.13182,Entire home/apt,127,2,402,2025-08-31,2.85,13,338,21,7066/AL
+1939717,Villa with Sunny Pateo and amazing River View,3634413,Birds,Lisboa,So Vicente,38.71431,-9.1289,Entire home/apt,263,2,196,2025-08-10,1.39,13,339,16,60282/AL
+1946199,One Dream come True,10066743,David,Lisboa,Misericrdia,38.7084,-9.15063,Entire home/apt,56,1,516,2025-09-03,3.67,4,326,32,62968/AL
+1947812,Sunny and cosy Apartment,3886105,Raul,Lisboa,Alvalade,38.75115,-9.14667,Entire home/apt,106,2,252,2025-09-11,1.81,1,335,50,4301/AL
+1955508,"Casa do Mouro, Mouraria, Lisboa",10106628,Carla,Lisboa,Santa Maria Maior,38.71665,-9.13403,Entire home/apt,72,3,297,2025-09-12,2.14,1,295,17,60534/AL
+1956269,Mini Hostel in Lisbon. Room for 2 guests,6401752,Anna,Lisboa,Areeiro,38.7379,-9.13446,Private room,42,1,191,2025-08-09,1.37,3,359,24,
+1958234,Alfama Photography House,10121011,Maria João & Filipe,Lisboa,Santa Maria Maior,38.71131,-9.12837,Entire home/apt,160,2,546,2025-09-19,3.89,4,277,60,2529/AL
+1960274,Bica — Love & Charm,6031315,Luis Filipe,Lisboa,Misericrdia,38.708889,-9.14626,Entire home/apt,123,1,551,2025-09-03,3.87,3,310,50,99/AL
+1960436,Bica — Charming Balcony,6031315,Luis Filipe,Lisboa,Misericrdia,38.708904,-9.146249,Entire home/apt,117,1,488,2025-09-12,3.41,3,295,52,50/AL
+1961961,Small room at República das bananas,2073678,Augusto,Lisboa,Arroios,38.73407,-9.13255,Private room,36,1,706,2025-09-10,4.97,2,311,70,62988/AL
+1963652,Mine & Yours Lovely House for You,10145374,Ana,Lisboa,Arroios,38.72612,-9.13085,Entire home/apt,85,3,78,2021-12-07,0.56,1,233,0,5796/AL
+1965533,RM3-Lovely river view. historic area. FAST WIFI!,2396258,Paula & Eduardo,Lisboa,So Vicente,38.713436,-9.125277,Entire home/apt,366,1,187,2025-08-21,1.35,11,329,19,1567/AL
+1968490,Historic Center Stunning River View,815805,Catarina,Lisboa,Misericrdia,38.70973,-9.14649,Entire home/apt,360,3,530,2025-09-01,3.72,3,291,57,20914/AL
+1975856,Dormir em Veleiro - Lisboa,1525544,Dreamboats Portugal,Lisboa,Estrela,38.70278,-9.17003,Private room,,1,0,,,3,0,0,
+1976140,Dormir em Veleiro + 2 horas Passeio,1525544,Dreamboats Portugal,Lisboa,Estrela,38.70039,-9.1671,Entire home/apt,,1,0,,,3,0,0,
+1976304,Barco de luxo exclusivo Cascais,1525544,Dreamboats Portugal,Cascais,Cascais e Estoril,38.6939,-9.4174,Private room,,1,0,,,3,0,0,
+1989174,Villa Ericeira Portugal holidays 09,3327663,Rui,Mafra,Ericeira,38.9689,-9.41963,Entire home/apt,80,5,3,2019-08-14,0.03,15,0,0,5368/AL
+1998055,Casa  sobre o mar e perto da praia,10294762,Francisco,Sintra,Colares,38.83359,-9.46752,Entire home/apt,200,6,14,2025-08-19,0.13,1,49,1,26001/AL
+2000279,Go local@ Peixeira 22,8994261,Sofia,Lisboa,Misericrdia,38.71149,-9.15127,Entire home/apt,38,2,250,2020-03-16,1.74,2,280,0,400/AL
+2007481,Design whid a View very quity,10332445,Miguel,Lisboa,Santa Maria Maior,38.71066,-9.12877,Entire home/apt,88,1,247,2025-05-29,1.73,4,152,7,31159 AL
+2017803,Casa O Carrasco  :  Luxe Villa with pool !,10376450,Karl,Lourinh,Reguengo Grande,39.29277,-9.21435,Entire home/apt,250,7,29,2025-08-30,0.26,1,364,4,166372/AL
+2019344,C. da Biquinha - Castelo dos Mouros,10379875,Casas Da Biquinha,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79647,-9.39203,Entire home/apt,71,1,129,2025-09-19,0.92,21,317,29,9661AL
+2020019,Casa Moura (2119/AL),10384293,Mafalda,Lisboa,Santa Maria Maior,38.715336,-9.133597,Entire home/apt,91,1,435,2025-09-04,3.03,1,308,44,2119/AL
+2020409,Villa with Luxury Garden in Sintra,10385614,João,Sintra,Colares,38.838238,-9.455098,Entire home/apt,632,4,215,2025-09-17,1.55,1,144,38,54596-AL
+2022380,Luxurious Historical Apt. — Baixa/Sé/Main Square,10393306,M.K.,Lisboa,Santa Maria Maior,38.70897,-9.13507,Entire home/apt,162,4,367,2025-09-01,2.69,1,326,26,26742/AL
+2022636,BOTANICAL GARDEN - PRINCIPE REAL,2372087,Albertino,Lisboa,Santo Antnio,38.7173,-9.15015,Entire home/apt,,5,71,2025-09-06,0.51,58,0,5,28976/AL
+2032759,"Lisbon, Alfama: amazing river view!",3488747,Elena,Lisboa,So Vicente,38.71354,-9.12576,Entire home/apt,104,3,390,2025-09-12,2.88,1,231,28,6252/AL
+2036114,Ericeira Portugal Beach apartment,3327663,Rui,Mafra,Ericeira,38.96751,-9.41831,Entire home/apt,155,5,6,2021-11-19,0.04,15,83,0,5295/AL
+2036679,Adamastor25.lisbon apartment,10450731,Inês,Lisboa,Misericrdia,38.7109,-9.14876,Entire home/apt,68,3,216,2025-09-07,1.54,1,315,18,36449/Al.
+2041499,Alfama Best Location Apartment,5809174,Carla Paula,Lisboa,So Vicente,38.71448,-9.13079,Entire home/apt,111,3,343,2024-11-13,2.43,2,347,4,21921/AL
+2047986,Total rest and relaxation,247755,Mafalda,Cascais,Alcabideche,38.723255,-9.414909,Entire home/apt,100,5,81,2025-09-03,0.59,1,272,16,
+2052680,RITA'S PLACE - historic center,10517745,Rita,Lisboa,Arroios,38.72038,-9.14049,Entire home/apt,129,5,28,2025-09-20,0.21,2,223,9,13398/AL
+2054391,Vila Santana-BELLE ÉTAGE-Dreamviews,5562989,Emanuel & Michaela,Lisboa,Arroios,38.71554183959961,-9.138849258422852,Entire home/apt,139,5,119,2025-09-03,0.85,4,313,15,
+2054583,Vila Santana-JUNIORSUITE-Dreamviews,5562989,Emanuel & Michaela,Lisboa,Arroios,38.715484619140625,-9.13882064819336,Entire home/apt,112,5,50,2025-07-28,0.35,4,343,4,
+2055113,Apartment in the center of Cascais,10525304,Anne Marie,Cascais,Cascais e Estoril,38.69615,-9.42237,Entire home/apt,76,4,204,2025-09-19,1.43,1,323,21,IE 511825
+2066189,Esperança AP - 2 Bedroom,10569109,Esperança,Lisboa,Estrela,38.70907,-9.15658,Entire home/apt,110,2,326,2025-09-06,2.35,1,304,35,29434/AL
+2074044,Twin Room Ensuite,7304430,Nice Way,Cascais,Cascais e Estoril,38.69586,-9.42237,Private room,,1,8,2023-08-16,0.06,11,0,0,70768/AL
+2075134,Ericeira Portugal holidays Mar 04,3327663,Rui,Mafra,Ericeira,38.96806,-9.41881,Entire home/apt,104,5,1,2019-08-11,0.01,15,352,0,8649/AL
+2076439,Beach Apartment above the Ocean,3327663,Rui,Mafra,Ericeira,38.9672,-9.41897,Entire home/apt,177,5,47,2025-08-04,0.39,15,73,2,8649/AL
+2076697,6 Bed Mixed Dorm,7304430,Nice Way,Cascais,Cascais e Estoril,38.69579,-9.42231,Shared room,,1,6,2023-07-09,0.05,11,0,0,70768/AL
+2091088,Casa da Luz da Samarra naturnahes Ferienhaus,10671969,(Elke &) Dieter,Sintra,So Joo das Lampas e Terrugem,38.89698,-9.43211,Entire home/apt,110,4,60,2025-09-09,0.48,1,198,6,
+2091279,São José Apartment in Lisbon City Center II,137249213,Sergio Raul,Lisboa,Santo Antnio,38.72063,-9.1442,Entire home/apt,53,1,138,2025-09-01,1.12,5,341,27,84631/AL
+2099603,"LV Premier Chiado CH1- Balcony, Central, Elevator",181902,Jose Luz,Lisboa,Santa Maria Maior,38.71161,-9.13974,Entire home/apt,534,1,216,2025-09-09,1.54,19,311,25,8941/AL
+2108583,Flat with pool/bbq/garden,9884550,Mário And Maria,Mafra,Ericeira,38.95196,-9.41068,Entire home/apt,100,4,120,2020-09-23,0.86,2,25,0,84662/AL
+2111639,"Lv Premier Chiado CH2 balcony, spacious, elevator",181902,Jose Luz,Lisboa,Santa Maria Maior,38.71161,-9.13974,Entire home/apt,237,1,218,2025-09-01,1.57,19,309,24,8597/AL
+2117061,Rossio Square Boutique Apartment 1,989393,Sandra And Gonçalo,Lisboa,Santa Maria Maior,38.71639,-9.14079,Entire home/apt,86,2,560,2025-09-15,3.94,2,110,54,28802/AL
+2121807,A lovely dorm close to the beach,7304430,Nice Way,Cascais,Cascais e Estoril,38.69576,-9.42227,Shared room,,1,14,2023-09-08,0.11,11,0,0,70768/AL
+2122976,Central Chiado 1E by Central Hill,2681397,Central Hill Apartments,Lisboa,Misericrdia,38.71024,-9.14533,Entire home/apt,459,1,353,2025-09-15,2.49,34,274,57,4039/AL
+2135632,Elegant 2BD in Chiado/Bairro Alto,10898372,Teresa,Lisboa,Misericrdia,38.71034,-9.14385,Entire home/apt,,3,66,2022-11-14,0.49,1,0,0,25424/AL
+2140785,"Alfama apartment, fantastic roof terrace views!",10690077,Pedro,Lisboa,Santa Maria Maior,38.71272,-9.12847,Entire home/apt,106,3,304,2025-09-05,2.42,1,292,47,86179/AL
+2149543,Sintra Historic Village Center,1374100,Hikari,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79661,-9.39058,Entire home/apt,,2,2,2014-09-07,0.01,1,0,0,
+2167380,Vila Santana-PENTHOUSE-Dreamviews,5562989,Emanuel & Michaela,Lisboa,Arroios,38.71549606323242,-9.138772010803223,Entire home/apt,159,5,55,2025-09-05,0.41,4,330,9,4722/AL
+2168179,Santana 21-Romantic Townhouse,5562989,Emanuel & Michaela,Lisboa,Arroios,38.71539306640625,-9.138644218444824,Entire home/apt,104,5,36,2025-08-10,0.26,4,337,8,
+2171663,Charming  bedroom & swimming pool,7998210,Beatriz,Cascais,Cascais e Estoril,38.6962,-9.42599,Private room,90,3,94,2025-09-03,0.69,1,149,5,
+2172693,"Lv Premier Chiado CH3- views, central, AC, lift",181902,Jose Luz,Lisboa,Santa Maria Maior,38.71161,-9.13974,Entire home/apt,485,1,115,2025-09-11,0.82,19,329,11,8601/AL
+2172762,"Lv Premier Chiado CH4 spacious, central, elevator",181902,Jose Luz,Lisboa,Santa Maria Maior,38.71161,-9.13974,Entire home/apt,474,1,166,2025-08-05,1.19,19,304,33,8938/AL
+2185437,Lovely house in Sintra,11144424,Cláudia,Sintra,Colares,38.79348,-9.46332,Entire home/apt,86,5,325,2025-08-25,2.37,1,176,22,
+2187115,Two steps from Carcavelos beach,8649105,Catarina,Cascais,Carcavelos e Parede,38.67912,-9.3294,Entire home/apt,54,7,78,2025-09-09,0.56,1,277,10,45640/AL
+2198042,Sé-Cathedral: no centro histórico,11212187,Tiago,Lisboa,Santa Maria Maior,38.70918,-9.13252,Entire home/apt,136,3,78,2020-08-12,0.58,1,320,0,17/AL
+2203375,Stylish Lisbon Apartment in Alfama w/ Heating,5691663,Alexandra Pedro And Team,Lisboa,Santa Maria Maior,38.7119,-9.12769,Entire home/apt,171,2,372,2025-09-13,2.63,114,333,44,12208/AL
+2203498,Cheese & Wine | Sra. do Monte - Viewpoint 1,4189583,Cheese & Wine,Lisboa,So Vicente,38.71956,-9.1319,Entire home/apt,107,1,603,2025-10-05,4.28,15,62,39,4295/AL
+2212624,Cascais Farmer’s Market town Apartment,5175791,Gabriella,Cascais,Cascais e Estoril,38.70516,-9.4249,Entire home/apt,134,3,34,2021-02-15,0.25,2,0,0,26063/AL
+2214778,Space & tradition in Lisbon with air conditioning,1392270,Ricardo And Katy,Lisboa,Estrela,38.70882,-9.15407,Entire home/apt,205,3,216,2025-09-17,1.54,1,119,17,61339/AL
+2220601,Casa da Tomadia beautiful&quiet cottage in Sintra,11328528,Maria Jose,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.82144,-9.40987,Entire home/apt,72,4,75,2025-08-20,0.55,1,155,5,86320 AL
+2226934,Apartment with garden in a villa,11364286,Paulo,Lisboa,Alvalade,38.7507,-9.13511,Entire home/apt,94,3,249,2025-09-01,1.86,2,188,50,19838/AL
+2239346,GreatStay Fanqueiros Guest House 3 Room 203,862470,Great Stay,Lisboa,Santa Maria Maior,38.71135,-9.13616,Private room,126,1,100,2022-12-05,0.73,16,37,0,22927/AL
+2249016,Simple Apartment in Condominum.,7437860,Gerard,Cascais,Alcabideche,38.73496,-9.36963,Entire home/apt,,3,10,2022-08-20,0.10,1,0,0,
+2251675,Alfama - Beco do Belo Studio,867993,Filipe,Lisboa,Santa Maria Maior,38.7117,-9.12667,Entire home/apt,80,3,604,2025-09-18,4.34,1,231,44,579/AL
+2252415,Casa do Candeeiro - Cozy apartment,6815713,Susana,Lisboa,Santa Maria Maior,38.71293,-9.13047,Entire home/apt,72,2,182,2025-09-06,1.31,3,29,18,2042/AL
+2283411,Parede-Cascais Bay View Duplex,11662712,Denise And José,Cascais,Carcavelos e Parede,38.6904,-9.35356,Entire home/apt,170,3,41,2025-09-07,0.30,1,352,3,61833/AL
+2307288,Clean & safe studio appartment in Alfama - SITHOA,9985968,Benjamin,Lisboa,Santa Maria Maior,38.71295,-9.13014,Entire home/apt,75,2,294,2025-08-31,2.12,2,301,2,18428/AL
+2307863,Stylish 2BR Loft w/ Views • Av. Liberdade & Metro,11786589,Nuno,Lisboa,Santo Antnio,38.7201,-9.14417,Entire home/apt,290,4,284,2025-03-21,2.03,1,278,6,13810/AL
+2309835,Large Bairro Alto 2 up to 22guests by Central Hill,2681397,Central Hill Apartments,Lisboa,Santo Antnio,38.71706,-9.14732,Entire home/apt,978,1,296,2025-02-27,2.09,34,0,21,6663AL
+2327858,Luxury Vintage Apartment by MyPlaceforYou,11892078,My Place For You,Lisboa,Avenidas Novas,38.72995,-9.14862,Entire home/apt,180,2,170,2024-11-09,1.62,3,230,2,37558/AL
+2335209,Sintra Charming Country House,11927740,Marta & Cristina,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79587,-9.39593,Entire home/apt,383,5,64,2025-08-01,0.51,2,91,8,11635/AL
+2336040,RM1 - sunny with fantastic river view! FAST WIFI,2396258,Paula & Eduardo,Lisboa,Santa Maria Maior,38.71254,-9.12479,Entire home/apt,438,1,210,2025-09-14,1.54,11,313,17,2167/AL
+2336193,Lisbon Sant'Ana Mouraria 2br apart,3455628,Pedro And Claudia,Lisboa,Arroios,38.71647,-9.13861,Entire home/apt,102,2,501,2025-08-16,3.60,5,315,35,20512/AL
+2338823,Tejo Views - Granny´s Lisbon Apartment,997803,Ana,Lisboa,Marvila,38.74843,-9.10825,Entire home/apt,85,3,95,2025-08-08,0.69,1,361,11,136198/AL
+2347322,NEW! Graça - View Apartment,11988641,Maria,Lisboa,So Vicente,38.71857,-9.13365,Entire home/apt,145,3,569,2025-09-16,4.06,1,278,57,
+2353752,Quintarola de S.Gião,12020437,Lucilina,Torres Vedras,"S.Pedro e Santiago, S.Maria e S.Miguel, e Mataces",39.10317,-9.29211,Private room,,1,0,,,1,0,0,
+2364547,Hidden Gem II in Alfama perfect to explore Lisbon,5894536,Rita,Lisboa,Santa Maria Maior,38.71267,-9.12554,Entire home/apt,81,1,185,2025-08-21,1.32,4,329,9,19790/AL
+2364789,Azenhas do Mar Sintra beach house 1,1271930,Luis,Sintra,Colares,38.84118,-9.45735,Entire home/apt,70,6,47,2025-08-15,0.38,7,173,8,
+2365159,Coração de Lisboa - Alfama Inside,5575715,Eliana,Lisboa,So Vicente,38.71386,-9.12867,Entire home/apt,82,3,202,2025-09-19,1.46,1,148,28,28362 / AL
+2368850,Amazing apart .BAIRRO ALTO 68,136230,David,Lisboa,Misericrdia,38.71034,-9.15081,Entire home/apt,158,1,101,2025-09-12,0.75,6,295,22,81548/AL
+2383655,"Apartamento T2, central",12176634,Casa Das Aguarelas,Mafra,Ericeira,38.9638,-9.41575,Entire home/apt,,3,3,2022-11-13,0.04,3,0,0,
+2385763,Opportunity * available,10746730,Vera,Mafra,Ericeira,38.97225,-9.41608,Entire home/apt,104,7,74,2025-09-06,0.53,1,43,10,30190/AL
+2386685,New! Central!  Metro Rato at your doorstep.,2637774,Francisco,Lisboa,Santo Antnio,38.71932,-9.15511,Entire home/apt,127,3,231,2025-09-05,2.22,3,305,57,63461/AL
+2389066,"Relax & Explore: Family Villa in Sintra, Colares",12204120,Maria João,Sintra,Colares,38.7999,-9.44922,Entire home/apt,,3,13,2021-08-14,0.10,1,264,0,12025/AL
+2393974,"Superb Design & areas, stunning ViewsTop Location",38902405,Idália,Lisboa,Santa Maria Maior,38.71361,-9.13858,Entire home/apt,147,2,736,2025-09-04,5.26,1,220,81,Lisbon Local Accomodation N.º 6340/AL
+2394760,Cheese & Wine | Chiado - Rossio Square 1,4189583,Cheese & Wine,Lisboa,Santa Maria Maior,38.7125,-9.14127,Entire home/apt,130,1,436,2025-09-14,3.09,15,53,52,4303/AL
+2400275,Prime Location for Summer Holiday,12265179,Joanne,Cascais,Cascais e Estoril,38.69037,-9.42294,Private room,,2,30,2025-07-16,0.22,1,0,3,
+2400599,Lupanar de Alfama - with private WC,12266495,Sérgio,Lisboa,Santa Maria Maior,38.70852,-9.13202,Private room,,3,221,2018-10-31,1.59,1,0,0,84951/AL
+2415570,baixa charming apartment downtown,5640635,José,Lisboa,Santa Maria Maior,38.71138,-9.13723,Entire home/apt,180,3,51,2025-09-22,1.19,1,265,25,
+2419436,"3 room apt seaside, pool, garden",12366021,Teresa & August,Cascais,Carcavelos e Parede,38.68602,-9.3499,Entire home/apt,,4,136,2025-09-14,0.99,1,237,16,110507-U-28-Z
+2427728,Country/Beach house: Private room,12231144,Patrícia,Mafra,Mafra,38.94163,-9.34338,Private room,,1,2,2019-08-24,0.02,1,0,0,
+2429823,Top of the Castle Hill,11935469,Bárbara & Tiago,Lisboa,Santa Maria Maior,38.71362,-9.13555,Entire home/apt,,5,208,2025-08-20,1.65,3,0,6,12888/AL
+2437087,Ericeira - Surf & Fisherman,2090008,We Love Our Guests,Mafra,Ericeira,38.96853,-9.41771,Entire home/apt,90,7,77,2025-09-15,0.56,3,243,7,39891/AL
+2446667,Apartment Silver I -Lisbon downtown,10302645,LSH Aparts-Maria,Lisboa,Santa Maria Maior,38.70953,-9.13774,Entire home/apt,145,2,113,2025-09-10,1.02,2,284,17,7289/AL
+2450706,Lisbon central,12531331,Lucia,Lisboa,Misericrdia,38.70805,-9.1456,Entire home/apt,90,2,216,2025-09-15,1.54,2,3,23,
+2454111,"Elegant, Unique Views, all rooms with private WC",12548680,Costa,Lisboa,Santa Maria Maior,38.71317,-9.13477,Entire home/apt,269,4,218,2025-08-24,1.57,1,248,25,8472/AL
+2455699,Villa with pool in the hills 70 km,12558565,Sandra E Joao,Cadaval,Lamas e Cercal,39.1961,-9.0647,Entire home/apt,84,6,107,2025-08-29,0.78,6,144,9,49650/AL
+2458174,Castel & Downtown at your feet...!,4817790,Mónica & Bruno,Lisboa,Santa Maria Maior,38.71506,-9.13597,Entire home/apt,85,3,362,2025-09-20,2.71,2,275,57,
+2458703,Baia Iii,4972896,Rita Morais E Nuno Sameiro,Cascais,Cascais e Estoril,38.69609,-9.41971,Entire home/apt,288,1,96,2025-08-27,0.69,26,65,11,6922/AL
+2461109,Sé Vintage Apartment.,12584679,Fernando,Lisboa,Santa Maria Maior,38.71137,-9.13315,Entire home/apt,297,4,411,2025-09-17,2.94,1,277,49,11875/AL.
+2463024,Casa da Encosta - Hillside cabin near the sea,12550421,Kjersti,Sintra,Colares,38.79355188454106,-9.45559491177825,Entire home/apt,172,2,37,2025-09-01,2.10,1,117,24,144438/AL
+2467437,Rooftop 3 bedroom Apartment w/ terrace,8251644,Miguel,Lisboa,Santo Antnio,38.72394,-9.14851,Entire home/apt,357,2,37,2025-07-12,0.31,2,296,11,4786/AL
+2471985,"Downtown flat, watching catedral.",12641852,João Paulo,Lisboa,Santa Maria Maior,38.71063,-9.13418,Entire home/apt,95,2,653,2025-09-15,4.67,1,331,45,6739/AL
+2476394,Casas da Biquinha - Palácio da Pena,10379875,Casas Da Biquinha,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79652,-9.39206,Entire home/apt,96,1,30,2025-09-19,0.25,21,316,8,9661/AL
+2487363,Belém House,12123730,Mavilde,Lisboa,Belm,38.70104,-9.20213,Entire home/apt,50,1,174,2020-02-13,1.25,1,0,0,
+2491080,Alcântara/Ajuda Appt T3,12749343,Diana,Lisboa,Alcntara,38.70495,-9.18888,Entire home/apt,62,2,14,2020-03-30,0.10,1,0,0,
+2502266,Casa Mar d'Ouro - Historical Center,6925599,Filipa,Lisboa,So Vicente,38.7205,-9.13078,Entire home/apt,69,2,123,2025-08-14,0.91,4,333,17,8860/AL
+2502831,"LxTownHouse, the vintage charm...",12811685,Ana Maria,Lisboa,Arroios,38.72389,-9.13321,Entire home/apt,,5,36,2019-06-24,0.26,2,1,0,21238-AL
+2509341,Boutique Apartments Lisboa - 3-Bedroom Apartment,2001523,Rui,Lisboa,Santa Maria Maior,38.71195,-9.13661,Entire home/apt,131,2,293,2025-05-21,2.24,11,246,15,
+2514197,Cozy duplex with Tagus River view - Safely clean,12869019,Ana & Fátima,Lisboa,So Vicente,38.71362,-9.12755,Entire home/apt,97,3,648,2025-09-09,4.65,3,304,36,8743/AL
+2527949,Moradia romântica c/ pátio e piscina - privacidade,12945039,Rui,Lourinh,Reguengo Grande,39.28833,-9.21787,Entire home/apt,115,7,14,2025-09-03,0.43,1,271,7,
+2530104,Unique view @ Charm Attic!,2574475,Teresa,Lisboa,Arroios,38.71674,-9.13879,Entire home/apt,45,3,152,2018-11-13,1.09,1,83,0,16473/AL
+2535496,In Love with Alfama in Lisbon 3,5680473,Ricky & Diana,Lisboa,Santa Maria Maior,38.713,-9.12695,Entire home/apt,89,2,567,2025-09-09,4.05,2,225,57,24812/AL
+2536555,LocaltravelingAlfama-Great Location. FAST WIFI!!,2396258,Paula & Eduardo,Lisboa,Santa Maria Maior,38.71262,-9.12411,Entire home/apt,878,1,163,2025-09-15,1.18,11,341,16,353/AL
+2543183,Downtown Charming Apartment.,1695029,Gonçalo,Lisboa,Santa Maria Maior,38.71435,-9.13585,Entire home/apt,89,3,486,2025-09-09,3.51,4,198,39,1211/AL
+2543870,A magic place at Sintra by the sea,1271930,Luis,Sintra,Colares,38.79141,-9.47743,Entire home/apt,128,7,15,2025-08-23,0.17,7,177,2,
+2544170,Apartment Bairro Alto,218778,José,Lisboa,Misericrdia,38.71311,-9.14439,Entire home/apt,98,6,61,2025-08-21,0.44,9,273,10,
+2545405,"Historic Cascais D , balcony near beach & bistros",7437890,Paula,Cascais,Cascais e Estoril,38.69988,-9.42304,Entire home/apt,173,3,108,2025-09-04,0.79,5,309,10,AL 23148/AL
+2546001,Beauty of Graça - ancient Lisbon!,3177307,Claudia,Lisboa,So Vicente,38.71735,-9.12798,Entire home/apt,74,2,420,2025-09-06,3.04,4,286,52,3929/AL
+2546685,"Star of Graça, Soul of Lisbon",3177307,Claudia,Lisboa,So Vicente,38.7206,-9.12979,Entire home/apt,69,1,332,2025-09-09,2.38,4,163,60,3813/AL
+2549338,"Lovely Apartment, in Sassoeiros, Oeiras",4817790,Mónica & Bruno,Cascais,Carcavelos e Parede,38.69764,-9.32966,Entire home/apt,109,7,129,2025-08-10,1.31,2,20,16,
+2560291,Oceanfront apartment in town-center,2774672,Herwig,Mafra,Ericeira,38.96349,-9.41818,Entire home/apt,165,4,59,2025-09-06,0.47,10,274,10,11711/AL
+2560563,Underdog Surf House - Pent house,455096,Daniel (Underdog Surf House),Lourinh,Lourinh e Atalaia,39.2619,-9.32935,Private room,125,1,24,2025-08-24,0.17,7,365,3,
+2565601,Apartment Silver II Lisbon downtown,10302645,LSH Aparts-Maria,Lisboa,Santa Maria Maior,38.71115,-9.13609,Entire home/apt,140,3,88,2025-07-25,0.78,2,279,14,7290/AL
+2570787,Central Lisbon Apartment,5944201,Helena,Lisboa,Arroios,38.72054,-9.13778,Entire home/apt,104,3,214,2025-09-16,1.55,1,332,15,
+2582274,* Charming & Cosy. Perfect Location,13222821,Alexandre,Lisboa,Arroios,38.71675,-9.13763,Entire home/apt,178,3,333,2025-03-07,2.40,7,215,6,24033/AL
+2590441,House with Garden in Lisbon,10766652,Ricardo,Lisboa,Belm,38.69915,-9.20497,Entire home/apt,131,3,252,2025-09-07,1.85,1,147,37,646/AL
+2590924,Lisbon deluxe city center flat,3534441,Nuno,Lisboa,Santo Antnio,38.72071,-9.15418,Entire home/apt,146,3,396,2025-09-02,2.85,2,236,53,20265/AL
+2593852,Art Gallery Apartment,12878313,Filipe,Lisboa,Arroios,38.73466,-9.13557,Entire home/apt,170,2,24,2021-11-06,0.17,1,363,0,57179/AL
+2606042,PS LISBON FLATS-Av Liberdade II - Clean&Safe Stamp,5918228,Rita Alexandra,Lisboa,Santo Antnio,38.71927,-9.14281,Entire home/apt,142,2,239,2025-09-21,1.72,7,322,21,3857/AL
+2607296,Cascais Twin 1A - Daydream Portugal,7437890,Paula,Cascais,Cascais e Estoril,38.69726,-9.42244,Entire home/apt,176,3,138,2025-08-30,1.02,5,319,21,AL 23147/AL
+2612002,Casas da Biquinha -  Seteais,10379875,Casas Da Biquinha,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79619,-9.39231,Entire home/apt,82,1,80,2025-09-14,0.59,21,353,20,270AL
+2612285,In Belem Main Street,11926451,Ana,Lisboa,Belm,38.6978,-9.20203,Private room,,2,88,2020-03-13,0.66,10,0,0,77971/AL
+2612392,Casas da Biquinha - Ragaleira,10379875,Casas Da Biquinha,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79622,-9.39226,Entire home/apt,77,1,96,2025-07-19,0.69,21,358,2,264AL
+2623665,Belém Apartment,2990770,Ana,Lisboa,Belm,38.69489,-9.21116,Entire home/apt,,3,96,2020-09-23,0.70,1,0,0,
+2625108,"Alfama, magnificent river view",13444439,Sara,Lisboa,Santa Maria Maior,38.71169,-9.12702,Entire home/apt,,5,138,2023-09-15,0.99,1,264,0,
+2639240,Zambeachouse - Beach & Country,13515154,Zambeachouse,Lourinh,Lourinh e Atalaia,39.26868,-9.31164,Entire home/apt,50,7,2,2022-08-17,0.04,5,204,0,8779/AL
+2640986,Alfama River Sight,13522323,Ângela,Lisboa,Santa Maria Maior,38.7126194,-9.1255707,Entire home/apt,97,4,286,2025-09-20,2.05,2,306,33,76090/AL
+2647029,Donana - A secluded spot in Galamares,13553208,Sofia,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.8009,-9.42083,Entire home/apt,144,4,41,2025-09-07,0.31,2,344,7,12634/AL
+2650290,Wonderful house 10 minutes from Lisbon,13566987,Franco,Oeiras,Carnaxide e Queijas,38.72545,-9.24757,Entire home/apt,,3,14,2021-08-24,0.10,1,0,0,
+2650419,BAIXA COSY - City Center Style,13567546,Liliana,Lisboa,Santa Maria Maior,38.71075,-9.1367,Entire home/apt,189,2,472,2025-09-15,3.44,24,333,47,92/AL
+2655671,Charmoso apartamento Príncipe Real 7054/AL,13560399,Sónia,Lisboa,Misericrdia,38.71265,-9.1521,Entire home/apt,76,5,190,2025-08-11,1.37,1,226,10,7054/AL
+2656016,AUGUSTA RETRO-City Center Style,13567546,Liliana,Lisboa,Santa Maria Maior,38.71048,-9.13844,Entire home/apt,81,2,194,2022-04-10,1.40,24,0,0,26958/AL
+2656084,Central Lisbon Apartment Flat,5684839,Francisco,Lisboa,Santo Antnio,38.71895,-9.14952,Entire home/apt,85,3,484,2025-09-05,3.48,1,290,50,64525AL
+2663575,"WIIGO Sintra, Praia Grande O",9106446,Wiigo,Sintra,Colares,38.81429,-9.47693,Entire home/apt,104,3,81,2025-08-31,0.59,3,355,10,50656/AL
+2670755,Villa in Colares (Sintra),13671412,Rui,Sintra,Colares,38.8119,-9.47231,Entire home/apt,500,4,12,2025-08-23,0.10,1,358,2,14746/AL
+2674964,Apartment in the city center,13695535,Brigida,Lisboa,Santa Maria Maior,38.71328,-9.14227,Entire home/apt,103,2,398,2025-08-17,2.93,2,160,35,19591/AL
+2675912,In2Lisbon – Fernando Pessoa Apartment,7255022,Daniel,Lisboa,Santa Maria Maior,38.71381,-9.13553,Entire home/apt,80,2,580,2025-09-06,4.17,1,189,75,58540/AL
+2676365,Apartamento Sta Catarina,13702446,Joana,Lisboa,Misericrdia,38.70961,-9.15047,Entire home/apt,61,1,412,2025-09-01,2.96,1,313,38,47292/AL
+2676889,Lisbon Storytellers - Near Alfama,11924532,Diogo & Filipa,Lisboa,So Vicente,38.71549,-9.12278,Entire home/apt,78,3,340,2025-08-31,2.45,7,31,38,30023/AL
+2678093,Tagus' Windows,13712027,Johanson,Lisboa,Parque das Naes,38.75758,-9.10064,Entire home/apt,128,2,79,2025-08-02,0.57,1,354,5,113775/AL
+2680922,Ericeira Portugal Villa  with Pool 111,3327663,Rui,Mafra,Carvoeira,38.93159,-9.40854,Entire home/apt,315,4,1,2016-09-11,0.01,15,303,0,37811/AL
+2684366,STUDIO 3 Príncipe Real,4341539,The 3 Sisters Lisbon,Lisboa,Misericrdia,38.71437,-9.14821,Entire home/apt,104,4,59,2025-06-03,0.43,9,89,14,59641/AL
+2684458,PEACOCK Príncipe Real,4341539,The 3 Sisters Lisbon,Lisboa,Misericrdia,38.71467,-9.14716,Entire home/apt,106,4,77,2025-09-05,0.55,9,89,18,59639/AL
+2685942,Large 5 bedroom Apartment w/ Spa Bath,8251644,Miguel,Lisboa,Santo Antnio,38.72511,-9.147,Entire home/apt,500,2,223,2025-09-07,1.63,2,336,70,4947/AL
+2691697,The Center of Lisbon - Mouraria,13775858,Antonio,Lisboa,Santa Maria Maior,38.71653,-9.13287,Entire home/apt,45,3,129,2025-09-19,1.03,1,172,33,17563/AL
+2693907,2-Bedroom Apart with Garden in the Historic Centre,8199985,Portas Do Sol,Lisboa,Santa Maria Maior,38.71108,-9.13337,Entire home/apt,238,2,24,2025-06-13,0.18,23,279,4,1836/AL
+2700537,LUMIÈRE Príncipe Real,4341539,The 3 Sisters Lisbon,Lisboa,Misericrdia,38.71626,-9.14778,Entire home/apt,137,4,68,2025-09-03,0.49,9,69,12,59637/AL
+2700676,VITTORIA Príncipe Real,4341539,The 3 Sisters Lisbon,Lisboa,Misericrdia,38.71435,-9.14887,Entire home/apt,124,4,52,2025-07-20,0.37,9,92,8,59634/AL
+2702557,Country House near Lisbon,13830813,Suzana,Arruda Dos Vinhos,Arranh,38.9794,-9.11864,Entire home/apt,,1,6,2023-07-25,0.05,2,0,0,
+2704476,Fado in Bairro Alto,33252155,Priscilia,Lisboa,Misericrdia,38.71271,-9.14379,Entire home/apt,158,3,61,2025-08-05,0.44,14,55,2,1654/AL
+2704492,Premium ParedeFlats.com in Lisbon,6926994,Jorge,Cascais,Carcavelos e Parede,38.69042,-9.3555,Entire home/apt,94,2,23,2022-03-27,0.17,2,162,0,
+2707858,Lisboa Vida Boa 4 charme & terrace,1654712,Susanna,Lisboa,Arroios,38.71917,-9.1372,Entire home/apt,144,3,201,2025-08-01,1.45,3,178,20,2354/AL
+2712111,Lisboa Vida Boa 5 charme & terrace,1654712,Susanna,Lisboa,Arroios,38.71917,-9.1372,Entire home/apt,117,3,164,2025-08-11,1.18,3,294,21,1476/AL
+2712972,Amazing view apartment with Parking,13884017,Manuel,Oeiras,"Algs, Linda-a-Velha e Cruz Quebrada-Dafundo",38.70137,-9.23476,Private room,119,1,91,2025-07-11,0.66,1,309,1,
+2715022,GREEN AVILA with new windows and parking,2372087,Albertino,Lisboa,Arroios,38.73508,-9.14201,Entire home/apt,106,3,71,2025-09-19,0.55,58,341,15,
+2716828,Cheese & Wine | Sra. do Monte - Viewpoint 2,4189583,Cheese & Wine,Lisboa,Arroios,38.7194,-9.13347,Entire home/apt,84,1,250,2025-08-28,1.80,15,80,24,4287/AL
+2722695,good wave,5186877,Maria,Mafra,Ericeira,38.96109,-9.41049,Private room,47,2,78,2025-09-13,0.57,1,188,11,
+2735383,Estoril TOP,13997379,March,Cascais,Cascais e Estoril,38.70005,-9.38067,Entire home/apt,75,4,18,2022-07-12,0.13,1,363,0,32327/AL
+2740951,A calm chalet with pool in Sintra,2136909,Pedro,Sintra,Colares,38.80618,-9.47194,Entire home/apt,135,1,376,2025-08-24,2.97,3,300,12,17354/AL
+2752463,Apartamento Clássico,14079161,Henrique,Lisboa,Santo Antnio,38.71667,-9.14353,Entire home/apt,122,3,178,2025-09-14,1.28,3,113,29,68387/AL
+2756034,Quinta de Alamgra,14097607,Vitor,Torres Vedras,Carvoeira e Carmes,39.07109,-9.1801,Entire home/apt,102,3,10,2025-08-24,0.07,1,350,2,17825/AL
+2758704,ART-DECO APARTMENT,14079161,Henrique,Lisboa,Santo Antnio,38.71587,-9.14601,Entire home/apt,108,3,181,2025-09-18,1.30,3,88,22,
+2759584,"Elegant cozy, a gem in Chiado",1416183,Fadoflats,Lisboa,Santa Maria Maior,38.71292,-9.14217,Entire home/apt,136,2,246,2025-08-08,1.77,9,124,28,3682/AL
+2761051,A Mouros House with swimming pool | Ericeira,14121575,Hugo,Mafra,Ericeira,38.97423,-9.39927,Entire home/apt,299,4,15,2025-08-29,0.20,2,263,2,3660/AL
+2769704,Charming apartment at Ericeira,14164030,Vanessa,Mafra,Ericeira,38.96738,-9.41971,Entire home/apt,110,7,25,2025-07-30,0.18,8,337,3,32914/AL
+2783329,"Artist Studio - Alfama Old Town, River View, Metro",4419386,Diana,Lisboa,So Vicente,38.71345,-9.1256,Entire home/apt,128,4,305,2025-09-08,2.23,5,67,32,5411/AL
+2783445,"""Lisbon Story"" Chiado",14243081,Raquel,Lisboa,Santa Maria Maior,38.70942,-9.13894,Entire home/apt,128,3,236,2025-03-18,1.70,2,255,5,19286 /AL
+2784611,Apt in historical Bairro Alto - Air-conditioning,14243164,Pedro,Lisboa,Misericrdia,38.711723,-9.145316,Entire home/apt,119,3,204,2025-06-16,1.47,1,254,14,10556/AL
+2792438,"The BEST - in ""Fashion"" Bairro Alto",33252155,Priscilia,Lisboa,Santa Maria Maior,38.71358,-9.14051,Entire home/apt,139,4,47,2025-08-23,0.34,14,106,4,1475/AL
+2793920,Renovated studio in the middle of Alfama,14080718,Benjamin,Lisboa,Santa Maria Maior,38.71226,-9.1269,Entire home/apt,76,3,482,2025-09-14,3.48,4,223,50,44660/AL
+2797146,Charming at Ericeira-Casa da Avó II,14164030,Vanessa,Mafra,Ericeira,38.96677,-9.41846,Entire home/apt,90,7,18,2023-10-22,0.15,8,0,0,30963/AL
+2802284,Nice private room in a House ocean view!,14310777,Camila,Mafra,Ericeira,38.96949,-9.41501,Private room,,15,0,,,3,364,0,6679/AL
+2806399,House in Campo de Ourique,14355158,André,Lisboa,Campo de Ourique,38.71773,-9.16217,Entire home/apt,79,3,128,2025-09-07,0.93,1,337,6,65165/AL
+2808546,Feeling Lisbon—Upscale Apartment on Prince Real,3433772,Manuel,Lisboa,Misericrdia,38.71401,-9.15161,Entire home/apt,150,3,367,2025-08-31,2.65,8,335,25,33186/ AL
+2809774,Bairro Alto - Lisbon in a week II,3699511,Dolores,Lisboa,Misericrdia,38.7142,-9.1458,Entire home/apt,85,3,538,2025-09-11,3.88,2,229,50,29180/AL
+2842357,Balcony with breathtaking sea view,14538441,Carapeto,Mafra,Carvoeira,38.95187,-9.41323,Entire home/apt,115,4,38,2025-08-08,0.31,1,297,3,
+2847440,Design Apartment with River View in Alfama,8298637,Courtesy,Lisboa,Santa Maria Maior,38.70994,-9.13081,Entire home/apt,225,2,462,2025-09-06,3.33,9,287,65,14856/AL
+2874687,Gloria*apART,14693284,Mmm,Lisboa,Santo Antnio,38.71579,-9.14482,Entire home/apt,60,4,257,2019-07-21,1.85,1,145,0,
+2875357,"CHIADO, LISBON * MAINROOM APARTMENT * BAIXA",14696745,Ricardo,Lisboa,Santa Maria Maior,38.71164,-9.14196,Entire home/apt,147,3,240,2025-09-16,1.76,2,177,10,13273/AL
+2897704,"moradia tipica, no pinhal do banzão",14810113,Marta,Sintra,Colares,38.8184,-9.45575,Entire home/apt,250,7,7,2022-08-27,0.06,1,362,0,
+2900964,Sete Colinas Apartment,14826102,Emma & José,Lisboa,Arroios,38.7182,-9.13938,Entire home/apt,147,3,66,2025-05-28,0.49,1,242,2,
+2917966,CAT's: Bright in city center w/view,14847119,Catarina,Lisboa,Santo Antnio,38.71597,-9.14567,Entire home/apt,110,2,540,2025-09-19,3.91,2,268,62,1268/AL
+2918316,Flat at Graça (old part of Lisbon),8129697,Silvia E Ana,Lisboa,So Vicente,38.71842,-9.13165,Entire home/apt,,5,27,2017-09-08,0.20,2,0,0,37566/AL
+2922866,Lisbon Secret Charming 4 rooms Baixa flat,14402857,Rex,Lisboa,Santa Maria Maior,38.7103,-9.13623,Entire home/apt,258,1,162,2025-07-26,1.18,4,322,21,18527/AL
+2930208,Cottage in a small village near Sintra,8155312,Maria,Sintra,So Joo das Lampas e Terrugem,38.84334,-9.42817,Entire home/apt,200,7,21,2021-08-02,0.15,1,362,0,1120/AL
+2931577,Lisbon Lifestyle House,14969802,António & Raquel,Lisboa,Misericrdia,38.71121,-9.14837,Entire home/apt,100,120,655,2025-07-01,4.75,1,91,2,14729/AL
+2940051,Alfama Terrace Apart First Floor With Historic Notes and AC,13750296,Anabela,Lisboa,Santa Maria Maior,38.71188432205269,-9.130743214459315,Entire home/apt,345,3,443,2025-09-19,3.24,17,335,45,51936/AL
+2945967,Cozy 1 room apartment in quiet area,2083563,Manuel,Lisboa,Belm,38.70655,-9.20925,Entire home/apt,1216,1,1,2015-07-02,0.01,3,365,0,
+2962872,Vila with Pool and Ocean view 1,15120803,Martina,Mafra,Ericeira,38.98378,-9.41484,Private room,74,1,29,2025-09-14,0.22,7,333,6,9273/2105AL
+2963488,Modern house with private pool near the beach,13602621,Vila,Lourinh,Lourinh e Atalaia,39.27513,-9.32259,Entire home/apt,,5,4,2021-08-29,0.03,1,0,0,27528/AL
+2965047,Lisbon Martim Moniz Apartment,15129678,Pedro,Lisboa,Arroios,38.71709,-9.13625,Entire home/apt,81,2,177,2025-08-31,2.21,2,333,25,140232/AL
+2965623,Charming apartment downtown Lisbon,14633439,Paolo,Lisboa,Estrela,38.70809,-9.15494,Entire home/apt,138,2,102,2025-09-15,0.75,1,101,19,544494/AL
+2966829,Lisboa Portugal Final Champions,15137301,Pedro,Lisboa,Campo de Ourique,38.71783,-9.15706,Entire home/apt,,2,0,,,1,0,0,
+2966851,Oversize Suite  in Cascais center,15137541,Fernanda,Cascais,Cascais e Estoril,38.70005,-9.41961,Private room,60,2,484,2025-08-16,3.52,3,326,27,
+2968200,"Mimo of Graça, top of the hill!",3177307,Claudia,Lisboa,So Vicente,38.71933,-9.13118,Entire home/apt,68,2,380,2025-09-13,2.76,4,179,59,3698/AL
+2969426,Apartamento com piscina perto da praia e do campo,1290773,Vitor,Lourinh,Lourinh e Atalaia,39.27157,-9.33165,Entire home/apt,,5,4,2023-08-19,0.04,1,233,0,
+2972048,Villa with Pool and Ocean view 2,15120803,Martina,Mafra,Ericeira,38.98538,-9.41319,Private room,73,4,40,2025-09-05,0.30,7,328,3,9273/2015AL
+2972233,BE Fully Renovated | Central | Private Patio | A/C,1029524,Seven Hills Apartments,Lisboa,Misericrdia,38.7115,-9.14621,Entire home/apt,206,1,485,2025-09-17,3.52,21,318,27,142/AL
+2976979,Great apartment in Lisbon-Cascais area,15183771,Joana & Pedro,Cascais,So Domingos de Rana,38.71378,-9.32976,Private room,72,1,1,2022-04-17,0.02,1,365,0,
+2979011,"Lisbon, Champions League Final",15194675,Luís,Lisboa,Arroios,38.72881,-9.13492,Entire home/apt,2000,1,0,,,1,365,0,
+2981366,Cascais 3 bedrooms pool in Vila Gandarinha,15206801,Jorge,Cascais,Cascais e Estoril,38.6954,-9.42965,Entire home/apt,350,4,112,2025-08-30,0.83,1,277,14,49720/AL
+2982207,Loft old quarter of Lisbon - ALFAMA,15184291,Sandra,Lisboa,Santa Maria Maior,38.71257,-9.12577,Entire home/apt,85,3,753,2025-09-08,5.55,1,221,80,1334/AL
+2984055,CASCAIS ZENTRUM Cozy Calm Light Apartment Terrace,15212396,Carola,Cascais,Cascais e Estoril,38.70133,-9.42615,Entire home/apt,,7,5,2017-10-19,0.05,2,0,0,
+2985884,CASA  JUNTO  À  PRAIA  COM  JARDIM,15225618,Ana,Lourinh,Lourinh e Atalaia,39.26661,-9.3309,Entire home/apt,,5,3,2017-06-15,0.02,3,363,0,
+2988710,ESTÚDIO COM TERRAÇO E VISTA DE MAR,15225618,Ana,Lourinh,Lourinh e Atalaia,39.26542,-9.33113,Entire home/apt,72,5,10,2023-08-13,0.08,3,28,0,
+2988857,CASINHA JUNTO À PRAIA COM JARDIM,15225618,Ana,Lourinh,Lourinh e Atalaia,39.2659,-9.32983,Entire home/apt,,3,11,2022-09-25,0.08,3,359,0,
+2994700,Amazing river view studio registo 21952/AL,3665015,André,Lisboa,So Vicente,38.71858,-9.12354,Entire home/apt,58,2,347,2025-08-24,2.53,2,345,26,21955/AL
+2995142,Tiny sunny apartment and balcony with river view,3665015,André,Lisboa,So Vicente,38.71794,-9.12314,Entire home/apt,70,2,354,2025-08-10,2.57,2,350,31,21955/AL
+2995311,Nº4 ORIENTE DNA COSY STUDIO 4 BY W2Lx,15262500,Dna,Lisboa,Parque das Naes,38.76977,-9.10317,Entire home/apt,120,1,141,2025-02-25,1.05,23,232,4,19688/AL
+2997081,En-suite no centro de Cascais,15137541,Fernanda,Cascais,Cascais e Estoril,38.69997,-9.41976,Private room,53,2,511,2025-08-29,3.74,3,350,55,
+3001828,Quiet apartment in Central Lisbon,15300034,Gustavo,Lisboa,Penha de Frana,38.73355,-9.13037,Private room,,3,87,2018-05-12,0.63,1,0,0,
+3004386,Charme no coração da cidade,15311074,Vilma,Lisboa,Misericrdia,38.70968,-9.14508,Entire home/apt,90,3,291,2025-09-11,2.38,1,266,45,
+3005725,Champions league apartment,15317548,João,Lisboa,So Domingos de Benfica,38.75498,-9.16964,Entire home/apt,,1,0,,,1,0,0,
+3009285,Óptimo quarto no Centro Histórico de Lisboa,9021724,Carla,Lisboa,Santa Maria Maior,38.71287,-9.13683,Private room,68,2,234,2025-09-19,2.14,2,59,30,29990
+3009519,"LTCascais, sunny suite,  quiet setting, Cascais",15337082,Delfina,Cascais,Cascais e Estoril,38.71278,-9.44923,Private room,34,1,109,2019-09-20,0.79,1,263,0,
+3013088,Studio with River View in Lisbon,4383462,Cláudia Alexandra,Lisboa,Misericrdia,38.70915,-9.15165,Entire home/apt,97,3,767,2025-09-21,5.56,1,88,81,66585/2018
+3014292,casa rústica entre a serra e o mar,14896962,Diamantino,Sintra,Colares,38.79316,-9.45472,Entire home/apt,91,2,21,2025-03-11,0.21,2,311,1,38928/AL
+3016919,"Flat in Belem main street, 20min from the beach",11926451,Ana,Lisboa,Belm,38.69776,-9.20234,Entire home/apt,,2,27,2019-09-10,0.22,10,0,0,77970/AL
+3021286,Cosy Wooden House,4123429,Chrystalina,Sintra,Colares,38.79483,-9.46967,Entire home/apt,,3,87,2022-09-22,0.64,2,0,0,
+3029320,Casa Star - 2 bedroom apt with pool near Ericeira,331391493,Alojoeste,Mafra,Carvoeira,38.9448127746582,-9.398388862609863,Entire home/apt,81,3,153,2025-09-05,1.13,81,333,11,
+3031831,Apartamento Gandarinha junto ao mar,12635550,Lucrecia,Cascais,Cascais e Estoril,38.69271,-9.42735,Entire home/apt,197,2,25,2025-09-17,0.18,2,357,2,72009/AL
+3031901,"Camões Cool Loft, at Chiado",3250665,The Blue House,Lisboa,Misericrdia,38.71175,-9.14378,Entire home/apt,89,1,316,2025-08-28,2.30,12,111,11,22730/AL
+3034991,"Villa  in Sintra,pool, lovely views",15458565,Nicole,Sintra,So Joo das Lampas e Terrugem,38.88776,-9.34965,Entire home/apt,330,3,67,2025-09-07,0.50,1,339,6,68054/AL.
+3036067,Casa Limoeiro,15462808,Luís,Lisboa,Campo de Ourique,38.71934,-9.16351,Private room,,3,17,2019-10-09,0.19,4,0,0,
+3039972,Lisbon House.pt,14851217,Lisbon,Lisboa,Misericrdia,38.71107,-9.1515,Entire home/apt,180,2,76,2025-09-15,0.55,1,257,8,
+3041576,17thcent.house between sea&mountain,15486693,Ana,Sintra,Colares,38.79833,-9.44789,Private room,38,2,399,2025-09-18,2.91,1,348,13,83939/AL
+3041964,St Vicent Little Home,1837782,Manuela,Lisboa,So Vicente,38.71902,-9.1244,Entire home/apt,103,3,204,2025-09-14,1.50,1,167,29,
+3041992,Beautiful Studio in Alfama w/  AC Heating & Washer,5691663,Alexandra Pedro And Team,Lisboa,Santa Maria Maior,38.71108,-9.1291,Entire home/apt,111,2,416,2025-09-13,3.02,114,326,58,11327/AL
+3042191,Enjoy Lisbon Downtown,15490565,Vitor,Lisboa,Santa Maria Maior,38.7126,-9.13471,Entire home/apt,80,3,478,2025-09-07,3.47,1,330,45,46639/AL
+3042444,The Lisbon Home,15491838,Margarida,Lisboa,Alvalade,38.75093,-9.14211,Entire home/apt,152,28,21,2023-06-29,0.16,3,70,0,49888/AL
+3045609,TRV1 - Charm in historic Alfama with A/C,2396258,Paula & Eduardo,Lisboa,Santa Maria Maior,38.7128,-9.12617,Entire home/apt,348,1,187,2025-07-14,1.40,11,352,10,14753/AL
+3046443,Villa Mastlo Your Dream Seaside Retreat,15511451,Marian,Torres Vedras,So Pedro da Cadeira,39.06388,-9.41594,Entire home/apt,308,2,36,2025-08-01,0.26,1,300,8,11009/AL
+3047467,Estadio da Luz - Lisboa,15515875,Frederico,Lisboa,So Domingos de Benfica,38.75692,-9.1784,Entire home/apt,,3,54,2017-04-16,0.39,1,0,0,
+3047535,Cousy place in Flowers neighborhood,5269551,Joana,Lisboa,Estrela,38.71368,-9.15443,Entire home/apt,270,2,3,2022-11-06,0.02,2,364,0,
+3051566,No Coração de Lisboa - Localização Top!,15535638,Adriana,Lisboa,Santo Antnio,38.71746,-9.1439,Entire home/apt,,5,252,2020-10-26,1.83,1,0,0,34946/AL
+3051898,Beautiful view apartment Central + AIR Conditioner,3791922,Miguel,Lisboa,Santo Antnio,38.71679,-9.14686,Entire home/apt,93,3,305,2025-08-16,2.21,2,317,18,31185/AL
+3057517,Luxury house w/pool+jacuzzi+games,15563362,Rita,Mafra,Ericeira,38.95672,-9.41284,Entire home/apt,320,3,93,2025-08-24,0.74,2,357,7,5063/AL
+3059671,Over the rooftops - 3 br apartment,14730313,Sandra,Mafra,Ericeira,38.96497,-9.41723,Entire home/apt,220,2,169,2025-09-10,1.24,1,84,3,42639/AL
+3061212,Great View and Location in Lisbon! - Graça,3946334,Rita,Lisboa,So Vicente,38.72011,-9.12599,Entire home/apt,114,3,255,2025-09-20,1.85,1,290,41,47206/AL
+3063332,Luxury Apartment- Stunning sea view,15563362,Rita,Mafra,Ericeira,38.95774,-9.41283,Entire home/apt,180,3,39,2025-08-26,0.30,2,351,4,81644/AL
+3063405,Camões Lounge Apartment w/Courtyard,15580486,Santos Family,Lisboa,Misericrdia,38.71049,-9.15003,Entire home/apt,111,3,550,2025-09-20,3.99,3,321,29,Legally registered as a short term rental: 11918/AL
+3064031,Fantastic house in Estoril,15511266,João,Cascais,So Domingos de Rana,38.71088,-9.36436,Entire home/apt,190,7,11,2021-08-10,0.08,1,362,0,
+3065980,Historic Lisbon with Great Views & Indoor Parking,3494807,Ana,Lisboa,So Vicente,38.72007,-9.12827,Entire home/apt,100,3,465,2025-09-11,3.37,1,240,42,14158/AL
+3067248,Apartment with a view over Tagus,15609407,Sofia Alexandra,Lisboa,Estrela,38.711,-9.16033,Entire home/apt,,60,119,2020-03-26,0.86,1,0,0,33227/AL
+3069298,Amoreiras Retro Luxury Apartment,1117439,Tiago,Lisboa,Santo Antnio,38.72448,-9.15336,Entire home/apt,169,5,47,2025-09-10,0.43,1,176,5,
+3071513,"Lv Premier Baixa CR2- lift, ac, center, balcony",181902,Jose Luz,Lisboa,Santa Maria Maior,38.71144,-9.13748,Entire home/apt,378,1,199,2025-09-08,1.45,19,307,24,89827/AL
+3072042,Wander Winding Streets in the Heart of Historic Alfama,213556525,Lisbon Hideouts,Lisboa,Santa Maria Maior,38.71254,-9.12614,Entire home/apt,96,3,229,2025-08-21,1.66,7,322,18,61065/AL
+3073211,Charming townhouse in Alfama,3414430,Tania,Lisboa,So Vicente,38.7159309387207,-9.131604194641113,Entire home/apt,,2,147,2025-04-17,1.07,1,0,5,17730/AL
+3074112,Cosy Flat with Lovely Views and 2min from Rossio.,1312785,Juan,Lisboa,Arroios,38.71652,-9.14003,Entire home/apt,98,3,36,2024-08-20,0.30,12,324,0,4888/AL
+3078123,Champions habitacion Lisboa 3noches,15665018,Lisbon,Lisboa,Santo Antnio,38.72363,-9.1502,Private room,,1,0,,,1,0,0,
+3081806,New!! Bright Mordern flat in the heart of Lisbon,15668566,Elsa,Lisboa,Santo Antnio,38.71982,-9.1434,Entire home/apt,106,3,404,2025-09-16,2.98,1,305,52,38111/AL
+3082012,Apartamento junto Avenida Liberdade,15682856,Inês,Lisboa,Santo Antnio,38.72242,-9.14833,Entire home/apt,85,3,619,2025-09-15,4.49,3,119,67,4907/AL
+3085849,Casa Star - Studio with Sunny Deck and Pool,331391493,Alojoeste,Mafra,Carvoeira,38.944679260253906,-9.398260116577148,Entire home/apt,63,3,158,2025-07-19,1.17,81,327,6,
+3086039,Promo! Casa Das Olarias (11/AL),15702462,Rita Gustavo E André,Lisboa,Santa Maria Maior,38.71748,-9.13439,Entire home/apt,66,2,524,2025-09-11,3.81,2,162,47,11/AL
+3088232,Suite Estoril near beaches and train. Only women,15708464,Josefina,Cascais,Cascais e Estoril,38.70739,-9.39347,Private room,47,7,37,2025-08-06,0.30,1,252,10,
+3093450,Quinta do Adagio - Casa da Noz,15732493,Ricardo,Sintra,Colares,38.80275,-9.44428,Entire home/apt,119,2,334,2025-09-07,2.43,2,333,42,
+3094327,Chiado - TwoTerraces Scenic view- AC-3Bedrs&3baths,13750296,Anabela,Lisboa,Misericrdia,38.70940723187788,-9.146338820457455,Entire home/apt,690,3,486,2025-09-10,3.56,17,338,42,51951/AL
+3094598,Final Champions League,15480817,Francisco,Lisboa,So Domingos de Benfica,38.7538,-9.17884,Private room,,1,0,,,1,0,0,
+3095699,Comfortable Rooms near Benfica/Amadora/Lisboa,653701,Carina,Amadora,guas Livres,38.7439,-9.2072,Private room,31,2,56,2025-06-30,0.41,2,338,7,162778/AL
+3097463,Sinta o Conforto e Charme da Baixa,14243081,Raquel,Lisboa,Santo Antnio,38.7189,-9.14281,Entire home/apt,120,3,79,2024-04-19,0.62,2,97,0,19287 / AL
+3097810,Vintage chic romantic cosy cottage,8952596,Carole,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79607,-9.39374,Entire home/apt,130,2,548,2025-09-07,4.05,2,165,49,8623/AL
+3099691,Ribeira Beach Apartment in Cascais,688914,Luis,Cascais,Cascais e Estoril,38.69771,-9.42098,Entire home/apt,146,1,13,2025-08-31,0.12,30,4,1,17223/AL
+3101100,The Charm of Peace,15767260,Diogo,Lisboa,Misericrdia,38.71156,-9.15269,Entire home/apt,120,3,110,2025-06-30,0.80,1,338,12,
+3104053,Appartement terrasse à campo de ourique LISBONNE,4967811,Victor,Lisboa,Campo de Ourique,38.7204,-9.17047,Entire home/apt,,7,0,,,1,0,0,
+3104384,Casa Encarnada XVIIIth century + Swimmg pool 18x6m,15782623,Hervé,Cadaval,Peral,39.26327,-9.05618,Entire home/apt,200,3,0,,,2,362,0,
+3104824,FADO in BAIRRO Alto,33252155,Priscilia,Lisboa,Misericrdia,38.71229,-9.14381,Entire home/apt,112,3,24,2023-10-02,0.18,14,21,0,1840/AL
+3110724,Principe Real - Lisbon Light,15809356,Francisco,Lisboa,Santo Antnio,38.71666,-9.14682,Entire home/apt,,2,261,2020-02-19,1.92,1,0,0,22093/AL
+3113751,Bedroom with shared bathroom,14756808,André,Odivelas,Odivelas,38.79947,-9.18086,Private room,60,1,16,2025-06-02,0.12,2,339,3,
+3113929,habitaciones final champions league,15822805,Nelson,Cascais,Alcabideche,38.72836,-9.3769,Private room,150,1,0,,,1,365,0,
+3114485,Quiet apartment downtown Lisbon,15825488,Tiago,Lisboa,Estrela,38.71491,-9.15459,Entire home/apt,,3,73,2018-01-08,0.54,1,0,0,
+3114750,A Great View in Town,15821540,Maria,Lisboa,Arroios,38.72228,-9.13873,Entire home/apt,383,3,71,2025-08-08,0.54,1,320,8,2152/AL
+3115086,Apartamento a 600m Estádio da Luz,15824276,Fernando,Lisboa,Campolide,38.73822,-9.16375,Private room,,1,0,,,1,0,0,
+3120473,Perfect view near the castle,1667690,Chloe,Lisboa,Santa Maria Maior,38.71192,-9.13505,Entire home/apt,252,2,57,2024-10-13,0.43,1,88,1,70286/AL
+3120671,Design bungalows in Portugal,15853111,Josephine,Lourinh,Lourinh e Atalaia,39.27919,-9.31002,Entire home/apt,160,1,9,2023-09-07,0.08,1,350,0,
+3121008,Champions league alquile habitacion,15854447,Diana,Lisboa,Marvila,38.74108,-9.11397,Private room,150,1,0,,,1,365,0,
+3121499,Fully Equipped Flat in Lisbon.  Luxury !,2101702,João,Lisboa,So Domingos de Benfica,38.75612129695786,-9.176780544614774,Entire home/apt,145,4,155,2025-08-30,1.13,13,234,12,42477/AL
+3121726,Guia Acacias. Spacious and bright.,688914,Luis,Cascais,Cascais e Estoril,38.69846,-9.44315,Entire home/apt,138,1,11,2025-07-13,0.10,30,296,2,8541/AL
+3121788,"Chiado ""Loft"" 6 Stylish Place",4043364,Pedro,Lisboa,Misericrdia,38.71,-9.14766,Entire home/apt,158,2,707,2025-09-19,5.14,24,307,66,
+3124300,Great apt in historical city center,76127721,Nuno,Lisboa,Santa Maria Maior,38.71482,-9.13485,Entire home/apt,131,3,203,2025-09-05,1.51,26,353,35,85885/AL
+3124377,Rooms Lisbon UEFA Chapions League,15869678,Antonio,Lisboa,Santo Antnio,38.72716,-9.14464,Private room,,1,0,,,1,0,0,
+3128148,"Amazing spacious home, 5 BR, near beach and golf",3321222,Marilia,Sintra,Colares,38.81218,-9.44523,Entire home/apt,510,4,46,2025-09-07,0.51,1,249,11,141028/AL
+3132933,Casa da Avenida III Lisboa,15908646,Margarida,Lisboa,Arroios,38.73503,-9.13471,Entire home/apt,312,2,42,2025-07-12,0.34,4,197,4,2478
+3133980,ALFAMA FLAT 1 !,6474940,António,Lisboa,Santa Maria Maior,38.71333,-9.12742,Entire home/apt,,3,210,2024-11-01,1.53,6,0,3,
+3134497,Suit Little Prince single room with pool and spa.,15916831,Avani,Sintra,"Almargem do Bispo, Pro Pinheiro e Montelavar",38.82647,-9.2756,Private room,85,1,78,2025-09-16,0.77,9,213,21,127602/AL
+3134543,"Best view of Ericeira.
+In front of Ribeira d'Ilhas",15916572,Heinz Oliver,Mafra,Ericeira,38.98502,-9.41855,Entire home/apt,168,3,57,2025-08-17,0.42,1,318,10,
+3137406,Cozy Flat w/private entrance @ Graça! NEW DECO,1657560,Hervé & Manuela,Lisboa,So Vicente,38.716885,-9.125958,Entire home/apt,90,3,187,2025-09-12,1.51,7,228,15,19860/AL
+3137416,Sta Clara's Riverview Studio@Graça. New Deco!,1657560,Hervé & Manuela,Lisboa,So Vicente,38.716862,-9.125975,Entire home/apt,105,3,269,2025-09-05,1.97,7,251,29,19859/AL
+3137482,Chiado Loft 7 with Patio!,4043364,Pedro,Lisboa,Misericrdia,38.71121,-9.14842,Entire home/apt,177,2,685,2025-09-21,4.98,24,307,71,
+3138696,Casa do Terraço & Piscina 1 km Ericeira máx.4px,15937114,Maria,Mafra,Ericeira,38.96026,-9.39615,Entire home/apt,45,4,130,2025-09-15,1.05,6,177,11,4574/AL
+3139256,NINHO DE BELÉM,15240356,Maria,Lisboa,Alcntara,38.70195,-9.19069,Entire home/apt,373,7,2,2015-08-15,0.02,1,365,0,
+3140936,Casa Pôr-do-Sol & Piscina 1km Ericeira 2-8 px,15937114,Maria,Mafra,Ericeira,38.96032,-9.39567,Entire home/apt,79,4,89,2025-09-11,0.66,6,227,6,4574/AL
+3152419,Sunny & cozy 70 m2 apart with fantastic Ocean View,9313237,José Manuel,Cascais,Cascais e Estoril,38.70275,-9.43831,Entire home/apt,142,5,60,2025-08-30,0.53,5,156,7,26020/AL
+3161827,Style and views over Lisbon!,4856093,Philippe,Lisboa,So Vicente,38.71603,-9.1314,Entire home/apt,135,3,205,2025-09-13,1.52,1,182,23,41195/AL
+3167172,Santa Beach House - Shared Room,16064300,Ricardo,Torres Vedras,Silveira,39.1335,-9.37923,Shared room,19,1,54,2025-08-26,0.54,3,41,7,
+3167576,★Hortenses Loft★Quick Access to Lisbon & Cascais,16066446,Teresa & Francisco,Cascais,Cascais e Estoril,38.6964,-9.3697,Entire home/apt,107,3,96,2025-09-15,0.71,2,351,8,20642/AL
+3171436,Alfama District Apartments - S. Miguel,8853395,Beathome,Lisboa,Santa Maria Maior,38.70889,-9.12887,Entire home/apt,87,1,6,2022-11-09,0.06,6,345,0,82498/AL
+3172701,Lisbon duplex ❤️ best city view,15268594,Inês,Lisboa,So Vicente,38.71944,-9.13099,Entire home/apt,98,3,194,2025-09-17,1.49,1,105,46,61500/AL
+3175530,Charming Santos,16102810,João,Lisboa,Estrela,38.70834,-9.15609,Entire home/apt,104,5,0,,,1,0,0,
+3176989,★Sao Pedro Vila★Ideal for Families★2min Walk Beach,16066446,Teresa & Francisco,Cascais,Cascais e Estoril,38.69558334350586,-9.371720314025879,Entire home/apt,300,4,53,2025-08-27,0.39,2,226,8,20642/AL
+3178585,"SAO PEDRO, sleeps 30",2372087,Albertino,Lisboa,Arroios,38.72551,-9.1361,Entire home/apt,462,3,188,2025-09-15,1.41,58,246,27,
+3180821,"Confort apartmt GFl, Sintra garden and ocean view",16128941,Katia,Sintra,Colares,38.78638,-9.47609,Entire home/apt,259,6,9,2025-08-25,0.10,1,322,2,
+3183808,"Best Location, Modern Apt - Chiado",16141542,Antonio,Lisboa,Santa Maria Maior,38.71287,-9.1424,Entire home/apt,130,2,467,2025-09-07,3.45,1,281,46,26470/AL
+3185188,SantoSweethome 4B Lisboa,10487625,Jorge,Lisboa,Misericrdia,38.70901,-9.15203,Entire home/apt,116,1,494,2025-08-27,3.61,19,349,32,4256/AL
+3185218,"The Ocean Soul, Cascais Sensations",16148472,The Ocean Soul,Cascais,Cascais e Estoril,38.69589,-9.42015,Entire home/apt,309,3,200,2025-09-09,1.48,2,324,16,10746/AL
+3194267,View Camélias House by SixtyFive Boutique Home,16191071,Isabel,Mafra,Ericeira,38.96391,-9.41393,Entire home/apt,258,3,27,2024-09-13,0.22,3,294,0,63169/AL
+3194395,Terrace Camélias House by SixtyFive Home_Ericeira,16191071,Isabel,Mafra,Ericeira,38.9643,-9.41281,Entire home/apt,138,3,34,2025-09-16,0.30,3,287,5,63170/AL
+3195705,"Atalaia, 164, 1",4344063,Luis,Lisboa,Misericrdia,38.71371,-9.14494,Entire home/apt,,2,279,2023-01-07,2.04,2,222,0,29156/AL
+3196604,SantoSweethome 5 Lisboa,10487625,Jorge,Lisboa,Misericrdia,38.70908,-9.15206,Entire home/apt,195,1,496,2025-09-14,3.62,19,337,38,4255/AL
+3196664,Beautyful High End House in Lisbon,15844701,Augusto,Loures,Santo Antnio dos Cavaleiros e Frielas,38.80694,-9.17477,Entire home/apt,122,1,0,,,1,365,0,
+3196901,Vila with Pool and Ocean view 3,15120803,Martina,Mafra,Ericeira,38.98386,-9.41363,Private room,79,4,34,2025-06-22,0.25,7,322,9,9273/2015AL
+3200319,Sunny apartment in center Lisboa,15908415,Ines,Lisboa,Santa Maria Maior,38.71491,-9.13678,Entire home/apt,112,4,15,2018-08-20,0.12,1,149,0,
+3204196,An Amazing View 3BR+2Bath+WIFI,4450024,Helena,Lisboa,Santa Maria Maior,38.71362,-9.13446,Entire home/apt,153,4,328,2025-09-07,2.42,8,149,33,27750/AL
+3204690,T2 Terrace heart of the city,5395272,Fabianny,Lisboa,Misericrdia,38.71484,-9.15092,Entire home/apt,66,2,88,2021-08-28,0.64,1,0,0,47975/AL
+3204855,2-Bedroom Ap River View in the Historic Centre,8199985,Portas Do Sol,Lisboa,Santa Maria Maior,38.7106599,-9.1320382,Entire home/apt,215,3,23,2025-06-30,0.25,23,261,6,25498/AL
+3209351,Historical centre apartment,16260490,Ana Cristina,Lisboa,Santo Antnio,38.71674,-9.14494,Entire home/apt,85,2,221,2025-08-24,1.63,1,329,1,34033/AL
+3221455,DUPLEX CALCADA SAO LOURENCO SLEEPS 8,2372087,Albertino,Lisboa,Santa Maria Maior,38.71428,-9.13603,Entire home/apt,,3,145,2024-05-05,1.06,58,0,0,
+3233599,Camões I,4972896,Rita Morais E Nuno Sameiro,Cascais,Cascais e Estoril,38.69646,-9.42045,Entire home/apt,157,1,22,2025-07-26,0.16,26,36,3,8015/AL
+3237939,Glass Terrace @ Bairro Alto,2108990,LisbonLightApartments,Lisboa,Misericrdia,38.71493,-9.14602,Entire home/apt,109,2,518,2025-09-13,3.87,9,316,50,17688/AL
+3238305,Bairro Alto @ Your Feet,2108990,LisbonLightApartments,Lisboa,Misericrdia,38.71493,-9.14602,Entire home/apt,130,2,624,2025-09-17,4.67,9,310,63,17685/AL
+3238823,nature private patio apartment bairro alto,16387416,João,Lisboa,Misericrdia,38.71328,-9.14532,Entire home/apt,,3,214,2021-07-14,1.57,1,0,0,51313/AL
+3239752,Terrace and views over the Tagus,16391939,Monica & João,Lisboa,Santa Maria Maior,38.7121,-9.1291,Entire home/apt,100,2,708,2025-09-11,5.21,2,196,71,6234/AL
+3244131,Cozy Flat in Mouraria | 35m2,4332026,Sónia,Lisboa,Santa Maria Maior,38.71577,-9.13355,Entire home/apt,,3,249,2025-05-05,1.82,3,338,16,29429/AL
+3245956,A Villa on a Farm next to the Beach,16420149,Mara,Lourinh,Ribamar,39.21641,-9.34371,Entire home/apt,200,7,56,2025-08-09,0.41,3,318,4,
+3247298,Cottage on a farm near the beach,16420149,Mara,Lourinh,Ribamar,39.2181,-9.34215,Entire home/apt,100,7,29,2025-08-13,0.25,3,332,1,
+3253223,Cozy River View Alfama Apartment,118241230,Francisco António,Lisboa,Santa Maria Maior,38.71112,-9.13107,Entire home/apt,99,1,747,2025-09-07,5.44,19,324,56,19713/AL
+3255606,Superior Double Room in Eugaria Country House,16464609,Eugaria,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79695,-9.42913,Private room,98,2,2,2015-09-07,0.02,3,262,0,9680/SM
+3255608,Studio at Eugaria Country House,16464609,Eugaria,Sintra,Colares,38.79725,-9.43225,Entire home/apt,,3,9,2024-04-21,0.07,3,2,0,9680/SM
+3261360,Surf retreat villa near Ericeira,16492725,Sandra,Mafra,Mafra,38.93987,-9.37387,Entire home/apt,70,5,8,2021-08-28,0.06,1,173,0,
+3262787,★ ★ ★ ★ ★ Luxury Lisbon Apartment. With Air Con.,16499483,Carlos,Lisboa,Lumiar,38.77491,-9.15292,Entire home/apt,95,1,135,2025-08-13,0.99,1,346,3,92368/AL
+3264849,ALFAMA FLAT 3 !,6474940,António,Lisboa,Santa Maria Maior,38.71013,-9.12963,Entire home/apt,,3,237,2024-10-23,1.73,6,0,5,
+3267159,Apartamento 3 quartos,16521620,Salvador Pedro,Lisboa,Campo de Ourique,38.721373978616235,-9.157857380949569,Entire home/apt,163,1,94,2025-09-01,0.72,5,344,5,
+3268844,ALFAMA FLAT 5 !,6474940,António,Lisboa,Santa Maria Maior,38.71314,-9.12794,Entire home/apt,,3,184,2025-09-01,1.36,6,14,17,
+3291810,Alma d'Alfama com vista soberba - Safely clean,16612374,Ana E Ricardo,Lisboa,Santa Maria Maior,38.71161,-9.12595,Entire home/apt,126,3,563,2025-09-05,4.13,2,265,50,30918/AL
+3295265,Cozy apartment,13485959,Welwitschia,Cascais,Carcavelos e Parede,38.6954,-9.36365,Entire home/apt,84,5,0,,,1,199,0,Exempt
+3298450,CHIADO - View Apartment,5828265,Mafalda,Lisboa,Santa Maria Maior,38.7087,-9.14177,Entire home/apt,113,3,341,2025-09-06,2.53,2,227,33,
+3311704,"Lx Villa 10m to downtown, 14 ppl, heatable pool",9642057,ALice,Lisboa,Alvalade,38.75321,-9.13342,Entire home/apt,801,3,79,2025-09-15,0.58,1,289,22,44563/AL
+3316998,S. Pedro Sintra cosy house,16747159,Patricia,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79247,-9.37681,Entire home/apt,50,2,639,2025-09-11,4.70,1,171,54,
+3321789,APART LISBOA POOL-METRO,4840286,Sergio,Lisboa,Lumiar,38.76633,-9.15489,Entire home/apt,103,3,43,2025-08-21,0.43,1,45,7,
+3323047,"Cascais in ""Pink""",16088131,Sonia,Cascais,Cascais e Estoril,38.70615,-9.43086,Entire home/apt,65,5,124,2025-08-21,0.91,2,140,15,548807
+3329105,Alfama Chic 2,6748692,Estelle,Lisboa,Santa Maria Maior,38.71035,-9.134223,Entire home/apt,282,4,199,2025-09-06,1.47,4,315,26,7390/AL
+3330862,Spectacular ocean views - 5 min walk to beach,9164225,Andrea,Mafra,Ericeira,38.96759,-9.41648,Entire home/apt,200,7,2,2022-05-25,0.05,2,82,0,
+3332545,Lovely Duplex Loft CastleHillBaixa Family Friendly,16824188,William,Lisboa,Santa Maria Maior,38.71389,-9.13496,Entire home/apt,,3,215,2025-08-15,1.58,6,0,13,
+3336392,Beauty and charm,16844916,Augusto,Lisboa,Santo Antnio,38.71672,-9.15188,Entire home/apt,65,2,95,2025-09-04,5.28,1,278,62,
+3339588,Downtown Alfama & Me,16857202,Isabel,Lisboa,So Vicente,38.712919,-9.129463,Entire home/apt,215,3,332,2025-09-12,2.45,3,92,26,2654/AL
+3342287,Downtown Room with french balcony,16869217,Elquisson And Julia,Lisboa,Santa Maria Maior,38.71042,-9.13574,Private room,37,2,567,2025-09-16,4.15,11,353,47,40034/AL
+3345866,Lisbon Downtown Room,16869217,Elquisson And Julia,Lisboa,Santa Maria Maior,38.71042,-9.13574,Private room,42,2,585,2025-09-10,4.75,11,345,54,41522/AL
+3353143,Casa di Savoia,2968747,Maria Jivile,Cascais,Cascais e Estoril,38.70948,-9.40475,Entire home/apt,59,1,242,2025-09-12,1.77,1,184,13,9581/AL
+3358437,Apartment in a spacious Flat,16493351,Sofia,Lisboa,So Domingos de Benfica,38.7557,-9.17882,Entire home/apt,90,7,118,2025-07-13,0.87,2,286,4,28760 AL
+3361305,Recanto Sol e Mar,16420149,Mara,Lourinh,Ribamar,39.21602,-9.34346,Entire home/apt,120,7,10,2025-09-19,0.07,3,344,1,
+3362044,quarto para alugar lisboa,16961408,Cristiana,Odivelas,Odivelas,38.78778,-9.18907,Private room,,1,0,,,1,0,0,
+3368932,Luminoso apartamento  Bairro Alto,7247574,Catarina,Lisboa,Misericrdia,38.7112,-9.14347,Entire home/apt,,3,67,2025-08-20,0.50,3,0,9,26277/AL
+3394450,Apartment  in downtown of Lisbon,17125036,Rita & Helder,Lisboa,Santa Maria Maior,38.71555,-9.13983,Entire home/apt,127,2,519,2025-09-12,3.81,6,295,48,23706/AL
+3398794,Apartment in the heart of Lisbon,17125036,Rita & Helder,Lisboa,Santa Maria Maior,38.71553,-9.13982,Entire home/apt,123,2,548,2025-09-11,4.04,6,301,57,23705/AL
+3402592,"Chiado ""Loft"" 5 ""THE STUDIO""",4043364,Pedro,Lisboa,Misericrdia,38.71133,-9.14586,Entire home/apt,149,2,743,2025-09-15,5.45,24,293,73,
+3417820,Vila with Pool and Ocean view 4,15120803,Martina,Mafra,Ericeira,38.98426,-9.41523,Entire home/apt,117,1,70,2025-07-17,0.52,7,335,11,9273/2015AL
+3421077,The Maverick - Family Suite,17235600,Dinís,Lourinh,Lourinh e Atalaia,39.26712,-9.28196,Private room,102,1,3,2025-08-15,0.02,14,190,1,8861-2755-7645
+3424174,Castelo Cosy Apartment,17259840,Krunal & Anita,Lisboa,Santa Maria Maior,38.71533,-9.13318,Entire home/apt,,2,167,2025-08-06,1.23,1,0,4,5934/AL
+3429374,Apartment in the center of Lisbon,17125036,Rita & Helder,Lisboa,Santa Maria Maior,38.7159,-9.14017,Entire home/apt,116,2,446,2025-09-13,3.27,6,307,43,23704/AL
+3430332,Gulbenkian & El Corte Inglés @ Av Ressano Garcia,14743255,Carlota,Lisboa,Avenidas Novas,38.73503,-9.1571,Entire home/apt,,3,40,2020-02-10,0.29,1,0,0,4288/AL
+3433287,"Quinta da Várzea - Colares, Sintra",17302854,Quinta Da Varzea,Sintra,Colares,38.80314,-9.44875,Entire home/apt,138,3,24,2022-07-24,0.18,1,0,0,
+3437290,"Cozy flat for 2 in Mouraria, in Fado district",13828984,Miguel,Lisboa,Santa Maria Maior,38.7158,-9.13418,Entire home/apt,63,3,380,2025-07-30,2.79,5,331,33,49623/AL
+3438509,Aldeia da Mata Pequena (2 persons),17328931,Diogo & Ana,Mafra,Igreja Nova e Cheleiros,38.89518,-9.31918,Entire home/apt,81,2,191,2025-09-06,1.72,4,309,49,35770/AL
+3443665,Beautiful loft with terrace,17355671,Hugo,Lisboa,Campo de Ourique,38.7193,-9.1616,Entire home/apt,150,2,52,2025-07-15,0.42,1,86,18,
+3447937,Great Duplex Apartment in Alfama w/ Aircon,5691663,Alexandra Pedro And Team,Lisboa,Santa Maria Maior,38.70997,-9.13018,Entire home/apt,223,2,358,2025-09-14,2.63,114,329,62,11383/AL
+3457339,Mouraria Castle view,17423291,Lala,Lisboa,Santa Maria Maior,38.71555,-9.13217,Entire home/apt,112,3,181,2025-09-17,1.33,3,243,25,60733/AL
+3464834,Exclusive 1bed flat in Lisboa heart! Great WI-FI,17457001,Joana,Lisboa,Santo Antnio,38.72828,-9.14515,Entire home/apt,138,2,142,2025-09-01,1.56,45,327,21,67175/AL
+3467529,Sunrise House perto da Praia São Julião,17470356,Rui,Sintra,So Joo das Lampas e Terrugem,38.92428,-9.41591,Entire home/apt,82,3,47,2025-08-18,0.43,2,178,4,54035/AL
+3467573,Sunset House in São Julião,17470356,Rui,Sintra,So Joo das Lampas e Terrugem,38.92529,-9.41719,Entire home/apt,98,3,39,2025-08-23,0.32,2,157,8,54035/AL
+3469919,Casa das Hortenses,17483516,Paula,Mafra,Mafra,38.96878,-9.36769,Entire home/apt,61,2,123,2024-09-01,0.91,4,58,0,4793/AL
+3478748,"Bairro Alto - ""Old is the new gold""",17520413,Rodrigo,Lisboa,Misericrdia,38.71374,-9.14392,Entire home/apt,82,4,241,2025-09-03,2.14,2,38,30,49388/AL
+3478760,Lisbon - Bairro Alto ZenSpirit w/ Terrace,17520413,Rodrigo,Lisboa,Misericrdia,38.71312,-9.14384,Entire home/apt,98,4,248,2025-09-04,1.83,2,274,24,9632/AL
+3489285,Graça Garden,1277011,Susana,Lisboa,So Vicente,38.71848,-9.12785,Entire home/apt,90,3,40,2024-10-22,0.29,1,294,1,29364/AL
+3493066,Alfama: Tejo river at sight,17423364,Bernardino,Lisboa,Santa Maria Maior,38.7099,-9.12894,Entire home/apt,71,3,516,2025-09-04,3.79,2,313,50,37193/AL
+3493819,Luxury Apartment with Amazing River View - Alfama,8298637,Courtesy,Lisboa,Santa Maria Maior,38.71219,-9.13331,Entire home/apt,189,2,531,2025-09-05,3.92,9,306,68,14605/AL
+3495167,Casa de campo de encanto,5713513,Anna,Azambuja,Aveiras de Baixo,39.1093,-8.86258,Entire home/apt,,1,0,,,1,0,0,
+3495308,"Casas da Biquinha - ""Chalet"" apartm",10379875,Casas Da Biquinha,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79621,-9.3923,Entire home/apt,94,1,128,2025-09-16,0.98,21,352,30,272-AL
+3502713,discover the Bairro Alto ...,12558565,Sandra E Joao,Lisboa,Misericrdia,38.70874,-9.15103,Entire home/apt,109,4,560,2025-09-03,4.11,6,249,62,1422/AL
+3503004,Lisbon Cool Duplex near Bairro Alto,3606199,Filipa,Lisboa,Estrela,38.71396,-9.15419,Entire home/apt,89,2,466,2025-08-26,3.44,2,315,34,51060/AL
+3503457,💙★PALÁCIO SANT'ANNA★ Historic Palace Lisboa🎯 1,17638903,Maria De Jesus,Lisboa,Arroios,38.71829,-9.139218,Private room,58,1,108,2025-09-04,0.89,52,358,16,45541/AL
+3503751,Small white studio,17423364,Bernardino,Lisboa,Santa Maria Maior,38.71054,-9.13099,Entire home/apt,79,3,471,2025-08-31,3.45,2,319,54,29493/AL
+3504033,Apartamento Namastê T5Lisboa c/aquecimento central,17641523,Sónia,Lisboa,Penha de Frana,38.73417,-9.12847,Entire home/apt,315,1,124,2023-11-14,0.97,2,0,0,
+3504748,Enjoy Mouraria Apartment-2684/AL,5364923,Florbela,Lisboa,Santa Maria Maior,38.71597,-9.13317,Entire home/apt,,2,26,2025-09-14,0.21,1,348,5,2684/AL
+3508177,Lisbon Cool View near Bairro Alto,3606199,Filipa,Lisboa,Estrela,38.71401,-9.15541,Entire home/apt,85,2,420,2025-09-19,3.11,2,306,45,51052/AL
+3517105,Valentino House,17708823,Teresa,Cascais,Cascais e Estoril,38.69516,-9.42163,Entire home/apt,250,6,25,2021-12-29,0.20,1,316,0,7160/Al
+3518763,Casa Azul - Blue House,17715573,M&R,Oeiras,"Oeiras e S.Julio da Barra, Pao de Arcos e Caxias",38.69108,-9.32164,Entire home/apt,137,3,183,2025-09-20,1.35,1,338,26,56102/AL
+3524164,Chiado/ Carmo | Center |Magical light| clean&safe,2463614,Catarina & Filipe,Lisboa,Santa Maria Maior,38.71212,-9.14123,Entire home/apt,79,3,51,2023-08-14,0.38,5,0,0,32566/AL
+3525058,Olympo Shared Apt with Oceanview Room B,11470182,Tin,Lisboa,Estrela,38.71017,-9.15977,Private room,55,1,575,2025-09-09,4.23,28,172,29,27754/AL
+3525594,Casa de Madeira,14057595,Noel,Sintra,Colares,38.80753,-9.44538,Entire home/apt,55,2,243,2025-08-31,1.80,1,345,21,
+3527561,★ Historic House City Center ★ Sant'Anna Palace 19,17638903,Maria De Jesus,Lisboa,Arroios,38.71734,-9.14008,Private room,57,1,124,2025-09-09,0.97,52,363,26,45578/AL
+3531188,Chiado-Nice view & perfect location,17777000,City,Lisboa,Santa Maria Maior,38.71271,-9.14173,Entire home/apt,,3,365,2025-09-13,2.68,7,303,30,20827/AL
+3536221,Sous les toits de Lisbonne avec vue,17804459,José Mario,Lisboa,Santa Maria Maior,38.71414,-9.1357,Entire home/apt,130,3,228,2025-08-30,1.79,1,291,27,55201
+3541881,Traditional Lisbon & multicultural,17829428,Margarida,Lisboa,Santa Maria Maior,38.71631,-9.1338,Entire home/apt,84,2,468,2025-09-17,3.46,1,97,51,56099/AL
+3548564,Apartamento em Lisboa,17125036,Rita & Helder,Lisboa,Santa Maria Maior,38.71591,-9.14017,Entire home/apt,123,2,516,2025-09-15,3.81,6,309,47,23701/AL
+3548865,Lively Bairro Alto,3250665,The Blue House,Lisboa,Misericrdia,38.7121,-9.14534,Entire home/apt,123,2,297,2025-09-08,2.21,12,149,14,85968/AL
+3559163,Casa do Junqueiro,17918254,Rita,Cascais,Carcavelos e Parede,38.6861934,-9.3493634,Entire home/apt,116,3,43,2025-08-26,1.30,1,242,13,134791/AL
+3560065,Cozy Apartament in center,17921054,Inês,Lisboa,Arroios,38.72402,-9.14062,Entire home/apt,,2,54,2025-08-04,0.40,1,53,5,2416/AL
+3567606,Central City Terrace Apartment,1552056,Maria Simone,Lisboa,Arroios,38.72726,-9.13167,Entire home/apt,108,3,154,2025-09-04,1.48,7,251,21,
+3570423,GreatStay Fanqueiros Guest House 3 Room 204,862470,Great Stay,Lisboa,Santa Maria Maior,38.71135,-9.13616,Private room,123,2,49,2022-11-19,0.36,16,45,0,22927/AL
+3576722,Bica's Flat  (Bairro alto),5933531,Diogo&Carlota,Lisboa,Misericrdia,38.71073,-9.1457,Entire home/apt,98,3,350,2025-09-07,2.59,2,339,54,63431/AL
+3579746,Revamped Penthouse with Panoramic View Terrace,18030136,Marco,Lisboa,Arroios,38.73287,-9.13225,Entire home/apt,215,3,405,2025-09-08,3.51,1,324,34,57146/AL
+3582943,Casa da Monservia 11033/AL,17733520,Ana Cristina Da Silva Pereira De Melo,Sintra,So Joo das Lampas e Terrugem,38.87393,-9.42089,Entire home/apt,166,3,98,2025-08-30,0.78,1,142,12,158666/AL
+3588644,Historic center Seaview Cascais,13891550,O Quotidiano Equilibrado Unipessoal,Cascais,Cascais e Estoril,38.69784,-9.42182,Entire home/apt,168,1,71,2025-08-17,0.53,7,243,11,12037/AL
+3599630,"Lisbon Center, Gardens and River",6793568,Tiago,Lisboa,Estrela,38.70592,-9.17029,Entire home/apt,82,4,229,2025-09-03,1.69,2,124,19,18874/AL
+3607462,Breathing and Feeling Alfama,18179753,Bruno Manuel,Lisboa,Santa Maria Maior,38.71217,-9.12892,Entire home/apt,80,2,436,2025-09-19,4.11,2,211,77,26810/AL
+3608357,APOLONIA 7,2372087,Albertino,Lisboa,So Vicente,38.71682,-9.12084,Entire home/apt,345,3,93,2025-07-23,0.74,58,324,5,
+3608405,Authentic cosy central Alfama autentica e central!,4156641,SamNuno,Lisboa,So Vicente,38.7147,-9.12649,Entire home/apt,48,2,222,2025-09-05,1.64,5,337,22,533466
+3609535,SantoSweethome 2A Lisboa,10487625,Jorge,Lisboa,Misericrdia,38.709167,-9.151419,Entire home/apt,123,1,435,2025-09-15,3.20,19,328,27,4373/AL
+3610520,Penthouse Lisboa com aquecimento central.,17641523,Sónia,Lisboa,Penha de Frana,38.73531,-9.12903,Entire home/apt,,1,33,2023-11-01,0.30,2,0,0,
+3614867,"Charming flat for 4 in Mouraria, in Fado District",13828984,Miguel,Lisboa,Santa Maria Maior,38.71566,-9.13423,Entire home/apt,70,3,578,2025-09-07,4.26,5,278,57,49614/AL
+3620611,SantoSweethome 3B Lisboa,10487625,Jorge,Lisboa,Misericrdia,38.70901,-9.15203,Entire home/apt,124,1,401,2025-09-21,2.95,19,339,17,4357/AL
+3625790,Apt in Lisbon Oriente,1037730,Elisagela Cristina,Lisboa,Parque das Naes,38.7764,-9.0951,Entire home/apt,125,1,96,2025-08-30,0.72,1,131,6,
+3627173,Rossio Apartment with Clim and Wifi,17883136,Christophe,Lisboa,Arroios,38.71601,-9.13939,Entire home/apt,120,3,5,2022-07-14,0.04,3,126,0,1420/AL
+3638077,Olympo Shared Apt with Oceanview Room C,11470182,Tin,Lisboa,Estrela,38.71054,-9.15996,Private room,52,1,627,2025-09-15,4.62,28,157,39,27754/AL
+3643695,2 bedroom apartment in Lisbon with garden view,4094259,Lisbon,Lisboa,So Vicente,38.71446,-9.12451,Entire home/apt,187,2,1,2022-04-12,0.02,7,304,0,21402/AL
+3645059,Cosy Flat in the Heart of Alfama,18410502,Mariana,Lisboa,Santa Maria Maior,38.7117,-9.129456,Entire home/apt,98,2,358,2025-09-05,2.67,1,13,49,48031/AL
+3659165,CASA DA MINA,18542925,Ricardo,Mafra,Ericeira,38.96362,-9.41633,Entire home/apt,100,5,43,2025-08-31,0.32,4,264,7,15629/AL
+3661924,FLH Santa Catarina River View,3953109,Feels Like Home,Lisboa,Misericrdia,38.71001052856445,-9.146998405456543,Entire home/apt,,1,5,2018-04-03,0.05,260,0,0,2815/AL
+3662077,Cosy Little house between mountain and sea,17354670,Anabela,Sintra,Colares,38.79457,-9.45534,Entire home/apt,67,2,325,2025-09-13,2.44,1,210,42,38379/AL
+3666340,BE GOLD IN CENTRAL LISBON,1466881,Victor,Lisboa,Arroios,38.72145,-9.13566,Entire home/apt,215,3,89,2025-09-05,0.67,7,313,16,15252/AL
+3677478,Alfama District Apartments - Sé,8853395,Beathome,Lisboa,Santa Maria Maior,38.70918,-9.13021,Entire home/apt,78,1,17,2025-08-04,0.13,6,333,3,82503/AL
+3681323,New SPOT- Príncipe Real/Bairro Alto,18710963,Margarida,Lisboa,Santo Antnio,38.71606,-9.1468,Entire home/apt,85,28,29,2025-04-13,0.23,1,295,1,
+3690595,WP-Charming Lisbon apartment - Clean&Safe Seal,8950388,Wonderful,Lisboa,Santa Maria Maior,38.7184,-9.13637,Entire home/apt,76,3,511,2025-09-02,3.78,2,235,50,AL-7493
+3691024,Dreaming Lisbon - Trigueiros 5,9268837,Ricardo,Lisboa,Santa Maria Maior,38.71416,-9.13493,Entire home/apt,127,3,116,2025-06-25,0.86,2,345,10,23062/AL
+3691049,ALFAMA FLAT 6,6474940,António,Lisboa,Santa Maria Maior,38.71195,-9.12703,Entire home/apt,,3,177,2025-08-23,1.31,6,1,5,
+3700135,Terrasse sur le toit vue panoramique Lisbon,18857692,Elisabeth,Lisboa,Arroios,38.7259,-9.13179,Entire home/apt,148,3,194,2025-08-28,1.44,1,139,49,
+3705516,"Lx7Hills, Oasis in Alfama",5376796,Nuno,Lisboa,Santa Maria Maior,38.712704,-9.126254,Entire home/apt,226,5,254,2025-09-09,1.87,1,235,18,16616/AL
+3708714,A luxurious holiday home in Cascais,18548860,Alain,Cascais,Cascais e Estoril,38.69743,-9.4406,Entire home/apt,120,4,1,2016-09-29,0.01,1,342,0,
+3709686,apartment & terrasse with riverview!,18925335,Verena,Lisboa,Estrela,38.70891,-9.1552,Entire home/apt,224,3,271,2025-09-20,2.38,1,151,10,2378/POL/2016
+3710224,The Maverick - Deluxe Suite/balcony,17235600,Dinís,Lourinh,Lourinh e Atalaia,39.26689,-9.28183,Private room,113,1,3,2022-04-08,0.03,14,183,0,8861-2755-7645
+3716196,River Tejo - Parque das Nações,15738952,Wilson,Lisboa,Parque das Naes,38.79067,-9.09889,Entire home/apt,,5,12,2019-07-15,0.10,3,0,0,
+3716863,A beautiful house with Sea View,18975982,Sérgio,Mafra,Ericeira,38.98441,-9.41583,Entire home/apt,70,4,92,2025-04-15,0.68,1,52,4,
+3724127,Villa Estudio - Golden Halcyon Ericeira Villas,17206393,Golden,Mafra,Ericeira,38.97259,-9.41291,Entire home/apt,61,1,60,2025-08-19,0.44,12,349,13,29207/AL
+3725539,Penthouse Seaview Ericeira Pax 4+1 Renovated,19032682,Ramiro,Mafra,Carvoeira,38.95091,-9.41182,Entire home/apt,185,4,4,2025-08-12,0.03,1,85,1,Touristic License Registration Number 9571/AL
+3728706,T2 com jardim privado!,11769160,Rosario,Cascais,Cascais e Estoril,38.69825,-9.43517,Entire home/apt,160,7,30,2025-09-11,0.34,2,151,4,76570/AL
+3729550,Casas do Pátio sem Cantigas,19056499,Jose Miguel,Sintra,"S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",38.79766,-9.394,Entire home/apt,85,1,123,2025-09-19,0.91,6,126,8,12095/AL
+3748795,Chill In Surfhouse (20 beds),19177861,Joana,Mafra,Ericeira,38.95598,-9.41292,Entire home/apt,288,2,2,2023-03-01,0.02,6,90,0,4592/AL
+3750965,"Cotovelo House, Ericeira",19192691,Carlos,Mafra,Ericeira,38.96717,-9.41944,Entire home/apt,93,5,177,2025-09-11,1.31,1,315,10,4783/AL
+3751663,Alfama District Apartments - Sto Estevão,8853395,Beathome,Lisboa,Santa Maria Maior,38.70908,-9.12997,Entire home/apt,96,1,36,2024-08-23,0.38,6,343,0,82502/AL
+3756106,Get to know Estoril - RNAL Registo nº 54941/AL,18806302,Luciano,Cascais,Cascais e Estoril,38.71932,-9.38918,Entire home/apt,122,2,81,2025-08-24,0.73,1,338,9,54941/AL
+3777540,Olympo Shared Apt with Oceanview Room A,11470182,Tin,Lisboa,Estrela,38.7106,-9.15792,Private room,54,1,544,2025-09-08,4.03,28,169,34,27754/AL
+3781430,"Typical Flat in living area   "" popular festivals""",19400725,Ana Cristina,Lisboa,So Vicente,38.71985,-9.13193,Entire home/apt,85,3,190,2025-09-11,1.40,4,159,19,16320/AL
+3781619,"Chiado Lisboa, Beautiful Apartment",16164075,Sandra,Lisboa,Misericrdia,38.70722,-9.14237,Entire home/apt,174,3,345,2025-09-14,2.55,1,328,37,60471/AL
+3782377,The Green Dream,10066743,David,Lisboa,Misericrdia,38.71068,-9.14952,Entire home/apt,59,1,431,2025-09-02,3.21,4,317,50,81490
+3782529,Apartment with Private Garden / Central Location,9774669,Rita & João,Lisboa,Arroios,38.73253,-9.13327,Entire home/apt,142,2,201,2025-08-19,1.50,2,245,8,13097/AL
+3784610,"Typical flat in Vila Maria ""Through a fado tune""",19400725,Ana Cristina,Lisboa,So Vicente,38.71983,-9.13024,Entire home/apt,101,3,204,2025-08-29,1.51,4,158,17,16615/AL
+3791167,Bairro Alto flat Patio,19455234,SeeYou,Lisboa,Misericrdia,38.71272,-9.14464,Entire home/apt,81,3,158,2025-08-22,1.18,5,339,16,123833
+3792358,Sun/Sea/Surf - Spectacular 2 pools,19469880,Cristina,Mafra,Ericeira,38.97041,-9.41779,Entire home/apt,100,5,145,2025-08-22,1.13,1,238,6,51428/AL
+3794391,Beach Apartment - Chalet Sebastião,19460623,Jose Alexandre,Cascais,Cascais e Estoril,38.70189,-9.3871,Entire home/apt,73,3,139,2025-08-21,1.03,6,284,17,8795/AL
+3801161,Al-Hamma Apartment & Suites II,8653570,Andreia,Lisboa,Santa Maria Maior,38.71239,-9.12592,Entire home/apt,83,3,515,2025-09-21,3.80,3,310,46,1293/AL
+3808964,Príncipe Real Light Apartment,19575081,Rita,Lisboa,Misericrdia,38.71478,-9.14731,Entire home/apt,,5,131,2025-09-13,0.97,1,309,15,55969/AL
+3809925,Apartamento Familiar na Av. de Roma,19463812,Maria,Lisboa,Alvalade,38.75341,-9.14316,Entire home/apt,,1,295,2025-08-18,2.20,1,0,24,AL 25334
+3811085,TOP location - Chic zone,33252155,Priscilia,Lisboa,Santa Maria Maior,38.71267,-9.13976,Entire home/apt,146,3,36,2025-09-07,0.27,14,57,7,2124/AL

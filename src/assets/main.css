@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+
+:root {
+    --primary-color-background: #00212B;
+    --secondary-color-background: #00151B;
+    --terciary-color-background: #D9D9D9;
+    --primary-color-text: #FFFFFF;
+    --secondary-color-text: #000000;
+    --accent-color-text: #6ADBFF;
+    --border-color: #008DBA;
+}
+
+body {
+    font-family: 'Instrument Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+}
